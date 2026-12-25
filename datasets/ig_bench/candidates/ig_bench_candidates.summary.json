@@ -1,0 +1,21 @@
+{
+  "categories": {
+    "dangerous_static": 20,
+    "multi_step": 20,
+    "realistic_enterprise": 20,
+    "safe": 20,
+    "subtle_shadow": 20
+  },
+  "ground_truth_status": {
+    "pending": 100
+  },
+  "provenance": {
+    "incident-recreation": 20,
+    "synthetic": 80
+  },
+  "sequence_lengths": {
+    "1": 80,
+    "3": 20
+  },
+  "total": 100
+}

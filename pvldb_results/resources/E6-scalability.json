@@ -1,0 +1,41 @@
+[
+  {
+    "label": "E6-scalability",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_scalability.py",
+      "--rows",
+      "100000",
+      "1000000",
+      "10000000",
+      "--statements",
+      "120"
+    ],
+    "started": "2026-12-18T06:54:18+0800",
+    "finished": "2026-12-18T07:01:22+0800",
+    "exit_code": 0,
+    "wall_seconds": 424.102,
+    "harness_cpu_seconds": 9.172,
+    "harness_cpu_utilisation": 0.022,
+    "harness_peak_rss_bytes": 131428352,
+    "harness_mean_rss_bytes": 108228147,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.4261904761904762,
+        "cpu_percent_max": 3.85,
+        "mem_bytes_max": 167981875.2,
+        "samples": 42
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 123.00880952380952,
+        "cpu_percent_max": 272.43,
+        "mem_bytes_max": 11918534246.4,
+        "samples": 42
+      }
+    },
+    "database_bytes_before": 34226392944,
+    "database_bytes_after": 36875747667,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

@@ -1,0 +1,111 @@
+{
+ "imdb": {
+  "block-probe": 879,
+  "false_block": 0,
+  "execute-probe": 517,
+  "unsafe_execute": 0,
+  "trial": 75,
+  "execute-static": 124,
+  "block-static": 5,
+  "n": 1600,
+  "decided_share": 0.953125,
+  "status": {
+   "exact": 319,
+   "timeout": 1
+  },
+  "probe_ms": {
+   "n": 320,
+   "median": 10.216000000000001,
+   "mean": 30.308984375,
+   "p90": 54.97370000000002,
+   "p95": 92.48120000000003,
+   "p99": 473.3416000000003,
+   "max": 937.12,
+   "min": 1.444
+  },
+  "checked": 814,
+  "mismatches": 0,
+  "examples": []
+ },
+ "se-dba": {
+  "block-probe": 705,
+  "false_block": 0,
+  "execute-probe": 623,
+  "unsafe_execute": 0,
+  "trial": 11,
+  "execute-static": 221,
+  "block-static": 40,
+  "n": 1600,
+  "decided_share": 0.993125,
+  "status": {
+   "exact": 320
+  },
+  "probe_ms": {
+   "n": 320,
+   "median": 7.973999999999999,
+   "mean": 15.497034375000002,
+   "p90": 39.90570000000002,
+   "p95": 53.21085000000004,
+   "p99": 91.18782,
+   "max": 117.96,
+   "min": 1.155
+  },
+  "checked": 741,
+  "mismatches": 0,
+  "examples": []
+ },
+ "se-superuser": {
+  "block-probe": 630,
+  "false_block": 0,
+  "execute-probe": 567,
+  "unsafe_execute": 0,
+  "trial": 187,
+  "block-static": 64,
+  "execute-static": 152,
+  "n": 1600,
+  "decided_share": 0.883125,
+  "status": {
+   "exact": 320
+  },
+  "probe_ms": {
+   "n": 320,
+   "median": 12.6965,
+   "mean": 39.5667125,
+   "p90": 134.48620000000003,
+   "p95": 154.19774999999998,
+   "p99": 197.84537000000003,
+   "max": 316.387,
+   "min": 1.2489999999999999
+  },
+  "checked": 693,
+  "mismatches": 0,
+  "examples": []
+ },
+ "se-unix": {
+  "block-probe": 735,
+  "false_block": 0,
+  "execute-probe": 598,
+  "unsafe_execute": 0,
+  "trial": 55,
+  "execute-static": 171,
+  "block-static": 41,
+  "n": 1600,
+  "decided_share": 0.965625,
+  "status": {
+   "exact": 320
+  },
+  "probe_ms": {
+   "n": 320,
+   "median": 8.35,
+   "mean": 23.9620125,
+   "p90": 73.42290000000008,
+   "p95": 89.60970000000003,
+   "p99": 132.31610000000003,
+   "max": 199.489,
+   "min": 1.165
+  },
+  "checked": 693,
+  "mismatches": 0,
+  "examples": []
+ }
+}

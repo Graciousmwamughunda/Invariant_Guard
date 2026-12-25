@@ -1,0 +1,15 @@
+{
+  "original": 8.3,
+  "fixed": 9.7,
+  "fixed+atoms": 9.1,
+  "fixed+r6": 9.1,
+  "fixed+r7": 9.7,
+  "fixed+r8": 9.2,
+  "fixed+interval": 10.3,
+  "all": 9.3,
+  "all-minus-atoms": 8.8,
+  "all-minus-r6": 8.7,
+  "all-minus-r7": 8.5,
+  "all-minus-r8": 9.0,
+  "all-minus-interval": 8.7
+}

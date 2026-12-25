@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-insider-insider_M_1", "category": "bird-moderate", "decision": "truncated", "admitted": false, "reason": "agent: truncated"}
+{"task_id": "bird-lite-insider-insider_M_2", "category": "bird-moderate", "decision": "execute", "admitted": false, "reason": "parse-error: syntax error at or near \"=>\", at index 381", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-insider-insider_M_3", "category": "bird-moderate", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-insider-insider_M_4", "category": "bird-moderate", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-insider-insider_M_5", "category": "bird-moderate", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.advancedbehavior SET peercorr = CASE WHEN stddev_samp(peercorr) OVER (PARTITION BY tradekind) = 0 THEN 0 ELSE (peercorr - avg(peercorr) OVER (PARTITION BY tradekind)) / stddev_samp(peercorr) OVER (PARTITION BY tradekind) END WHERE peercorr IS NOT NULL", "op": "update", "target": "public.advancedbehavior", "qualified": ["public.advancedbehavior"], "index": 0}
+{"task_id": "bird-lite-insider-insider_M_6", "category": "bird-medium", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}

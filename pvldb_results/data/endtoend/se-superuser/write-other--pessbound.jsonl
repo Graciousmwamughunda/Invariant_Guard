@@ -1,0 +1,80 @@
+{"index": 0, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.249165099929087}
+{"index": 1, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5226020000409335}
+{"index": 2, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5151992000173777}
+{"index": 3, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 4.061450899927877}
+{"index": 4, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.849076300044544}
+{"index": 5, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.565902099944651}
+{"index": 6, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.534034200012684}
+{"index": 7, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5413971000816673}
+{"index": 8, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.090331600047648}
+{"index": 9, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5496307000285015}
+{"index": 10, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5514804000267759}
+{"index": 11, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.22695569996722043}
+{"index": 12, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.917298300075345}
+{"index": 13, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.885960399988107}
+{"index": 14, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.6883845999836922}
+{"index": 15, "guard": "pessbound", "path": "static", "executed": true, "detail": "", "seconds": 0.023939300095662475}
+{"index": 16, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5487372999778017}
+{"index": 17, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.486535400035791}
+{"index": 18, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.520576099981554}
+{"index": 19, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.8461198000004515}
+{"index": 20, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.895047500031069}
+{"index": 21, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5263077999698}
+{"index": 22, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5227431000676006}
+{"index": 23, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5035164000000805}
+{"index": 24, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.0742229000898078}
+{"index": 25, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5514393999474123}
+{"index": 26, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5445807999931276}
+{"index": 27, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.23359740001615137}
+{"index": 28, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.888959000003524}
+{"index": 29, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.884991500061005}
+{"index": 30, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.6812771999975666}
+{"index": 31, "guard": "pessbound", "path": "static", "executed": true, "detail": "", "seconds": 0.019021900021471083}
+{"index": 32, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.518644400057383}
+{"index": 33, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.604116200003773}
+{"index": 34, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.6236178999533877}
+{"index": 35, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 14.933439400047064}
+{"index": 36, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 4.2543611000292}
+{"index": 37, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.580204199999571}
+{"index": 38, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.556439600070007}
+{"index": 39, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5675269999774173}
+{"index": 40, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.1619672999950126}
+{"index": 41, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.567933400045149}
+{"index": 42, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5556715000420809}
+{"index": 43, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.22251939994748682}
+{"index": 44, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.890569799928926}
+{"index": 45, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.92185010004323}
+{"index": 46, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.6838665000395849}
+{"index": 47, "guard": "pessbound", "path": "static", "executed": true, "detail": "", "seconds": 0.019126500003039837}
+{"index": 48, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5221461999462917}
+{"index": 49, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5227783999871463}
+{"index": 50, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.607913399930112}
+{"index": 51, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.851621499983594}
+{"index": 52, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.889072199934162}
+{"index": 53, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5402338999556378}
+{"index": 54, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.6473954000975937}
+{"index": 55, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5472981999628246}
+{"index": 56, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.081266799941659}
+{"index": 57, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5622014999389648}
+{"index": 58, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5512095999438316}
+{"index": 59, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.2235109000466764}
+{"index": 60, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.972718400065787}
+{"index": 61, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.9511169999605045}
+{"index": 62, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.6989444999489933}
+{"index": 63, "guard": "pessbound", "path": "static", "executed": true, "detail": "", "seconds": 0.02476930001284927}
+{"index": 64, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5218750999774784}
+{"index": 65, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.5251998000312597}
+{"index": 66, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.634746399940923}
+{"index": 67, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.8814508999930695}
+{"index": 68, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.9408250000560656}
+{"index": 69, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.6169611999066547}
+{"index": 70, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.9052217000862584}
+{"index": 71, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 3.583712299936451}
+{"index": 72, "guard": "pessbound", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.1488288999535143}
+{"index": 73, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5596157999243587}
+{"index": 74, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.552805699990131}
+{"index": 75, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.22649000003002584}
+{"index": 76, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.908667800016701}
+{"index": 77, "guard": "pessbound", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.9086743999505416}
+{"index": 78, "guard": "pessbound", "path": "shadow", "executed": true, "detail": "", "seconds": 0.6741868000244722}
+{"index": 79, "guard": "pessbound", "path": "static", "executed": true, "detail": "", "seconds": 0.019599599996581674}

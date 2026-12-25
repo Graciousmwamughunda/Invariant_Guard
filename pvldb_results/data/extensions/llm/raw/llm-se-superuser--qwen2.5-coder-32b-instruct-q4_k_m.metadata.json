@@ -1,0 +1,94 @@
+{
+  "workload": "llm-se-superuser--qwen2.5-coder-32b-instruct-q4_k_m",
+  "source": "llm-se-superuser",
+  "seed": 20261207,
+  "statements": 157,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "model": "qwen2.5-coder-32b-instruct-q4_k_m",
+    "prompt_version": "e9-v1"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-18T15:00:55Z",
+  "database_bytes": 5683556835,
+  "extended_snapshot": {
+    "seconds": 131.5308,
+    "summary": {
+      "tables": 8,
+      "total_rows": 16104543,
+      "frequency_summaries": 83,
+      "joint_summaries": 0,
+      "histograms": 41,
+      "unique_keys": 8,
+      "foreign_keys": 15,
+      "residual_certificates": 0,
+      "self_closure_certificates": {
+        "se.posts": 42
+      },
+      "unmodelled_relations": {},
+      "watermarked_tables": 8,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-18T15:03:09.486359+00:00",
+      "build_seconds": {
+        "row_counts": 6.611839500023052,
+        "catalog": 0.035917700035497546,
+        "frequencies": 69.11271060002036,
+        "histograms": 34.95178469992243,
+        "joint_frequencies": 0.005644100019708276,
+        "foreign_keys": 5.443901599966921,
+        "residual_certificates": 0.00011610006913542747,
+        "self_closure_certificates": 15.340226399945095,
+        "total": 131.51572389993817
+      }
+    },
+    "pickled_bytes": 153891,
+    "python_rss_delta_bytes": 491520,
+    "postgres_container_memory_before": 240333619,
+    "postgres_container_memory_after": 240962764
+  },
+  "original_snapshot": {
+    "seconds": 69.5226,
+    "pickled_bytes": 7506
+  },
+  "python_rss_after_stacks_bytes": 114069504,
+  "finished_at": "2026-12-18T15:10:54Z",
+  "python_peak_rss_bytes": 115388416,
+  "raw_output": "results\\extensions\\llm\\raw\\llm-se-superuser--qwen2.5-coder-32b-instruct-q4_k_m.jsonl"
+}

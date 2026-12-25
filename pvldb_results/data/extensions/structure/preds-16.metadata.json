@@ -1,0 +1,90 @@
+{
+  "workload": "preds-16",
+  "source": "synthetic-structure",
+  "seed": 20261209,
+  "statements": 20,
+  "ablations": [
+    "original",
+    "fixed",
+    "all",
+    "all-minus-r8"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "experiment": "E16",
+    "kind": "preds",
+    "size": 16,
+    "root": "st.w",
+    "deepest": "st.w",
+    "tables": [
+      "st.w"
+    ]
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "5242888kB",
+      "maintenance_work_mem": "65536kB",
+      "max_parallel_workers": "8",
+      "max_wal_size": "1024MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "327688kB",
+      "work_mem": "4096kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-17T23:06:21Z",
+  "database_bytes": 11710947,
+  "extended_snapshot": {
+    "seconds": 0.1863,
+    "summary": {
+      "tables": 1,
+      "total_rows": 20000,
+      "frequency_summaries": 9,
+      "joint_summaries": 0,
+      "histograms": 9,
+      "unique_keys": 1,
+      "foreign_keys": 0,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 1,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-17T23:06:23.413355+00:00",
+      "build_seconds": {
+        "row_counts": 0.0017127000028267503,
+        "catalog": 0.012097600032575428,
+        "frequencies": 0.05204730003606528,
+        "histograms": 0.10091330006252974,
+        "joint_frequencies": 0.0023640000727027655,
+        "foreign_keys": 5.00003807246685e-07,
+        "residual_certificates": 7.899943739175797e-06,
+        "self_closure_certificates": 1.9000144675374031e-06,
+        "total": 0.174127500038594
+      }
+    },
+    "pickled_bytes": 7173,
+    "python_rss_delta_bytes": 0,
+    "postgres_container_memory_before": 167143014,
+    "postgres_container_memory_after": 167143014
+  },
+  "original_snapshot": {
+    "seconds": 0.0372,
+    "pickled_bytes": 2790
+  },
+  "python_rss_after_stacks_bytes": 73326592,
+  "finished_at": "2026-12-17T23:06:27Z",
+  "python_peak_rss_bytes": 73449472,
+  "raw_output": "results\\extensions\\structure\\preds-16.jsonl",
+  "relations": 1
+}

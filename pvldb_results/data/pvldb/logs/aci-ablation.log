@@ -1,0 +1,8 @@
+
+===== 2026-12-17T23:11:06+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_aci.py --ablation --datasets se-dba se-superuser se-unix --budget-ms 1000
+[E19v2] se-dba: 320 statements x 2 configurations (no-certificate, probe-only), 14.4s
+[E19v2] se-superuser: 320 statements x 2 configurations (no-certificate, probe-only), 32.8s
+[E19v2] se-unix: 320 statements x 2 configurations (no-certificate, probe-only), 20.3s
+report -> results\reports\ACI_V2_REPORT.md
+report -> results\reports\ACI_ABLATION.md
+report -> results\reports\figures\aci_ablation.png

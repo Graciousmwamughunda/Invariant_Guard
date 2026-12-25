@@ -1,0 +1,41 @@
+[
+  {
+    "label": "E15-stress-failures-crash",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_stress.py"
+    ],
+    "started": "2026-12-18T08:07:46+0800",
+    "finished": "2026-12-18T08:23:05+0800",
+    "exit_code": 0,
+    "wall_seconds": 919.127,
+    "harness_cpu_seconds": 474.828,
+    "harness_cpu_utilisation": 0.517,
+    "harness_peak_rss_bytes": 185544704,
+    "harness_mean_rss_bytes": 120232889,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.4866666666666668,
+        "cpu_percent_max": 3.99,
+        "mem_bytes_max": 240962764.8,
+        "samples": 90
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 60.35413793103446,
+        "cpu_percent_max": 94.89,
+        "mem_bytes_max": 357669273.6,
+        "samples": 87
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 2.089111111111112,
+        "cpu_percent_max": 5.44,
+        "mem_bytes_max": 11413875589.12,
+        "samples": 90
+      }
+    },
+    "database_bytes_before": 37089821450,
+    "database_bytes_after": 37089780490,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

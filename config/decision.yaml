@@ -1,0 +1,5 @@
+version: 1
+thresholds:
+  tau_escalate: 30.0
+  tau_block: 70.0
+

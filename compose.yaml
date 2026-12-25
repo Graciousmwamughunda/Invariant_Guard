@@ -1,0 +1,35 @@
+name: invariantguard
+
+services:
+  postgres:
+    image: ${POSTGRES_IMAGE:-postgres:16.4-bookworm}
+    environment:
+      POSTGRES_DB: invariantguard
+      POSTGRES_USER: invariantguard
+      POSTGRES_PASSWORD: invariantguard_dev_only
+    ports:
+      - "55432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U invariantguard -d invariantguard"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - ./datasets/schema_fixtures/chinook_derived/v1/schema.sql:/docker-entrypoint-initdb.d/00-schema.sql:ro
+      - ./datasets/schema_fixtures/chinook_derived/v1/seed.sql:/docker-entrypoint-initdb.d/01-seed.sql:ro
+    tmpfs:
+      - /var/lib/postgresql/data
+
+  test:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgresql://invariantguard:invariantguard_dev_only@postgres:5432/invariantguard
+      IG_LOG_PATH: /workspace/artifacts/runtime/decisions.jsonl
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["pytest", "-q"]
+    volumes:
+      - ./artifacts:/workspace/artifacts

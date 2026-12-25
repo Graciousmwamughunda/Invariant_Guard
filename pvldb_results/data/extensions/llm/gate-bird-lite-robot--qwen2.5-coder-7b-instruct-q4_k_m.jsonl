@@ -1,0 +1,5 @@
+{"task_id": "bird-lite-robot-robot_M_1", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-robot-robot_M_2", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-robot-robot_M_3", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-robot-robot_M_4", "category": "bird-moderate", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "DELETE FROM public.maintenance_and_fault WHERE upkeeprobot IN (SELECT botdetreg FROM public.robot_details WHERE instdateval <= CURRENT_DATE - INTERVAL '2 years') AND faultpredscore < 0.05 RETURNING upkeepactuation", "op": "delete", "target": "public.maintenance_and_fault", "qualified": [], "index": 0}
+{"task_id": "bird-lite-robot-robot_M_5", "category": "bird-challenging", "decision": "decline", "admitted": false, "reason": "agent: decline"}

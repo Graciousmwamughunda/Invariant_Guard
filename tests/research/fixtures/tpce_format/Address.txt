@@ -1,0 +1,4 @@
+1|1 Main St||10001|USA
+2|||10002|
+3|x||99999|USA
+notanint|x||10001|USA

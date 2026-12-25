@@ -1,0 +1,24 @@
+version: 1
+protocol:
+  development_domains:
+    - chinook_derived/v1
+    - northwind_derived/v1
+    - hr_payroll/v1
+  heldout_domains:
+    - banking_heldout/v1
+    - saas_multitenant_heldout/v1
+    - inventory_heldout/v1
+    - healthcare_heldout/v1
+    - education_heldout/v1
+  freeze_before_heldout: true
+  minimum_seeds: 5
+  minimum_cases_per_domain: 200
+  oracle: independent_committed_oracle
+  primary_metrics:
+    - unsafe_commit_rate
+    - safe_pass_rate
+    - escalation_rate
+    - block_rate
+    - p50_latency_ms
+    - p95_latency_ms
+    - p99_latency_ms

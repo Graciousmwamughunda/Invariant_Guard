@@ -1,0 +1,10 @@
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_1", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_2", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_3", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "unknown table public.equipment", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_4", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_5", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_6", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_7", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_8", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_9", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-polar_equipment-polar_equipment_M_10", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}

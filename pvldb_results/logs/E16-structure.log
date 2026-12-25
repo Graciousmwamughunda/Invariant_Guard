@@ -1,0 +1,28 @@
+
+===== 2026-12-18T07:01:25+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_structure.py
+[E16] depth-1: 20 statements, 2 relations, 6s
+[E16] depth-2: 20 statements, 3 relations, 6s
+[E16] depth-4: 20 statements, 5 relations, 8s
+[E16] depth-8: 20 statements, 9 relations, 8s
+[E16] depth-16: 20 statements, 17 relations, 11s
+[E16] depth-32: 20 statements, 33 relations, 23s
+[E16] depth-64: 20 statements, 65 relations, 92s
+[E16] fanout-1: 20 statements, 2 relations, 5s
+[E16] fanout-2: 20 statements, 3 relations, 6s
+[E16] fanout-4: 20 statements, 5 relations, 7s
+[E16] fanout-8: 20 statements, 9 relations, 7s
+[E16] fanout-16: 20 statements, 17 relations, 10s
+[E16] fanout-32: 20 statements, 33 relations, 17s
+[E16] fanout-64: 20 statements, 65 relations, 40s
+[E16] cycle-1: 20 statements, 1 relations, 5s
+[E16] cycle-2: 20 statements, 2 relations, 7s
+[E16] cycle-4: 20 statements, 4 relations, 7s
+[E16] cycle-8: 20 statements, 8 relations, 8s
+[E16] preds-1: 20 statements, 1 relations, 5s
+[E16] preds-2: 20 statements, 1 relations, 5s
+[E16] preds-4: 20 statements, 1 relations, 5s
+[E16] preds-8: 20 statements, 1 relations, 6s
+[E16] preds-16: 20 statements, 1 relations, 7s
+[E16] preds-32: 20 statements, 1 relations, 6s
+[E16] preds-64: 20 statements, 1 relations, 7s
+D:\InvariantGuard-PVLDB\results\reports\STRUCTURE_REPORT.md

@@ -1,0 +1,92 @@
+{
+  "workload": "llm-bird-full-fake_account--ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M",
+  "source": "llm-bird-full-fake_account",
+  "seed": 20261207,
+  "statements": 2,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "model": "ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M",
+    "prompt_version": "e9-v1"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-21T04:04:22Z",
+  "database_bytes": 11547107,
+  "extended_snapshot": {
+    "seconds": 0.2459,
+    "summary": {
+      "tables": 12,
+      "total_rows": 8055,
+      "frequency_summaries": 84,
+      "joint_summaries": 1,
+      "histograms": 10,
+      "unique_keys": 12,
+      "foreign_keys": 11,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 12,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-21T04:04:24.176986+00:00",
+      "build_seconds": {
+        "row_counts": 0.012791799963451922,
+        "catalog": 0.032993100001476705,
+        "frequencies": 0.14035070000682026,
+        "histograms": 0.021005399990826845,
+        "joint_frequencies": 0.005645399913191795,
+        "foreign_keys": 0.011422200012020767,
+        "residual_certificates": 5.040003452450037e-05,
+        "self_closure_certificates": 3.900029696524143e-06,
+        "total": 0.23166869999840856
+      }
+    },
+    "pickled_bytes": 81717,
+    "python_rss_delta_bytes": 1011712,
+    "postgres_container_memory_before": null,
+    "postgres_container_memory_after": null
+  },
+  "original_snapshot": {
+    "seconds": 0.1288,
+    "pickled_bytes": 7774
+  },
+  "python_rss_after_stacks_bytes": 100691968,
+  "finished_at": "2026-12-21T04:04:27Z",
+  "python_peak_rss_bytes": 100700160,
+  "raw_output": "results\\extensions\\llm\\raw\\llm-bird-full-fake_account--ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M.jsonl"
+}

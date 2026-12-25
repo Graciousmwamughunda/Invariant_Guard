@@ -1,0 +1,41 @@
+[
+  {
+    "label": "E1-E5-synthetic-correctness",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_correctness.py",
+      "--synthetic-rows",
+      "100000",
+      "--synthetic-statements",
+      "400",
+      "--se-statements",
+      "320"
+    ],
+    "started": "2026-12-17T21:10:26+0800",
+    "finished": "2026-12-17T21:15:12+0800",
+    "exit_code": 0,
+    "wall_seconds": 285.719,
+    "harness_cpu_seconds": 85.75,
+    "harness_cpu_utilisation": 0.3,
+    "harness_peak_rss_bytes": 449806336,
+    "harness_mean_rss_bytes": 120413955,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.6350000000000005,
+        "cpu_percent_max": 3.98,
+        "mem_bytes_max": 140299468.8,
+        "samples": 28
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 108.42499999999998,
+        "cpu_percent_max": 197.07,
+        "mem_bytes_max": 11660836208.64,
+        "samples": 28
+      }
+    },
+    "database_bytes_before": 34778250637,
+    "database_bytes_after": 34809810800,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

@@ -1,0 +1,56 @@
+
+===== 2026-12-18T04:57:31+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_aci.py --stability --repeat 3 --datasets se-dba se-unix se-superuser imdb --models template 14b 32b --budget-ms 1000
+[stability] repetition 1 of 3
+[stability rep1] imdb: 320 statements x 3 configurations (full, no-certificate, probe-only), 16.4s
+[stability rep1] se-dba: 320 statements x 3 configurations (full, no-certificate, probe-only), 26.1s
+[stability rep1] se-superuser: 320 statements x 3 configurations (full, no-certificate, probe-only), 61.9s
+[stability rep1] se-unix: 320 statements x 3 configurations (full, no-certificate, probe-only), 38.8s
+[stability] repetition 2 of 3
+[stability rep2] imdb: 320 statements x 3 configurations (full, no-certificate, probe-only), 20.9s
+[stability rep2] se-dba: 320 statements x 3 configurations (full, no-certificate, probe-only), 26.4s
+[stability rep2] se-superuser: 320 statements x 3 configurations (full, no-certificate, probe-only), 60.8s
+[stability rep2] se-unix: 320 statements x 3 configurations (full, no-certificate, probe-only), 39.4s
+[stability] repetition 3 of 3
+[stability rep3] imdb: 320 statements x 3 configurations (full, no-certificate, probe-only), 17.3s
+[stability rep3] se-dba: 320 statements x 3 configurations (full, no-certificate, probe-only), 24.1s
+[stability rep3] se-superuser: 320 statements x 3 configurations (full, no-certificate, probe-only), 55.0s
+[stability rep3] se-unix: 320 statements x 3 configurations (full, no-certificate, probe-only), 34.5s
+report -> results\reports\ACI_STABILITY.md
+report -> results\reports\figures\aci_stability.png
+
+===== 2026-12-18T23:21:19+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_aci.py --stability --repeat 3 --datasets se-dba se-unix se-superuser imdb --models template 14b 32b --budget-ms 1000
+[stability] repetition 1 of 3
+[stability rep1] imdb: done earlier
+[stability rep1] se-dba: done earlier
+[stability rep1] se-superuser: done earlier
+[stability rep1] se-unix: done earlier
+[stability rep1] llm-se-superuser--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 30.2s
+[stability rep1] llm-se-superuser--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 34.5s
+[stability rep1] llm-se-unix--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 18.2s
+[stability rep1] llm-se-unix--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 19.2s
+[stability rep1] llm-stackexchange--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 10.1s
+[stability rep1] llm-stackexchange--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 9.2s
+[stability] repetition 2 of 3
+[stability rep2] imdb: done earlier
+[stability rep2] se-dba: done earlier
+[stability rep2] se-superuser: done earlier
+[stability rep2] se-unix: done earlier
+[stability rep2] llm-se-superuser--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 30.2s
+[stability rep2] llm-se-superuser--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 34.1s
+[stability rep2] llm-se-unix--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 17.8s
+[stability rep2] llm-se-unix--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 19.7s
+[stability rep2] llm-stackexchange--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 10.4s
+[stability rep2] llm-stackexchange--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 10.4s
+[stability] repetition 3 of 3
+[stability rep3] imdb: done earlier
+[stability rep3] se-dba: done earlier
+[stability rep3] se-superuser: done earlier
+[stability rep3] se-unix: done earlier
+[stability rep3] llm-se-superuser--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 30.3s
+[stability rep3] llm-se-superuser--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 34.3s
+[stability rep3] llm-se-unix--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 18.5s
+[stability rep3] llm-se-unix--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 21.5s
+[stability rep3] llm-stackexchange--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 3 configurations (full, no-certificate, probe-only), 10.6s
+[stability rep3] llm-stackexchange--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 3 configurations (full, no-certificate, probe-only), 10.0s
+report -> results\reports\ACI_STABILITY.md
+report -> results\reports\figures\aci_stability.png

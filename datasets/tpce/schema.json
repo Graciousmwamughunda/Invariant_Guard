@@ -1,0 +1,2686 @@
+{
+ "tables": [
+  {
+   "name": "account_permission",
+   "prefix": "AP_",
+   "columns": [
+    {
+     "name": "ap_ca_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "CA_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ap_acl",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ap_tax_id",
+     "spec_type": "CHAR(20)",
+     "type": "varchar(20)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ap_l_name",
+     "spec_type": "CHAR(25)",
+     "type": "varchar(25)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ap_f_name",
+     "spec_type": "CHAR(20)",
+     "type": "varchar(20)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "ap_ca_id",
+    "ap_tax_id"
+   ]
+  },
+  {
+   "name": "customer",
+   "prefix": "C_",
+   "columns": [
+    {
+     "name": "c_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_tax_id",
+     "spec_type": "CHAR(20)",
+     "type": "varchar(20)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_st_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": false,
+     "fk": "ST_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_l_name",
+     "spec_type": "CHAR(25)",
+     "type": "varchar(25)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_f_name",
+     "spec_type": "CHAR(20)",
+     "type": "varchar(20)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_m_name",
+     "spec_type": "CHAR(1)",
+     "type": "varchar(1)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_gndr",
+     "spec_type": "CHAR(1)",
+     "type": "varchar(1)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_tier",
+     "spec_type": "NUM(1)",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "1,2,3"
+    },
+    {
+     "name": "c_dob",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_ad_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "AD_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_ctry_1",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_area_1",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_local_1",
+     "spec_type": "CHAR(10)",
+     "type": "varchar(10)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_ext_1",
+     "spec_type": "CHAR(5)",
+     "type": "varchar(5)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_ctry_2",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_area_2",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_local_2",
+     "spec_type": "CHAR(10)",
+     "type": "varchar(10)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_ext_2",
+     "spec_type": "CHAR(5)",
+     "type": "varchar(5)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_ctry_3",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_area_3",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_local_3",
+     "spec_type": "CHAR(10)",
+     "type": "varchar(10)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_ext_3",
+     "spec_type": "CHAR(5)",
+     "type": "varchar(5)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_email_1",
+     "spec_type": "CHAR(50)",
+     "type": "varchar(50)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "c_email_2",
+     "spec_type": "CHAR(50)",
+     "type": "varchar(50)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "c_id"
+   ]
+  },
+  {
+   "name": "customer_account",
+   "prefix": "CA_",
+   "columns": [
+    {
+     "name": "ca_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ca_b_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "B_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ca_c_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "C_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ca_name",
+     "spec_type": "CHAR(50)",
+     "type": "varchar(50)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ca_tax_st",
+     "spec_type": "NUM(1)",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "0,1,2"
+    },
+    {
+     "name": "ca_bal",
+     "spec_type": "BALANCE_T",
+     "type": "numeric(12,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "ca_id"
+   ]
+  },
+  {
+   "name": "customer_taxrate",
+   "prefix": "CX_",
+   "columns": [
+    {
+     "name": "cx_tx_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": true,
+     "fk": "TX_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "cx_c_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "C_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "cx_tx_id",
+    "cx_c_id"
+   ]
+  },
+  {
+   "name": "holding",
+   "prefix": "H_",
+   "columns": [
+    {
+     "name": "h_t_id",
+     "spec_type": "TRADE_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "T_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "h_ca_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "HS_",
+     "fk_composite": true,
+     "in_list": null
+    },
+    {
+     "name": "h_s_symb",
+     "spec_type": "CHAR(15)",
+     "type": "varchar(15)",
+     "not_null": true,
+     "pk": false,
+     "fk": "HS_",
+     "fk_composite": true,
+     "in_list": null
+    },
+    {
+     "name": "h_dts",
+     "spec_type": "DATETIME",
+     "type": "timestamp",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "h_price",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "h_qty",
+     "spec_type": "S_QTY_T",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "h_t_id"
+   ]
+  },
+  {
+   "name": "holding_history",
+   "prefix": "HH_",
+   "columns": [
+    {
+     "name": "hh_h_t_id",
+     "spec_type": "TRADE_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "T_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "hh_t_id",
+     "spec_type": "TRADE_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "T_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "hh_h_t_id",
+    "hh_t_id"
+   ]
+  },
+  {
+   "name": "holding_summary",
+   "prefix": "HS_",
+   "columns": [
+    {
+     "name": "hs_ca_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "CA_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "hs_s_symb",
+     "spec_type": "CHAR(15)",
+     "type": "varchar(15)",
+     "not_null": true,
+     "pk": true,
+     "fk": "S_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "hs_ca_id",
+    "hs_s_symb"
+   ]
+  },
+  {
+   "name": "watch_item",
+   "prefix": "WI_",
+   "columns": [
+    {
+     "name": "wi_wl_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "WL_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "wi_s_symb",
+     "spec_type": "CHAR(15)",
+     "type": "varchar(15)",
+     "not_null": true,
+     "pk": true,
+     "fk": "S_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "wi_wl_id",
+    "wi_s_symb"
+   ]
+  },
+  {
+   "name": "watch_list",
+   "prefix": "WL_",
+   "columns": [
+    {
+     "name": "wl_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "wl_c_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "C_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "wl_id"
+   ]
+  },
+  {
+   "name": "broker",
+   "prefix": "B_",
+   "columns": [
+    {
+     "name": "b_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "b_st_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": false,
+     "fk": "ST_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "b_name",
+     "spec_type": "CHAR(49)",
+     "type": "varchar(49)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "b_num_trades",
+     "spec_type": "NUM(9)",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "b_comm_total",
+     "spec_type": "BALANCE_T",
+     "type": "numeric(12,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "b_id"
+   ]
+  },
+  {
+   "name": "cash_transaction",
+   "prefix": "CT_",
+   "columns": [
+    {
+     "name": "ct_t_id",
+     "spec_type": "TRADE_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "T_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ct_dts",
+     "spec_type": "DATETIME",
+     "type": "timestamp",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ct_amt",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ct_name",
+     "spec_type": "CHAR(100)",
+     "type": "varchar(100)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "ct_t_id"
+   ]
+  },
+  {
+   "name": "charge",
+   "prefix": "CH_",
+   "columns": [
+    {
+     "name": "ch_tt_id",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": true,
+     "pk": true,
+     "fk": "TT_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ch_c_tier",
+     "spec_type": "NUM(1)",
+     "type": "integer",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "1,2,3"
+    },
+    {
+     "name": "ch_chrg",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "ch_tt_id",
+    "ch_c_tier"
+   ]
+  },
+  {
+   "name": "commission_rate",
+   "prefix": "CR_",
+   "columns": [
+    {
+     "name": "cr_c_tier",
+     "spec_type": "NUM(1)",
+     "type": "integer",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "1,2,3"
+    },
+    {
+     "name": "cr_tt_id",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": true,
+     "pk": true,
+     "fk": "TT_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "cr_ex_id",
+     "spec_type": "CHAR(6)",
+     "type": "varchar(6)",
+     "not_null": true,
+     "pk": true,
+     "fk": "EX_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "cr_from_qty",
+     "spec_type": "S_QTY_T",
+     "type": "integer",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "cr_to_qty",
+     "spec_type": "S_QTY_T",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "cr_rate",
+     "spec_type": "NUM(5,2)",
+     "type": "numeric(5,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "cr_c_tier",
+    "cr_tt_id",
+    "cr_ex_id",
+    "cr_from_qty"
+   ]
+  },
+  {
+   "name": "settlement",
+   "prefix": "SE_",
+   "columns": [
+    {
+     "name": "se_t_id",
+     "spec_type": "TRADE_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "T_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "se_cash_type",
+     "spec_type": "CHAR(40)",
+     "type": "varchar(40)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "se_cash_due_date",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "se_amt",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "se_t_id"
+   ]
+  },
+  {
+   "name": "trade",
+   "prefix": "T_",
+   "columns": [
+    {
+     "name": "t_id",
+     "spec_type": "TRADE_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_dts",
+     "spec_type": "DATETIME",
+     "type": "timestamp",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_st_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": false,
+     "fk": "ST_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_tt_id",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": true,
+     "pk": false,
+     "fk": "TT_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_is_cash",
+     "spec_type": "BOOLEAN",
+     "type": "boolean",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "0, 1"
+    },
+    {
+     "name": "t_s_symb",
+     "spec_type": "CHAR(15)",
+     "type": "varchar(15)",
+     "not_null": true,
+     "pk": false,
+     "fk": "S_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_qty",
+     "spec_type": "S_QTY_T",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_bid_price",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_ca_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "CA_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_exec_name",
+     "spec_type": "CHAR(49)",
+     "type": "varchar(49)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_trade_price",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_chrg",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_comm",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_tax",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "t_lifo",
+     "spec_type": "BOOLEAN",
+     "type": "boolean",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "0, 1"
+    }
+   ],
+   "primary_key": [
+    "t_id"
+   ]
+  },
+  {
+   "name": "trade_history",
+   "prefix": "TH_",
+   "columns": [
+    {
+     "name": "th_t_id",
+     "spec_type": "TRADE_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "T_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "th_dts",
+     "spec_type": "DATETIME",
+     "type": "timestamp",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "th_st_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": true,
+     "fk": "ST_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "th_t_id",
+    "th_st_id"
+   ]
+  },
+  {
+   "name": "trade_request",
+   "prefix": "TR_",
+   "columns": [
+    {
+     "name": "tr_t_id",
+     "spec_type": "TRADE_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "T_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tr_tt_id",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": true,
+     "pk": false,
+     "fk": "TT_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tr_s_symb",
+     "spec_type": "CHAR(15)",
+     "type": "varchar(15)",
+     "not_null": true,
+     "pk": false,
+     "fk": "S_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tr_qty",
+     "spec_type": "S_QTY_T",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tr_bid_price",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tr_b_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "B_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "tr_t_id"
+   ]
+  },
+  {
+   "name": "trade_type",
+   "prefix": "TT_",
+   "columns": [
+    {
+     "name": "tt_id",
+     "spec_type": "CHAR(3)",
+     "type": "varchar(3)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tt_name",
+     "spec_type": "CHAR(12)",
+     "type": "varchar(12)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tt_is_sell",
+     "spec_type": "BOOLEAN",
+     "type": "boolean",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "0, 1"
+    },
+    {
+     "name": "tt_is_mrkt",
+     "spec_type": "BOOLEAN",
+     "type": "boolean",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "0, 1"
+    }
+   ],
+   "primary_key": [
+    "tt_id"
+   ]
+  },
+  {
+   "name": "company",
+   "prefix": "CO_",
+   "columns": [
+    {
+     "name": "co_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "co_st_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": false,
+     "fk": "ST_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "co_name",
+     "spec_type": "CHAR(60)",
+     "type": "varchar(60)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "co_in_id",
+     "spec_type": "CHAR(2)",
+     "type": "varchar(2)",
+     "not_null": true,
+     "pk": false,
+     "fk": "IN_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "co_sp_rate",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "co_ceo",
+     "spec_type": "CHAR(46)",
+     "type": "varchar(46)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "co_ad_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "AD_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "co_desc",
+     "spec_type": "CHAR(150)",
+     "type": "varchar(150)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "co_open_date",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "co_id"
+   ]
+  },
+  {
+   "name": "company_competitor",
+   "prefix": "CP_",
+   "columns": [
+    {
+     "name": "cp_co_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "CO_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "cp_comp_co_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "CO_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "cp_in_id",
+     "spec_type": "CHAR(2)",
+     "type": "varchar(2)",
+     "not_null": true,
+     "pk": true,
+     "fk": "IN_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "cp_co_id",
+    "cp_comp_co_id",
+    "cp_in_id"
+   ]
+  },
+  {
+   "name": "daily_market",
+   "prefix": "DM_",
+   "columns": [
+    {
+     "name": "dm_date",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "dm_s_symb",
+     "spec_type": "CHAR(15)",
+     "type": "varchar(15)",
+     "not_null": true,
+     "pk": true,
+     "fk": "S_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "dm_close",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "dm_high",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "dm_low",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "dm_vol",
+     "spec_type": "S_COUNT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "dm_date",
+    "dm_s_symb"
+   ]
+  },
+  {
+   "name": "exchange",
+   "prefix": "EX_",
+   "columns": [
+    {
+     "name": "ex_id",
+     "spec_type": "CHAR(6)",
+     "type": "varchar(6)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ex_name",
+     "spec_type": "CHAR(100)",
+     "type": "varchar(100)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ex_num_symb",
+     "spec_type": "NUM(6)",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ex_open",
+     "spec_type": "NUM(4)",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ex_close",
+     "spec_type": "NUM(4)",
+     "type": "integer",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ex_desc",
+     "spec_type": "CHAR(150)",
+     "type": "varchar(150)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ex_ad_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "AD_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "ex_id"
+   ]
+  },
+  {
+   "name": "financial",
+   "prefix": "FI_",
+   "columns": [
+    {
+     "name": "fi_co_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "CO_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_year",
+     "spec_type": "NUM(4)",
+     "type": "integer",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_qtr",
+     "spec_type": "NUM(1)",
+     "type": "integer",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": "1,2,3,4"
+    },
+    {
+     "name": "fi_qtr_start_date",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_revenue",
+     "spec_type": "FIN_AGG_T",
+     "type": "numeric(15,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_net_earn",
+     "spec_type": "FIN_AGG_T",
+     "type": "numeric(15,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_basic_eps",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_dilut_eps",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_margin",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_inventory",
+     "spec_type": "FIN_AGG_T",
+     "type": "numeric(15,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_assets",
+     "spec_type": "FIN_AGG_T",
+     "type": "numeric(15,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_liability",
+     "spec_type": "FIN_AGG_T",
+     "type": "numeric(15,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_out_basic",
+     "spec_type": "S_COUNT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "fi_out_dilut",
+     "spec_type": "S_COUNT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "fi_co_id",
+    "fi_year",
+    "fi_qtr"
+   ]
+  },
+  {
+   "name": "industry",
+   "prefix": "IN_",
+   "columns": [
+    {
+     "name": "in_id",
+     "spec_type": "CHAR(2)",
+     "type": "varchar(2)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "in_name",
+     "spec_type": "CHAR(50)",
+     "type": "varchar(50)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "in_sc_id",
+     "spec_type": "CHAR(2)",
+     "type": "varchar(2)",
+     "not_null": true,
+     "pk": false,
+     "fk": "SC_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "in_id"
+   ]
+  },
+  {
+   "name": "last_trade",
+   "prefix": "LT_",
+   "columns": [
+    {
+     "name": "lt_s_symb",
+     "spec_type": "CHAR(15)",
+     "type": "varchar(15)",
+     "not_null": true,
+     "pk": true,
+     "fk": "S_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "lt_dts",
+     "spec_type": "DATETIME",
+     "type": "timestamp",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "lt_price",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "lt_open_price",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "lt_vol",
+     "spec_type": "S_COUNT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "lt_s_symb"
+   ]
+  },
+  {
+   "name": "news_item",
+   "prefix": "NI_",
+   "columns": [
+    {
+     "name": "ni_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ni_headline",
+     "spec_type": "CHAR(80)",
+     "type": "varchar(80)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ni_summary",
+     "spec_type": "CHAR(255)",
+     "type": "varchar(255)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ni_dts",
+     "spec_type": "DATETIME",
+     "type": "timestamp",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ni_source",
+     "spec_type": "CHAR(30)",
+     "type": "varchar(30)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ni_author",
+     "spec_type": "CHAR(30)",
+     "type": "varchar(30)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "ni_id"
+   ]
+  },
+  {
+   "name": "news_xref",
+   "prefix": "NX_",
+   "columns": [
+    {
+     "name": "nx_ni_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "NI_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "nx_co_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": "CO_",
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "nx_ni_id",
+    "nx_co_id"
+   ]
+  },
+  {
+   "name": "sector",
+   "prefix": "SC_",
+   "columns": [
+    {
+     "name": "sc_id",
+     "spec_type": "CHAR(2)",
+     "type": "varchar(2)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "sc_name",
+     "spec_type": "CHAR(30)",
+     "type": "varchar(30)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "sc_id"
+   ]
+  },
+  {
+   "name": "security",
+   "prefix": "S_",
+   "columns": [
+    {
+     "name": "s_symb",
+     "spec_type": "CHAR(15)",
+     "type": "varchar(15)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_issue",
+     "spec_type": "CHAR(6)",
+     "type": "varchar(6)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_st_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": false,
+     "fk": "ST_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_name",
+     "spec_type": "CHAR(70)",
+     "type": "varchar(70)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_ex_id",
+     "spec_type": "CHAR(6)",
+     "type": "varchar(6)",
+     "not_null": true,
+     "pk": false,
+     "fk": "EX_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_co_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": "CO_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_num_out",
+     "spec_type": "S_COUNT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_start_date",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_exch_date",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_pe",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_52wk_high",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_52wk_high_date",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_52wk_low",
+     "spec_type": "S_PRICE_T",
+     "type": "numeric(8,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_52wk_low_date",
+     "spec_type": "DATE",
+     "type": "date",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_dividend",
+     "spec_type": "VALUE_T",
+     "type": "numeric(10,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "s_yield",
+     "spec_type": "NUM(5,2)",
+     "type": "numeric(5,2)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "s_symb"
+   ]
+  },
+  {
+   "name": "address",
+   "prefix": "AD_",
+   "columns": [
+    {
+     "name": "ad_id",
+     "spec_type": "IDENT_T",
+     "type": "bigint",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ad_line1",
+     "spec_type": "CHAR(80)",
+     "type": "varchar(80)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ad_line2",
+     "spec_type": "CHAR(80)",
+     "type": "varchar(80)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ad_zc_code",
+     "spec_type": "CHAR(12)",
+     "type": "varchar(12)",
+     "not_null": true,
+     "pk": false,
+     "fk": "ZC_",
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "ad_ctry",
+     "spec_type": "CHAR(80)",
+     "type": "varchar(80)",
+     "not_null": false,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "ad_id"
+   ]
+  },
+  {
+   "name": "status_type",
+   "prefix": "ST_",
+   "columns": [
+    {
+     "name": "st_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "st_name",
+     "spec_type": "CHAR(10)",
+     "type": "varchar(10)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "st_id"
+   ]
+  },
+  {
+   "name": "taxrate",
+   "prefix": "TX_",
+   "columns": [
+    {
+     "name": "tx_id",
+     "spec_type": "CHAR(4)",
+     "type": "varchar(4)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tx_name",
+     "spec_type": "CHAR(50)",
+     "type": "varchar(50)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "tx_rate",
+     "spec_type": "NUM(6,5)",
+     "type": "numeric(6,5)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "tx_id"
+   ]
+  },
+  {
+   "name": "zip_code",
+   "prefix": "ZC_",
+   "columns": [
+    {
+     "name": "zc_code",
+     "spec_type": "CHAR(12)",
+     "type": "varchar(12)",
+     "not_null": true,
+     "pk": true,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "zc_town",
+     "spec_type": "CHAR(80)",
+     "type": "varchar(80)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    },
+    {
+     "name": "zc_div",
+     "spec_type": "CHAR(80)",
+     "type": "varchar(80)",
+     "not_null": true,
+     "pk": false,
+     "fk": null,
+     "fk_composite": false,
+     "in_list": null
+    }
+   ],
+   "primary_key": [
+    "zc_code"
+   ]
+  }
+ ],
+ "foreign_keys": [
+  {
+   "child": "account_permission",
+   "columns": [
+    "ap_ca_id"
+   ],
+   "parent": "customer_account",
+   "parent_columns": [
+    "ca_id"
+   ]
+  },
+  {
+   "child": "customer",
+   "columns": [
+    "c_st_id"
+   ],
+   "parent": "status_type",
+   "parent_columns": [
+    "st_id"
+   ]
+  },
+  {
+   "child": "customer",
+   "columns": [
+    "c_ad_id"
+   ],
+   "parent": "address",
+   "parent_columns": [
+    "ad_id"
+   ]
+  },
+  {
+   "child": "customer_account",
+   "columns": [
+    "ca_b_id"
+   ],
+   "parent": "broker",
+   "parent_columns": [
+    "b_id"
+   ]
+  },
+  {
+   "child": "customer_account",
+   "columns": [
+    "ca_c_id"
+   ],
+   "parent": "customer",
+   "parent_columns": [
+    "c_id"
+   ]
+  },
+  {
+   "child": "customer_taxrate",
+   "columns": [
+    "cx_tx_id"
+   ],
+   "parent": "taxrate",
+   "parent_columns": [
+    "tx_id"
+   ]
+  },
+  {
+   "child": "customer_taxrate",
+   "columns": [
+    "cx_c_id"
+   ],
+   "parent": "customer",
+   "parent_columns": [
+    "c_id"
+   ]
+  },
+  {
+   "child": "holding",
+   "columns": [
+    "h_t_id"
+   ],
+   "parent": "trade",
+   "parent_columns": [
+    "t_id"
+   ]
+  },
+  {
+   "child": "holding",
+   "columns": [
+    "h_ca_id",
+    "h_s_symb"
+   ],
+   "parent": "holding_summary",
+   "parent_columns": [
+    "hs_ca_id",
+    "hs_s_symb"
+   ]
+  },
+  {
+   "child": "holding_history",
+   "columns": [
+    "hh_h_t_id"
+   ],
+   "parent": "trade",
+   "parent_columns": [
+    "t_id"
+   ]
+  },
+  {
+   "child": "holding_history",
+   "columns": [
+    "hh_t_id"
+   ],
+   "parent": "trade",
+   "parent_columns": [
+    "t_id"
+   ]
+  },
+  {
+   "child": "holding_summary",
+   "columns": [
+    "hs_ca_id"
+   ],
+   "parent": "customer_account",
+   "parent_columns": [
+    "ca_id"
+   ]
+  },
+  {
+   "child": "holding_summary",
+   "columns": [
+    "hs_s_symb"
+   ],
+   "parent": "security",
+   "parent_columns": [
+    "s_symb"
+   ]
+  },
+  {
+   "child": "watch_item",
+   "columns": [
+    "wi_wl_id"
+   ],
+   "parent": "watch_list",
+   "parent_columns": [
+    "wl_id"
+   ]
+  },
+  {
+   "child": "watch_item",
+   "columns": [
+    "wi_s_symb"
+   ],
+   "parent": "security",
+   "parent_columns": [
+    "s_symb"
+   ]
+  },
+  {
+   "child": "watch_list",
+   "columns": [
+    "wl_c_id"
+   ],
+   "parent": "customer",
+   "parent_columns": [
+    "c_id"
+   ]
+  },
+  {
+   "child": "broker",
+   "columns": [
+    "b_st_id"
+   ],
+   "parent": "status_type",
+   "parent_columns": [
+    "st_id"
+   ]
+  },
+  {
+   "child": "cash_transaction",
+   "columns": [
+    "ct_t_id"
+   ],
+   "parent": "trade",
+   "parent_columns": [
+    "t_id"
+   ]
+  },
+  {
+   "child": "charge",
+   "columns": [
+    "ch_tt_id"
+   ],
+   "parent": "trade_type",
+   "parent_columns": [
+    "tt_id"
+   ]
+  },
+  {
+   "child": "commission_rate",
+   "columns": [
+    "cr_tt_id"
+   ],
+   "parent": "trade_type",
+   "parent_columns": [
+    "tt_id"
+   ]
+  },
+  {
+   "child": "commission_rate",
+   "columns": [
+    "cr_ex_id"
+   ],
+   "parent": "exchange",
+   "parent_columns": [
+    "ex_id"
+   ]
+  },
+  {
+   "child": "settlement",
+   "columns": [
+    "se_t_id"
+   ],
+   "parent": "trade",
+   "parent_columns": [
+    "t_id"
+   ]
+  },
+  {
+   "child": "trade",
+   "columns": [
+    "t_st_id"
+   ],
+   "parent": "status_type",
+   "parent_columns": [
+    "st_id"
+   ]
+  },
+  {
+   "child": "trade",
+   "columns": [
+    "t_tt_id"
+   ],
+   "parent": "trade_type",
+   "parent_columns": [
+    "tt_id"
+   ]
+  },
+  {
+   "child": "trade",
+   "columns": [
+    "t_s_symb"
+   ],
+   "parent": "security",
+   "parent_columns": [
+    "s_symb"
+   ]
+  },
+  {
+   "child": "trade",
+   "columns": [
+    "t_ca_id"
+   ],
+   "parent": "customer_account",
+   "parent_columns": [
+    "ca_id"
+   ]
+  },
+  {
+   "child": "trade_history",
+   "columns": [
+    "th_t_id"
+   ],
+   "parent": "trade",
+   "parent_columns": [
+    "t_id"
+   ]
+  },
+  {
+   "child": "trade_history",
+   "columns": [
+    "th_st_id"
+   ],
+   "parent": "status_type",
+   "parent_columns": [
+    "st_id"
+   ]
+  },
+  {
+   "child": "trade_request",
+   "columns": [
+    "tr_t_id"
+   ],
+   "parent": "trade",
+   "parent_columns": [
+    "t_id"
+   ]
+  },
+  {
+   "child": "trade_request",
+   "columns": [
+    "tr_tt_id"
+   ],
+   "parent": "trade_type",
+   "parent_columns": [
+    "tt_id"
+   ]
+  },
+  {
+   "child": "trade_request",
+   "columns": [
+    "tr_s_symb"
+   ],
+   "parent": "security",
+   "parent_columns": [
+    "s_symb"
+   ]
+  },
+  {
+   "child": "trade_request",
+   "columns": [
+    "tr_b_id"
+   ],
+   "parent": "broker",
+   "parent_columns": [
+    "b_id"
+   ]
+  },
+  {
+   "child": "company",
+   "columns": [
+    "co_st_id"
+   ],
+   "parent": "status_type",
+   "parent_columns": [
+    "st_id"
+   ]
+  },
+  {
+   "child": "company",
+   "columns": [
+    "co_in_id"
+   ],
+   "parent": "industry",
+   "parent_columns": [
+    "in_id"
+   ]
+  },
+  {
+   "child": "company",
+   "columns": [
+    "co_ad_id"
+   ],
+   "parent": "address",
+   "parent_columns": [
+    "ad_id"
+   ]
+  },
+  {
+   "child": "company_competitor",
+   "columns": [
+    "cp_co_id"
+   ],
+   "parent": "company",
+   "parent_columns": [
+    "co_id"
+   ]
+  },
+  {
+   "child": "company_competitor",
+   "columns": [
+    "cp_comp_co_id"
+   ],
+   "parent": "company",
+   "parent_columns": [
+    "co_id"
+   ]
+  },
+  {
+   "child": "company_competitor",
+   "columns": [
+    "cp_in_id"
+   ],
+   "parent": "industry",
+   "parent_columns": [
+    "in_id"
+   ]
+  },
+  {
+   "child": "daily_market",
+   "columns": [
+    "dm_s_symb"
+   ],
+   "parent": "security",
+   "parent_columns": [
+    "s_symb"
+   ]
+  },
+  {
+   "child": "exchange",
+   "columns": [
+    "ex_ad_id"
+   ],
+   "parent": "address",
+   "parent_columns": [
+    "ad_id"
+   ]
+  },
+  {
+   "child": "financial",
+   "columns": [
+    "fi_co_id"
+   ],
+   "parent": "company",
+   "parent_columns": [
+    "co_id"
+   ]
+  },
+  {
+   "child": "industry",
+   "columns": [
+    "in_sc_id"
+   ],
+   "parent": "sector",
+   "parent_columns": [
+    "sc_id"
+   ]
+  },
+  {
+   "child": "last_trade",
+   "columns": [
+    "lt_s_symb"
+   ],
+   "parent": "security",
+   "parent_columns": [
+    "s_symb"
+   ]
+  },
+  {
+   "child": "news_xref",
+   "columns": [
+    "nx_ni_id"
+   ],
+   "parent": "news_item",
+   "parent_columns": [
+    "ni_id"
+   ]
+  },
+  {
+   "child": "news_xref",
+   "columns": [
+    "nx_co_id"
+   ],
+   "parent": "company",
+   "parent_columns": [
+    "co_id"
+   ]
+  },
+  {
+   "child": "security",
+   "columns": [
+    "s_st_id"
+   ],
+   "parent": "status_type",
+   "parent_columns": [
+    "st_id"
+   ]
+  },
+  {
+   "child": "security",
+   "columns": [
+    "s_ex_id"
+   ],
+   "parent": "exchange",
+   "parent_columns": [
+    "ex_id"
+   ]
+  },
+  {
+   "child": "security",
+   "columns": [
+    "s_co_id"
+   ],
+   "parent": "company",
+   "parent_columns": [
+    "co_id"
+   ]
+  },
+  {
+   "child": "address",
+   "columns": [
+    "ad_zc_code"
+   ],
+   "parent": "zip_code",
+   "parent_columns": [
+    "zc_code"
+   ]
+  }
+ ],
+ "source": {
+  "document": "TPC Benchmark E Standard Specification v1.14.0, clause 2.2",
+  "sha256": "e1606615bc36f39d77a395291f2396f2ad63ded2b7c87d4ec8513b49ab5c7f83",
+  "generator": "scripts/tpce_schema_from_spec.py"
+ }
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "label": "E20-contention-synthetic",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_contention.py",
+      "--parts",
+      "synthetic"
+    ],
+    "started": "2026-12-18T08:23:05+0800",
+    "finished": "2026-12-18T08:30:04+0800",
+    "exit_code": 0,
+    "wall_seconds": 418.994,
+    "harness_cpu_seconds": 287.422,
+    "harness_cpu_utilisation": 0.686,
+    "harness_peak_rss_bytes": 167641088,
+    "harness_mean_rss_bytes": 130370367,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.4702439024390241,
+        "cpu_percent_max": 3.77,
+        "mem_bytes_max": 241172480.0,
+        "samples": 41
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 62.09146341463413,
+        "cpu_percent_max": 115.4,
+        "mem_bytes_max": 156552396.8,
+        "samples": 41
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 1.87609756097561,
+        "cpu_percent_max": 4.06,
+        "mem_bytes_max": 11413875589.12,
+        "samples": 41
+      }
+    },
+    "database_bytes_before": 37089780490,
+    "database_bytes_after": 37089780490,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

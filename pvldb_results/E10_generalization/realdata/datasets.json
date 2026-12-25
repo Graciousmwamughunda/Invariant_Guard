@@ -1,0 +1,74 @@
+{
+ "se-dba": {
+  "imported": true,
+  "database": "ig_se_dba",
+  "licence": "CC BY-SA 4.0 (Stack Exchange data dump, archive.org)",
+  "database_bytes": 2200433123,
+  "tables": {
+   "se.users": 248141,
+   "se.posts": 243410,
+   "se.comments": 347838,
+   "se.votes": 911783,
+   "se.badges": 429421,
+   "se.postlinks": 20194,
+   "se.posthistory": 833657,
+   "se.tags": 1242
+  },
+  "rows_total": 3035686,
+  "foreign_keys": 15
+ },
+ "se-unix": {
+  "imported": true,
+  "database": "ig_se_unix",
+  "licence": "CC BY-SA 4.0 (Stack Exchange data dump, archive.org)",
+  "database_bytes": 3525194211,
+  "tables": {
+   "se.users": 552402,
+   "se.posts": 593538,
+   "se.comments": 994140,
+   "se.votes": 3153646,
+   "se.badges": 1024361,
+   "se.postlinks": 66683,
+   "se.posthistory": 1913289,
+   "se.tags": 2816
+  },
+  "rows_total": 8300875,
+  "foreign_keys": 15
+ },
+ "se-superuser": {
+  "imported": true,
+  "database": "ig_se_superuser",
+  "licence": "CC BY-SA 4.0 (Stack Exchange data dump, archive.org)",
+  "database_bytes": 5813432803,
+  "tables": {
+   "se.users": 1574447,
+   "se.posts": 1245418,
+   "se.comments": 1896416,
+   "se.votes": 5398644,
+   "se.badges": 2288491,
+   "se.postlinks": 90722,
+   "se.posthistory": 3604762,
+   "se.tags": 5643
+  },
+  "rows_total": 16104543,
+  "foreign_keys": 15
+ },
+ "imdb": {
+  "imported": true,
+  "database": "ig_imdb",
+  "licence": "IMDb non-commercial datasets: personal and non-commercial use only",
+  "database_bytes": 21259981283,
+  "tables": {
+   "imdb.title": 13041328,
+   "imdb.person": 15871547,
+   "imdb.title_aka": 60871388,
+   "imdb.principal": 103245838,
+   "imdb.title_director": 9627171,
+   "imdb.title_writer": 15293876,
+   "imdb.episode": 10101053,
+   "imdb.rating": 1740438
+  },
+  "rows_total": 229792639,
+  "foreign_keys": 10
+ }
+}

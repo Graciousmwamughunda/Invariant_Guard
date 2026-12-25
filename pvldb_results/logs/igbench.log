@@ -1,0 +1,15 @@
+
+===== 2026-12-18T07:06:43+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_igbench_ablations.py --out-dir results/extensions/igbench-seqfix
+original: 8.3s
+fixed: 9.7s
+fixed+atoms: 9.1s
+fixed+r6: 9.1s
+fixed+r7: 9.7s
+fixed+r8: 9.2s
+fixed+interval: 10.3s
+all: 9.3s
+all-minus-atoms: 8.8s
+all-minus-r6: 8.7s
+all-minus-r7: 8.5s
+all-minus-r8: 9.0s
+all-minus-interval: 8.7s

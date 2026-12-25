@@ -1,0 +1,47 @@
+{
+  "database": "ig_se_dba",
+  "build_seconds": 13.81,
+  "built_at": "2026-12-17T15:02:24Z",
+  "tables": {
+    "se.badges": {
+      "rows": 429421,
+      "columns_with_stats": 6,
+      "columns": 7
+    },
+    "se.comments": {
+      "rows": 347838,
+      "columns_with_stats": 7,
+      "columns": 9
+    },
+    "se.posthistory": {
+      "rows": 833657,
+      "columns_with_stats": 9,
+      "columns": 11
+    },
+    "se.postlinks": {
+      "rows": 20194,
+      "columns_with_stats": 5,
+      "columns": 6
+    },
+    "se.posts": {
+      "rows": 243410,
+      "columns_with_stats": 22,
+      "columns": 24
+    },
+    "se.tags": {
+      "rows": 1242,
+      "columns_with_stats": 7,
+      "columns": 8
+    },
+    "se.users": {
+      "rows": 248141,
+      "columns_with_stats": 13,
+      "columns": 15
+    },
+    "se.votes": {
+      "rows": 911783,
+      "columns_with_stats": 6,
+      "columns": 7
+    }
+  }
+}

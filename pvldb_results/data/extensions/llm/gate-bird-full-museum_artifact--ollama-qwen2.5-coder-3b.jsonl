@@ -1,0 +1,10 @@
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_1", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "unknown or ambiguous table: artifactscore, conditionassessments, conservationandmaintenance", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_2", "category": "bird-na", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_3", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: AlterTableStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_4", "category": "bird-na", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_5", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: SelectStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_6", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "unknown or ambiguous table: exhibitionhalls", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_7", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: SelectStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_8", "category": "bird-na", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_9", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: SelectStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-museum_artifact-museum_artifact_M_10", "category": "bird-na", "decision": "truncated", "admitted": false, "reason": "agent: truncated"}

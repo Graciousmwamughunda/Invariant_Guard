@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-mental-mental_M_1", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-mental-mental_M_2", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-mental-mental_M_3", "category": "bird-moderate", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "DELETE FROM public.treatmentoutcomes AS txout WHERE EXISTS (SELECT 1 FROM public.encounters AS enc WHERE enc.enckey = txout.txref AND enc.timemark < (now() - CAST('60 days' AS interval))) AND EXISTS (SELECT 1 FROM public.treatmentbasics AS txbas WHERE txbas.txkey = txout.txref AND txbas.txadh = 'Non-compliant' AND txbas.medadh = 'Non-compliant')", "op": "delete", "target": "public.treatmentoutcomes", "qualified": ["public.treatmentoutcomes", "public.encounters", "public.treatmentbasics"], "index": 0}
+{"task_id": "bird-lite-mental-mental_M_4", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-mental-mental_M_5", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-mental-mental_M_6", "category": "bird-medium", "decision": "decline", "admitted": false, "reason": "agent: decline"}

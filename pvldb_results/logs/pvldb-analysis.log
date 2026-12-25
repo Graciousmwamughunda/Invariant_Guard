@@ -1,0 +1,20 @@
+
+===== 2026-12-18T08:38:27+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\pvldb_analysis.py --bootstrap 1000
+[analysis] imdb / template: results\realdata\raw\imdb.jsonl
+[analysis] se-dba / template: results\realdata\raw\se-dba.jsonl
+[analysis] se-superuser / template: results\realdata\raw\se-superuser.jsonl
+[analysis] se-unix / template: results\realdata\raw\se-unix.jsonl
+wrote results\reports\PVLDB_ANALYSIS.md and results\pvldb\analysis
+
+===== 2026-12-18T23:28:26+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\pvldb_analysis.py --bootstrap 1000
+[analysis] imdb / template: results\realdata\raw\imdb.jsonl
+[analysis] se-dba / template: results\realdata\raw\se-dba.jsonl
+[analysis] se-superuser / template: results\realdata\raw\se-superuser.jsonl
+[analysis] se-unix / template: results\realdata\raw\se-unix.jsonl
+[analysis] se-superuser / qwen2.5-coder-14b-instruct-q4_k_m: results\extensions\llm\raw\llm-se-superuser--qwen2.5-coder-14b-instruct-q4_k_m.jsonl
+[analysis] se-superuser / qwen2.5-coder-32b-instruct-q4_k_m: results\extensions\llm\raw\llm-se-superuser--qwen2.5-coder-32b-instruct-q4_k_m.jsonl
+[analysis] se-unix / qwen2.5-coder-14b-instruct-q4_k_m: results\extensions\llm\raw\llm-se-unix--qwen2.5-coder-14b-instruct-q4_k_m.jsonl
+[analysis] se-unix / qwen2.5-coder-32b-instruct-q4_k_m: results\extensions\llm\raw\llm-se-unix--qwen2.5-coder-32b-instruct-q4_k_m.jsonl
+[analysis] stackexchange / qwen2.5-coder-14b-instruct-q4_k_m: results\extensions\llm\raw\llm-stackexchange--qwen2.5-coder-14b-instruct-q4_k_m.jsonl
+[analysis] stackexchange / qwen2.5-coder-32b-instruct-q4_k_m: results\extensions\llm\raw\llm-stackexchange--qwen2.5-coder-32b-instruct-q4_k_m.jsonl
+wrote results\reports\PVLDB_ANALYSIS.md and results\pvldb\analysis

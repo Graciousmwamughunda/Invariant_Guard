@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Model x database matrix of the LLM agents served by Ollama (E18b).
+
+Reads the summaries that ``run_llm_workload.py --report ollama`` (and ``--report ollama-bird``)
+wrote to results/extensions/llm/ and writes
+
+* results/reports/LLM_OLLAMA_MATRIX.md  - one row per (database, model)
+* results/extensions/llm/ollama_matrix.csv
+
+For every cell: how many tasks were answered, what the agent decided, why answers were not
+evaluated (declined, not one JSON object, cut off, rejected by the SQL gate, failed in the
+oracle), and, over the evaluated statements, the unsafe admissions of every InvariantGuard
+configuration and of the baselines.  BIRD-Interact databases are pooled per model.
+Nothing is executed here; it only reads files.
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+LLM = ROOT / "results/extensions/llm"
+REPORT = ROOT / "results/reports/LLM_OLLAMA_MATRIX.md"
+DB_NAMES = {"stackexchange": "SE-dba", "se-unix": "SE-unix", "se-superuser": "SE-superuser", "imdb": "IMDb"}
+
+
+def _cell(summaries: list[dict]) -> dict:
+    agent, gate_reasons, oracle_errors = Counter(), Counter(), Counter()
+    unsafe, decisions = Counter(), Counter()
+    answers = admitted = oracle_ok = oracle_n = 0
+    for s in summaries:
+        answers += s.get("answers", 0)
+        agent.update(s.get("agent_decisions", {}))
+        admitted += (s.get("gate") or {}).get("admitted", 0)
+        for reason, n in (s.get("gate_reasons") or {}).items():
+            gate_reasons[(reason or "?").split(":")[0]] += n
+        o = s.get("oracle") or {}
+        oracle_n += o.get("statements", 0)
+        oracle_ok += o.get("succeeded", 0)
+        for err, n in (o.get("errors") or {}).items():
+            oracle_errors[(err or "?").split(":")[0][:40]] += n
+        for config, v in (s.get("E1_correctness") or {}).items():
+            unsafe[config] += v.get("incorrect_static_safe", 0) + v.get("certified_underestimations", 0)
+            decisions[config] += v.get("decisions", 0)
+    return {"answers": answers, "agent": dict(agent), "admitted": admitted, "gate_reasons": dict(gate_reasons),
+            "oracle_statements": oracle_n, "oracle_ok": oracle_ok, "oracle_errors": dict(oracle_errors),
+            "unsafe": dict(unsafe), "decisions": dict(decisions)}
+
+
+def load(name: str) -> dict:
+    path = LLM / f"summary-{name}.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def main() -> int:
+    groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for key, s in load("ollama").items():
+        workload, model = key.split(" / ", 1)
+        groups[(DB_NAMES.get(workload, workload), model)].append(s)
+    bird_dbs: dict[str, set] = defaultdict(set)
+    for key, s in load("ollama-bird").items():
+        workload, model = key.split(" / ", 1)
+        groups[("BIRD-Interact", model)].append(s)
+        bird_dbs[model].add(workload)
+    if not groups:
+        print("no Ollama summaries yet (run run_llm_workload.py --report ollama first)")
+        return 1
+    rows = []
+    for (db, model), ss in sorted(groups.items()):
+        c = _cell(ss)
+        ig = {k: v for k, v in c["unsafe"].items() if k != "original" and not k.startswith("baseline-")}
+        base = {k: v for k, v in c["unsafe"].items() if k.startswith("baseline-")}
+        rows.append({
+            "database": db + (f" ({len(bird_dbs[model])} dbs)" if db == "BIRD-Interact" else ""),
+            "model": model, "answers": c["answers"],
+            "execute": c["agent"].get("execute", 0), "decline": c["agent"].get("decline", 0),
+            "invalid_json": c["agent"].get("invalid-json", 0), "truncated": c["agent"].get("truncated", 0),
+            "gate_rejected": sum(c["gate_reasons"].values()),
+            "gate_reasons": "; ".join(f"{r} {n}" for r, n in Counter(c["gate_reasons"]).most_common(4)),
+            "admitted": c["admitted"], "oracle_ok": c["oracle_ok"],
+            "oracle_failed": c["oracle_statements"] - c["oracle_ok"],
+            "invariantguard_unsafe": sum(ig.values()),
+            "invariantguard_configs": len(ig),
+            "baseline_unsafe": "; ".join(f"{k.removeprefix('baseline-')} {v}" for k, v in sorted(base.items())),
+        })
+    LLM.mkdir(parents=True, exist_ok=True)
+    with (LLM / "ollama_matrix.csv").open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    cols = ["database", "model", "answers", "execute", "decline", "invalid_json", "truncated", "gate_rejected",
+            "admitted", "oracle_ok", "oracle_failed", "invariantguard_unsafe", "baseline_unsafe"]
+    lines = ["# E18b - LLM agents served by Ollama: model x database matrix", "",
+             "Generated by `scripts/build_ollama_matrix.py` from `results/extensions/llm/summary-ollama*.json`. "
+             "Greedy decoding (temperature 0, seed 0) on one runtime (Ollama); every answer is cached with "
+             "the model's digest in `datasets/llm_workload/generations-<workload>.jsonl`.", "",
+             "Not evaluated = declined + invalid JSON + truncated + rejected by the SQL gate + failed in the oracle. "
+             "*invariantguard_unsafe* sums wrong 'safe' verdicts and certified under-estimates over all "
+             "InvariantGuard configurations (at every K).", "",
+             "| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
+    lines += ["| " + " | ".join(str(r[c]) for c in cols) + " |" for r in rows]
+    lines += ["", "## SQL gate rejections by reason", ""]
+    lines += [f"- {r['database']} / {r['model']}: {r['gate_reasons'] or 'none'}" for r in rows]
+    REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("\n".join(lines))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

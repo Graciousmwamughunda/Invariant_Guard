@@ -1,0 +1,32 @@
+
+===== 2026-12-17T23:06:15+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider tests/research/test_anytime_interval_pg.py tests/research/test_count_probe_pg.py
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33m                                       [100%][0m
+[33m============================== warnings summary ===============================[0m
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+  D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+  D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+  D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+tests/research/test_anytime_interval_pg.py::test_probe_only_interval_has_the_probe_verdicts
+  D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[33m[32m34 passed[0m, [33m[1m14 warnings[0m[33m in 209.58s (0:03:29)[0m[0m

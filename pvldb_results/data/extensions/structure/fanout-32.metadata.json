@@ -1,0 +1,122 @@
+{
+  "workload": "fanout-32",
+  "source": "synthetic-structure",
+  "seed": 20261209,
+  "statements": 20,
+  "ablations": [
+    "original",
+    "fixed",
+    "all",
+    "all-minus-r8"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "experiment": "E16",
+    "kind": "fanout",
+    "size": 32,
+    "root": "st.p",
+    "deepest": "st.c32",
+    "tables": [
+      "st.p",
+      "st.c1",
+      "st.c2",
+      "st.c3",
+      "st.c4",
+      "st.c5",
+      "st.c6",
+      "st.c7",
+      "st.c8",
+      "st.c9",
+      "st.c10",
+      "st.c11",
+      "st.c12",
+      "st.c13",
+      "st.c14",
+      "st.c15",
+      "st.c16",
+      "st.c17",
+      "st.c18",
+      "st.c19",
+      "st.c20",
+      "st.c21",
+      "st.c22",
+      "st.c23",
+      "st.c24",
+      "st.c25",
+      "st.c26",
+      "st.c27",
+      "st.c28",
+      "st.c29",
+      "st.c30",
+      "st.c31",
+      "st.c32"
+    ]
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "5242888kB",
+      "maintenance_work_mem": "65536kB",
+      "max_parallel_workers": "8",
+      "max_wal_size": "1024MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "327688kB",
+      "work_mem": "4096kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-17T23:04:37Z",
+  "database_bytes": 17363427,
+  "extended_snapshot": {
+    "seconds": 0.4668,
+    "summary": {
+      "tables": 33,
+      "total_rows": 66000,
+      "frequency_summaries": 98,
+      "joint_summaries": 0,
+      "histograms": 98,
+      "unique_keys": 33,
+      "foreign_keys": 32,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 33,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-17T23:04:40.025436+00:00",
+      "build_seconds": {
+        "row_counts": 0.02439780009444803,
+        "catalog": 0.017905499902553856,
+        "frequencies": 0.20117950008716434,
+        "histograms": 0.18491139996331185,
+        "joint_frequencies": 0.0015474000247195363,
+        "foreign_keys": 0.023112299968488514,
+        "residual_certificates": 7.6299998909235e-05,
+        "self_closure_certificates": 2.200016751885414e-06,
+        "total": 0.4573318000184372
+      }
+    },
+    "pickled_bytes": 131877,
+    "python_rss_delta_bytes": 446464,
+    "postgres_container_memory_before": 167038156,
+    "postgres_container_memory_after": 167038156
+  },
+  "original_snapshot": {
+    "seconds": 0.0934,
+    "pickled_bytes": 6706
+  },
+  "python_rss_after_stacks_bytes": 70008832,
+  "finished_at": "2026-12-17T23:04:51Z",
+  "python_peak_rss_bytes": 70111232,
+  "raw_output": "results\\extensions\\structure\\fanout-32.jsonl",
+  "relations": 33
+}

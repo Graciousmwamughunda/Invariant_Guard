@@ -1,0 +1,106 @@
+{
+  "orphans_removed": {
+    "title_aka.title_id": 12937,
+    "principal.title_id": 9330,
+    "principal.person_id": 16102,
+    "title_director.title_id": 763,
+    "title_director.person_id": 599,
+    "title_writer.title_id": 1352,
+    "title_writer.person_id": 1359,
+    "episode.id": 1924,
+    "episode.parent_id": 7,
+    "rating.title_id": 0
+  },
+  "tables": {
+    "title": {
+      "rows": 13041328,
+      "bytes": 1865236480
+    },
+    "title_aka": {
+      "rows": 60871388,
+      "bytes": 5630861312
+    },
+    "principal": {
+      "rows": 103245838,
+      "bytes": 9584943104
+    },
+    "person": {
+      "rows": 15871547,
+      "bytes": 1636360192
+    },
+    "title_director": {
+      "rows": 9627171,
+      "bytes": 651083776
+    },
+    "title_writer": {
+      "rows": 15293876,
+      "bytes": 1028448256
+    },
+    "episode": {
+      "rows": 10101053,
+      "bytes": 732299264
+    },
+    "rating": {
+      "rows": 1740438,
+      "bytes": 116498432
+    }
+  },
+  "database_bytes": 21253820899,
+  "input_rows": {
+    "title.basics": 13041328,
+    "name.basics": 15871547,
+    "title.akas": 60884325,
+    "title.principals": 103271270,
+    "title.crew": 24925120,
+    "title.episode": 10102984,
+    "title.ratings": 1740438
+  },
+  "database": "ig_imdb",
+  "download_manifest": {
+    "title.basics": {
+      "bytes": 231682064,
+      "sha256": "98debf1534767ac44f2f633b85c9eebde5c2c83c19a7b884e796b3d4dbc5b778",
+      "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+      "mtime": "2026-12-07T17:04:59Z"
+    },
+    "name.basics": {
+      "bytes": 314065459,
+      "sha256": "b3c26d4c26163166c87cadd0b522450e623cd8ad179d48af6c4e9f264a24118f",
+      "url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+      "mtime": "2026-12-07T22:37:40Z"
+    },
+    "title.akas": {
+      "bytes": 526785033,
+      "sha256": "368acd892370d1454bb0d2a92b6eed11f5c840ae8eb9d9bd3c7f8ad890721284",
+      "url": "https://datasets.imdbws.com/title.akas.tsv.gz",
+      "mtime": "2026-12-07T17:44:56Z"
+    },
+    "title.principals": {
+      "bytes": 794194156,
+      "sha256": "f38424913589af553c0c90865f5563519b3179dfbd734d6ec56729ab8332342d",
+      "url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+      "mtime": "2026-12-08T00:22:25Z"
+    },
+    "title.crew": {
+      "bytes": 84504353,
+      "sha256": "11278b09ef711b0c15e50162bd0716c4e402c8a4d87fabad34c363c0c5cd2e5c",
+      "url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+      "mtime": "2026-12-07T22:20:46Z"
+    },
+    "title.episode": {
+      "bytes": 55825216,
+      "sha256": "613ca2b76d7e8e006460035353b8e72232408be32ef7cb9b44852daa18c963e8",
+      "url": "https://datasets.imdbws.com/title.episode.tsv.gz",
+      "mtime": "2026-12-07T22:23:00Z"
+    },
+    "title.ratings": {
+      "bytes": 8795845,
+      "sha256": "4cf7702f9bad6716f7d98afbf2d0c0dea7d4beb57d7032a0249f864055feb674",
+      "url": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+      "mtime": "2026-12-07T22:11:45Z"
+    }
+  },
+  "seconds": 4238.859138800006,
+  "licence": "IMDb non-commercial datasets: personal and non-commercial use only",
+  "finished_at": "2026-12-13T06:42:03Z"
+}

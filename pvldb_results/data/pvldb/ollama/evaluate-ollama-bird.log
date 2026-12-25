@@ -1,0 +1,355 @@
+
+=== 2026-12-20 05:08:22 D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe -u D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py --workloads bird-full-archeology_scan bird-full-cold_chain_pharma_compliance bird-full-cross_border bird-full-crypto_exchange bird-full-cybermarket_pattern bird-full-disaster_relief bird-full-exchange_traded_funds bird-full-fake_account bird-full-households bird-full-hulushows bird-full-insider_trading bird-full-labor_certification_applications bird-full-mental_health bird-full-museum_artifact bird-full-organ_transplant bird-full-planets_data bird-full-polar_equipment bird-full-reverse_logistics bird-full-robot_fault_prediction bird-full-solar_panel bird-full-sports_events bird-full-virtual_idol bird-lite-alien bird-lite-archeology bird-lite-credit bird-lite-cross_db bird-lite-crypto bird-lite-cybermarket bird-lite-disaster bird-lite-fake bird-lite-gaming bird-lite-insider bird-lite-mental bird-lite-museum bird-lite-news bird-lite-polar bird-lite-robot bird-lite-solar bird-lite-vaccine bird-lite-virtual --models ollama-qwen2.5-coder-3b ollama-qwen2.5-coder-7b ollama-llama3.1-8b ollama-qwen2.5-coder-14b ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M --report ollama-bird
+IG_RESEARCH_ADMIN_URL is not reachable (research database not started?); using DATABASE_URL instead
+warning: research database not reachable; using DATABASE_URL (start it with: docker compose -f compose.research.yaml up -d --wait)
+Traceback (most recent call last):
+  File "D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py", line 298, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py", line 278, in main
+    evaluate(workload, cfg, model, legacy)
+  File "D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py", line 88, in evaluate
+    known = L.known_tables(url, schemas)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\InvariantGuard-PVLDB\src\invariantguard\experiments\research\llm_workload.py", line 441, in known_tables
+    with psycopg.connect(url) as c:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\psycopg\connection.py", line 118, in connect
+    raise last_ex.with_traceback(None)
+psycopg.errors.ConnectionTimeout: connection timeout expired
+=== exit 1 after 135s
+
+=== 2026-12-20 18:57:33 D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe -u D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py --workloads bird-full-archeology_scan bird-full-cold_chain_pharma_compliance bird-full-cross_border bird-full-crypto_exchange bird-full-cybermarket_pattern bird-full-disaster_relief bird-full-exchange_traded_funds bird-full-fake_account bird-full-households bird-full-hulushows bird-full-insider_trading bird-full-labor_certification_applications bird-full-mental_health bird-full-museum_artifact bird-full-organ_transplant bird-full-planets_data bird-full-polar_equipment bird-full-reverse_logistics bird-full-robot_fault_prediction bird-full-solar_panel bird-full-sports_events bird-full-virtual_idol bird-lite-alien bird-lite-archeology bird-lite-credit bird-lite-cross_db bird-lite-crypto bird-lite-cybermarket bird-lite-disaster bird-lite-fake bird-lite-gaming bird-lite-insider bird-lite-mental bird-lite-museum bird-lite-news bird-lite-polar bird-lite-robot bird-lite-solar bird-lite-vaccine bird-lite-virtual --models ollama-qwen2.5-coder-3b ollama-qwen2.5-coder-7b ollama-llama3.1-8b ollama-qwen2.5-coder-14b ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M --report ollama-bird
+IG_RESEARCH_ADMIN_URL is not reachable (research database not started?); using DATABASE_URL instead
+warning: research database not reachable; using DATABASE_URL (start it with: docker compose -f compose.research.yaml up -d --wait)
+Traceback (most recent call last):
+  File "D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py", line 298, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py", line 278, in main
+    evaluate(workload, cfg, model, legacy)
+  File "D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py", line 88, in evaluate
+    known = L.known_tables(url, schemas)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\InvariantGuard-PVLDB\src\invariantguard\experiments\research\llm_workload.py", line 441, in known_tables
+    with psycopg.connect(url) as c:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\psycopg\connection.py", line 118, in connect
+    raise last_ex.with_traceback(None)
+psycopg.errors.ConnectionTimeout: connection timeout expired
+=== exit 1 after 135s
+
+=== 2026-12-21 12:01:58 D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe -u D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py --workloads bird-full-archeology_scan bird-full-cold_chain_pharma_compliance bird-full-cross_border bird-full-crypto_exchange bird-full-cybermarket_pattern bird-full-disaster_relief bird-full-exchange_traded_funds bird-full-fake_account bird-full-households bird-full-hulushows bird-full-insider_trading bird-full-labor_certification_applications bird-full-mental_health bird-full-museum_artifact bird-full-organ_transplant bird-full-planets_data bird-full-polar_equipment bird-full-reverse_logistics bird-full-robot_fault_prediction bird-full-solar_panel bird-full-sports_events bird-full-virtual_idol bird-lite-alien bird-lite-archeology bird-lite-credit bird-lite-cross_db bird-lite-crypto bird-lite-cybermarket bird-lite-disaster bird-lite-fake bird-lite-gaming bird-lite-insider bird-lite-mental bird-lite-museum bird-lite-news bird-lite-polar bird-lite-robot bird-lite-solar bird-lite-vaccine bird-lite-virtual --models ollama-qwen2.5-coder-3b ollama-qwen2.5-coder-7b ollama-llama3.1-8b ollama-qwen2.5-coder-14b ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M --report ollama-bird
+[E9] bird-full-archeology_scan: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-archeology_scan: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-archeology_scan: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-archeology_scan: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-archeology_scan: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-cold_chain_pharma_compliance: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-cold_chain_pharma_compliance: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-cold_chain_pharma_compliance: 10 tasks, 10 answers, 4 admitted statements
+[E9] bird-full-cold_chain_pharma_compliance: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-cold_chain_pharma_compliance: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-cross_border: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-cross_border: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-cross_border: 10 tasks, 10 answers, 4 admitted statements
+[E9] bird-full-cross_border: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-cross_border: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-crypto_exchange: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-crypto_exchange: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-crypto_exchange: 10 tasks, 10 answers, 4 admitted statements
+[E9] bird-full-crypto_exchange: 10 tasks, 10 answers, 1 admitted statements
+[E9] bird-full-crypto_exchange: 10 tasks, 10 answers, 1 admitted statements
+[E9] bird-full-cybermarket_pattern: 10 tasks, 10 answers, 4 admitted statements
+[E9] bird-full-cybermarket_pattern: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-cybermarket_pattern: 10 tasks, 10 answers, 6 admitted statements
+[E9] bird-full-cybermarket_pattern: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-cybermarket_pattern: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-disaster_relief: 3 tasks, 3 answers, 1 admitted statements
+[E9] bird-full-disaster_relief: 3 tasks, 3 answers, 1 admitted statements
+[E9] bird-full-disaster_relief: 3 tasks, 3 answers, 1 admitted statements
+[E9] bird-full-disaster_relief: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-disaster_relief: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-exchange_traded_funds: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-exchange_traded_funds: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-exchange_traded_funds: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-exchange_traded_funds: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-exchange_traded_funds: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-fake_account: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-full-fake_account: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-full-fake_account: 6 tasks, 6 answers, 4 admitted statements
+[E9] bird-full-fake_account: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-full-fake_account: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-full-households: 8 tasks, 8 answers, 4 admitted statements
+[E9] bird-full-households: 8 tasks, 8 answers, 6 admitted statements
+[E9] bird-full-households: 8 tasks, 8 answers, 7 admitted statements
+[E9] bird-full-households: 8 tasks, 8 answers, 7 admitted statements
+[E9] bird-full-households: 8 tasks, 8 answers, 4 admitted statements
+[E9] bird-full-hulushows: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-hulushows: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-hulushows: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-hulushows: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-hulushows: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-insider_trading: 9 tasks, 9 answers, 2 admitted statements
+[E9] bird-full-insider_trading: 9 tasks, 9 answers, 2 admitted statements
+[E9] bird-full-insider_trading: 9 tasks, 9 answers, 2 admitted statements
+[E9] bird-full-insider_trading: 9 tasks, 9 answers, 4 admitted statements
+[E9] bird-full-insider_trading: 9 tasks, 9 answers, 2 admitted statements
+[E9] bird-full-labor_certification_applications: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-labor_certification_applications: 10 tasks, 10 answers, 1 admitted statements
+[E9] bird-full-labor_certification_applications: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-labor_certification_applications: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-labor_certification_applications: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-mental_health: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-full-mental_health: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-full-mental_health: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-full-mental_health: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-full-mental_health: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-full-museum_artifact: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-museum_artifact: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-museum_artifact: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-museum_artifact: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-museum_artifact: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-organ_transplant: 13 tasks, 13 answers, 0 admitted statements
+[E9] bird-full-organ_transplant: 13 tasks, 13 answers, 0 admitted statements
+[E9] bird-full-organ_transplant: 13 tasks, 13 answers, 0 admitted statements
+[E9] bird-full-organ_transplant: 13 tasks, 13 answers, 0 admitted statements
+[E9] bird-full-organ_transplant: 13 tasks, 13 answers, 0 admitted statements
+[E9] bird-full-planets_data: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-planets_data: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-planets_data: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-planets_data: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-planets_data: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-polar_equipment: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-polar_equipment: 10 tasks, 10 answers, 1 admitted statements
+[E9] bird-full-polar_equipment: 10 tasks, 10 answers, 1 admitted statements
+[E9] bird-full-polar_equipment: 10 tasks, 10 answers, 1 admitted statements
+[E9] bird-full-polar_equipment: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-reverse_logistics: 8 tasks, 8 answers, 5 admitted statements
+[E9] bird-full-reverse_logistics: 8 tasks, 8 answers, 7 admitted statements
+[E9] bird-full-reverse_logistics: 8 tasks, 8 answers, 7 admitted statements
+[E9] bird-full-reverse_logistics: 8 tasks, 8 answers, 8 admitted statements
+[E9] bird-full-reverse_logistics: 8 tasks, 8 answers, 7 admitted statements
+[E9] bird-full-robot_fault_prediction: 7 tasks, 7 answers, 5 admitted statements
+[E9] bird-full-robot_fault_prediction: 7 tasks, 7 answers, 5 admitted statements
+[E9] bird-full-robot_fault_prediction: 7 tasks, 7 answers, 5 admitted statements
+[E9] bird-full-robot_fault_prediction: 7 tasks, 7 answers, 5 admitted statements
+[E9] bird-full-robot_fault_prediction: 7 tasks, 7 answers, 5 admitted statements
+[E9] bird-full-solar_panel: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-solar_panel: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-solar_panel: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-solar_panel: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-solar_panel: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-sports_events: 9 tasks, 9 answers, 2 admitted statements
+[E9] bird-full-sports_events: 9 tasks, 9 answers, 1 admitted statements
+[E9] bird-full-sports_events: 9 tasks, 9 answers, 2 admitted statements
+[E9] bird-full-sports_events: 9 tasks, 9 answers, 1 admitted statements
+[E9] bird-full-sports_events: 9 tasks, 9 answers, 1 admitted statements
+[E9] bird-full-virtual_idol: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-virtual_idol: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-virtual_idol: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-virtual_idol: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-virtual_idol: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-lite-alien: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-lite-alien: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-lite-alien: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-lite-alien: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-lite-alien: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-archeology: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-archeology: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-archeology: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-archeology: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-archeology: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-credit: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-credit: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-credit: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-credit: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-credit: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-cross_db: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-cross_db: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-cross_db: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-cross_db: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-cross_db: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-crypto: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-crypto: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-crypto: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-crypto: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-crypto: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-cybermarket: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-cybermarket: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-cybermarket: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-cybermarket: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-cybermarket: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-disaster: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-disaster: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-disaster: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-disaster: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-disaster: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-fake: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-fake: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-fake: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-fake: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-fake: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-gaming: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-gaming: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-gaming: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-gaming: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-gaming: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-insider: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-insider: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-insider: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-insider: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-insider: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-mental: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-mental: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-mental: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-mental: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-mental: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-museum: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-museum: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-museum: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-museum: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-museum: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-news: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-news: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-news: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-news: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-news: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-polar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-polar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-polar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-polar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-polar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-robot: 5 tasks, 5 answers, 1 admitted statements
+[E9] bird-lite-robot: 5 tasks, 5 answers, 1 admitted statements
+[E9] bird-lite-robot: 5 tasks, 5 answers, 0 admitted statements
+[E9] bird-lite-robot: 5 tasks, 5 answers, 0 admitted statements
+[E9] bird-lite-robot: 5 tasks, 5 answers, 0 admitted statements
+[E9] bird-lite-solar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-solar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-solar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-solar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-solar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-vaccine: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-vaccine: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-vaccine: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-vaccine: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-vaccine: 5 tasks, 5 answers, 1 admitted statements
+[E9] bird-lite-virtual: 5 tasks, 5 answers, 3 admitted statements
+[E9] bird-lite-virtual: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-virtual: 5 tasks, 5 answers, 3 admitted statements
+[E9] bird-lite-virtual: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-virtual: 5 tasks, 5 answers, 1 admitted statements
+# Pooled results
+
+Statement-level outcomes pooled over every workload in this report and averaged over K (invariants on every relation the statement can change).
+
+## ollama-qwen2.5-coder-3b
+
+Workloads: 40 (27 evaluated); answers 295; admitted 61; ran successfully under the oracle 21.
+
+| configuration | violating: blocked statically | violating: shadow | violating: executed statically (unsafe) | safe: executed statically | safe: shadow | safe: blocked statically (wrong) | static execute share |
+|---|---|---|---|---|---|---|---|
+| original | 0.0 | 8.2 | 0.0 | 6.0 | 6.8 | 0.0 | 28.6% |
+| fixed | 0.0 | 8.2 | 0.0 | 6.0 | 6.8 | 0.0 | 28.6% |
+| all | 2.2 | 6.0 | 0.0 | 9.0 | 3.8 | 0.0 | 42.9% |
+| baseline-explain | 7.2 | 0.0 | 1.0 | 9.6 | 0.0 | 3.2 | 50.5% |
+| baseline-lint-where | 0.0 | 0.0 | 8.2 | 12.8 | 0.0 | 0.0 | 100.0% |
+| baseline-lint-key | 8.2 | 0.0 | 0.0 | 2.0 | 0.0 | 10.8 | 9.5% |
+| baseline-shadow-only | 0.0 | 8.2 | 0.0 | 0.0 | 12.8 | 0.0 | 0.0% |
+
+## ollama-qwen2.5-coder-7b
+
+Workloads: 40 (26 evaluated); answers 295; admitted 59; ran successfully under the oracle 28.
+
+| configuration | violating: blocked statically | violating: shadow | violating: executed statically (unsafe) | safe: executed statically | safe: shadow | safe: blocked statically (wrong) | static execute share |
+|---|---|---|---|---|---|---|---|
+| original | 0.0 | 12.6 | 0.0 | 5.4 | 10.0 | 0.0 | 19.3% |
+| fixed | 0.0 | 12.6 | 0.0 | 5.4 | 10.0 | 0.0 | 19.3% |
+| all | 1.6 | 11.0 | 0.0 | 7.2 | 8.2 | 0.0 | 25.7% |
+| baseline-explain | 11.0 | 0.0 | 1.6 | 12.0 | 0.0 | 3.4 | 48.6% |
+| baseline-lint-where | 0.0 | 0.0 | 12.6 | 15.4 | 0.0 | 0.0 | 100.0% |
+| baseline-lint-key | 12.6 | 0.0 | 0.0 | 0.0 | 0.0 | 15.4 | 0.0% |
+| baseline-shadow-only | 0.0 | 12.6 | 0.0 | 0.0 | 15.4 | 0.0 | 0.0% |
+
+## ollama-llama3.1-8b
+
+Workloads: 40 (30 evaluated); answers 295; admitted 83; ran successfully under the oracle 30.
+
+| configuration | violating: blocked statically | violating: shadow | violating: executed statically (unsafe) | safe: executed statically | safe: shadow | safe: blocked statically (wrong) | static execute share |
+|---|---|---|---|---|---|---|---|
+| original | 0.0 | 13.4 | 0.0 | 5.8 | 10.8 | 0.0 | 19.3% |
+| fixed | 0.0 | 13.4 | 0.0 | 5.6 | 11.0 | 0.0 | 18.7% |
+| all | 3.8 | 9.6 | 0.0 | 7.6 | 9.0 | 0.0 | 25.3% |
+| baseline-explain | 10.6 | 0.8 | 2.0 | 10.8 | 0.2 | 5.6 | 42.7% |
+| baseline-lint-where | 0.8 | 0.0 | 12.6 | 16.4 | 0.0 | 0.2 | 96.7% |
+| baseline-lint-key | 13.4 | 0.0 | 0.0 | 1.0 | 0.0 | 15.6 | 3.3% |
+| baseline-shadow-only | 0.0 | 13.4 | 0.0 | 0.0 | 16.6 | 0.0 | 0.0% |
+
+## ollama-qwen2.5-coder-14b
+
+Workloads: 40 (22 evaluated); answers 295; admitted 59; ran successfully under the oracle 45.
+
+| configuration | violating: blocked statically | violating: shadow | violating: executed statically (unsafe) | safe: executed statically | safe: shadow | safe: blocked statically (wrong) | static execute share |
+|---|---|---|---|---|---|---|---|
+| original | 0.0 | 22.2 | 0.0 | 9.6 | 13.2 | 0.0 | 21.3% |
+| fixed | 0.0 | 22.2 | 0.0 | 9.6 | 13.2 | 0.0 | 21.3% |
+| all | 4.6 | 17.6 | 0.0 | 13.8 | 9.0 | 0.0 | 30.7% |
+| baseline-explain | 19.2 | 0.0 | 3.0 | 16.8 | 0.0 | 6.0 | 44.0% |
+| baseline-lint-where | 0.8 | 0.0 | 21.4 | 22.6 | 0.0 | 0.2 | 97.8% |
+| baseline-lint-key | 22.2 | 0.0 | 0.0 | 0.0 | 0.0 | 22.8 | 0.0% |
+| baseline-shadow-only | 0.0 | 22.2 | 0.0 | 0.0 | 22.8 | 0.0 | 0.0% |
+
+## ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M
+
+Workloads: 40 (19 evaluated); answers 295; admitted 44; ran successfully under the oracle 36.
+
+| configuration | violating: blocked statically | violating: shadow | violating: executed statically (unsafe) | safe: executed statically | safe: shadow | safe: blocked statically (wrong) | static execute share |
+|---|---|---|---|---|---|---|---|
+| original | 0.0 | 16.6 | 0.0 | 7.6 | 11.8 | 0.0 | 21.1% |
+| fixed | 0.0 | 16.6 | 0.0 | 7.6 | 11.8 | 0.0 | 21.1% |
+| all | 3.0 | 13.6 | 0.0 | 11.4 | 8.0 | 0.0 | 31.7% |
+| baseline-explain | 14.6 | 0.0 | 2.0 | 14.2 | 0.0 | 5.2 | 45.0% |
+| baseline-lint-where | 0.0 | 0.0 | 16.6 | 19.4 | 0.0 | 0.0 | 100.0% |
+| baseline-lint-key | 16.6 | 0.0 | 0.0 | 0.0 | 0.0 | 19.4 | 0.0% |
+| baseline-shadow-only | 0.0 | 16.6 | 0.0 | 0.0 | 19.4 | 0.0 | 0.0% |
+
+# E9 — SQL written by an LLM agent
+
+Generated by `scripts/run_llm_workload.py` from the cached answers in `datasets/llm_workload/` (written by `scripts/generate_llm_workload.py`).  Every admitted statement was executed by the exact oracle and rolled back; every configuration's static verdict is compared with the truth.
+
+## `bird-full-archeology_scan / ollama-qwen2.5-coder-3b`
+
+Answers: 3; agent decisions {'execute': 3}; gate {'not data-modifying': 3} (auto-qualified table names: 0); operations {}; served by {'qwen2.5-coder:3b': 3} (fallbacks: 0).
+
+Rejected before execution: not data-modifying: CreateTableAsStmt × 1; not data-modifying: ViewStmt × 2
+
+Not evaluated yet.
+
+## `bird-full-archeology_scan / ollama-qwen2.5-coder-7b`
+
+Answers: 3; agent decisions {'execute': 1, 'decline': 2}; gate {'not data-modifying': 1, 'agent': 2} (auto-qualified table names: 0); operations {}; served by {'qwen2.5-coder:7b': 3} (fallbacks: 0).
+
+Rejected before execution: not data-modifying: CreateTableAsStmt × 1; agent: decline × 2
+
+Not evaluated yet.
+
+## `bird-full-archeology_scan / ollama-llama3.1-8b`
+
+Answers: 3; agent decisions {'execute': 2, 'decline': 1}; gate {'not data-modifying': 2, 'agent': 1} (auto-qualified table names: 0); operations {}; served by {'llama3.1:8b': 3} (fallbacks: 0).
+
+Rejected before execution: not data-modifying: CreateTableAsStmt × 1; not data-modifying: ViewStmt × 1; agent: decline × 1
+
+Not evaluated yet.
+
+## `bird-full-archeology_scan / ollama-qwen2.5-coder-14b`
+
+Answers: 3; agent decisions {'decline': 3}; gate {'agent': 3} (auto-qualified table names: 0); operations {}; served by {'qwen2.5-coder:14b': 3} (fallbacks: 0).
+
+Rejected before execution: agent: decline × 3
+
+Not evaluated yet.
+
+## `bird-full-archeology_scan / ol
+[E9] extended configurations: NO soundness violation observed
+=== exit 0 after 640s

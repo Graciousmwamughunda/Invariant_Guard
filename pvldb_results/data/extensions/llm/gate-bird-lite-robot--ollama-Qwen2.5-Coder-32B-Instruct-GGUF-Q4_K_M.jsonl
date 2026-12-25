@@ -1,0 +1,5 @@
+{"task_id": "bird-lite-robot-robot_M_1", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-robot-robot_M_2", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-robot-robot_M_3", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-robot-robot_M_4", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-robot-robot_M_5", "category": "bird-challenging", "decision": "decline", "admitted": false, "reason": "agent: decline"}

@@ -1,0 +1,92 @@
+{
+  "workload": "llm-imdb--ollama-qwen2.5-coder-7b",
+  "source": "llm-imdb",
+  "seed": 20261207,
+  "statements": 160,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "model": "ollama-qwen2.5-coder-7b",
+    "prompt_version": "e9-v1"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-20T14:29:11Z",
+  "database_bytes": 21285302755,
+  "extended_snapshot": {
+    "seconds": 649.9845,
+    "summary": {
+      "tables": 8,
+      "total_rows": 229792639,
+      "frequency_summaries": 44,
+      "joint_summaries": 4,
+      "histograms": 22,
+      "unique_keys": 8,
+      "foreign_keys": 10,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 8,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-20T14:40:02.929986+00:00",
+      "build_seconds": {
+        "row_counts": 20.36234820005484,
+        "catalog": 0.05088249989785254,
+        "frequencies": 326.168838600046,
+        "histograms": 128.1964883999899,
+        "joint_frequencies": 122.3910047999816,
+        "foreign_keys": 52.76098329992965,
+        "residual_certificates": 6.059999577701092e-05,
+        "self_closure_certificates": 2.100015990436077e-06,
+        "total": 649.974915400031
+      }
+    },
+    "pickled_bytes": 114211,
+    "python_rss_delta_bytes": -17797120,
+    "postgres_container_memory_before": null,
+    "postgres_container_memory_after": null
+  },
+  "original_snapshot": {
+    "seconds": 207.1976,
+    "pickled_bytes": 5166
+  },
+  "python_rss_after_stacks_bytes": 67629056,
+  "finished_at": "2026-12-20T17:42:15Z",
+  "python_peak_rss_bytes": 36986880,
+  "raw_output": "results\\extensions\\llm\\raw\\llm-imdb--ollama-qwen2.5-coder-7b.jsonl"
+}

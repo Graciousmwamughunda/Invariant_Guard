@@ -1,0 +1,92 @@
+{
+  "workload": "llm-bird-full-crypto_exchange--qwen2.5-coder-3b-instruct-q4_k_m",
+  "source": "llm-bird-full-crypto_exchange",
+  "seed": 20261207,
+  "statements": 3,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "model": "qwen2.5-coder-3b-instruct-q4_k_m",
+    "prompt_version": "e9-v1"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-18T23:50:50Z",
+  "database_bytes": 10932707,
+  "extended_snapshot": {
+    "seconds": 0.2602,
+    "summary": {
+      "tables": 11,
+      "total_rows": 8634,
+      "frequency_summaries": 79,
+      "joint_summaries": 1,
+      "histograms": 11,
+      "unique_keys": 10,
+      "foreign_keys": 7,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 11,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-18T23:50:52.664313+00:00",
+      "build_seconds": {
+        "row_counts": 0.008957999991253018,
+        "catalog": 0.01887549995444715,
+        "frequencies": 0.13623579998966306,
+        "histograms": 0.06386950006708503,
+        "joint_frequencies": 0.007929699961096048,
+        "foreign_keys": 0.008619199972599745,
+        "residual_certificates": 1.8300022929906845e-05,
+        "self_closure_certificates": 2.00001522898674e-06,
+        "total": 0.25067620002664626
+      }
+    },
+    "pickled_bytes": 99446,
+    "python_rss_delta_bytes": 520192,
+    "postgres_container_memory_before": 238655897,
+    "postgres_container_memory_after": 239075328
+  },
+  "original_snapshot": {
+    "seconds": 0.0961,
+    "pickled_bytes": 7081
+  },
+  "python_rss_after_stacks_bytes": 98775040,
+  "finished_at": "2026-12-18T23:50:55Z",
+  "python_peak_rss_bytes": 98820096,
+  "raw_output": "results\\extensions\\llm\\raw\\llm-bird-full-crypto_exchange--qwen2.5-coder-3b-instruct-q4_k_m.jsonl"
+}

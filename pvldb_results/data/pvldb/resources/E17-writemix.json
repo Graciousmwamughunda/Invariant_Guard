@@ -1,0 +1,41 @@
+[
+  {
+    "label": "E17-writemix",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_writemix.py"
+    ],
+    "started": "2026-12-18T07:53:50+0800",
+    "finished": "2026-12-18T08:07:13+0800",
+    "exit_code": 0,
+    "wall_seconds": 802.654,
+    "harness_cpu_seconds": 45.688,
+    "harness_cpu_utilisation": 0.057,
+    "harness_peak_rss_bytes": 107728896,
+    "harness_mean_rss_bytes": 103517677,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.6479746835443039,
+        "cpu_percent_max": 4.14,
+        "mem_bytes_max": 244318208.0,
+        "samples": 79
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 1.776075949367089,
+        "cpu_percent_max": 3.76,
+        "mem_bytes_max": 79282831.36,
+        "samples": 79
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 171.1592405063291,
+        "cpu_percent_max": 280.56,
+        "mem_bytes_max": 11897059409.92,
+        "samples": 79
+      }
+    },
+    "database_bytes_before": 37175624019,
+    "database_bytes_after": 37081428263,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

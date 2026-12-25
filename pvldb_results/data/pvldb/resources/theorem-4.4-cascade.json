@@ -1,0 +1,44 @@
+[
+  {
+    "label": "theorem-4.4-cascade",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "-p",
+      "no:randomly",
+      "--junitxml",
+      "D:\\InvariantGuard-PVLDB\\results\\theorems\\cascade_junit.xml",
+      "tests/research/test_theorem_cascade_pg.py"
+    ],
+    "started": "2026-12-17T20:06:58+0800",
+    "finished": "2026-12-17T21:08:54+0800",
+    "exit_code": 0,
+    "wall_seconds": 3716.073,
+    "harness_cpu_seconds": 1818.406,
+    "harness_cpu_utilisation": 0.489,
+    "harness_peak_rss_bytes": 80138240,
+    "harness_mean_rss_bytes": 75304228,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 35.3697222222222,
+        "cpu_percent_max": 45.71,
+        "mem_bytes_max": 147115212.8,
+        "samples": 360
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 1.9525277777777783,
+        "cpu_percent_max": 7.13,
+        "mem_bytes_max": 10405632016.384,
+        "samples": 360
+      }
+    },
+    "database_bytes_before": 34778250637,
+    "database_bytes_after": 34778250637,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

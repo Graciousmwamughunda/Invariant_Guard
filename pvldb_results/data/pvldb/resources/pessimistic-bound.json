@@ -1,0 +1,40 @@
+[
+  {
+    "label": "pessimistic-bound",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_pessbound.py",
+      "--datasets",
+      "se-dba",
+      "se-unix",
+      "se-superuser",
+      "imdb"
+    ],
+    "started": "2026-12-17T22:56:51+0800",
+    "finished": "2026-12-17T23:04:17+0800",
+    "exit_code": 0,
+    "wall_seconds": 445.92,
+    "harness_cpu_seconds": 6.781,
+    "harness_cpu_utilisation": 0.015,
+    "harness_peak_rss_bytes": 296693760,
+    "harness_mean_rss_bytes": 150065312,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 2.142954545454545,
+        "cpu_percent_max": 4.24,
+        "mem_bytes_max": 150156083.2,
+        "samples": 44
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 143.88454545454545,
+        "cpu_percent_max": 278.43,
+        "mem_bytes_max": 12573516759.04,
+        "samples": 44
+      }
+    },
+    "database_bytes_before": 34697768816,
+    "database_bytes_after": 34697768816,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

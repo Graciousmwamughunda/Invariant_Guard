@@ -1,0 +1,41 @@
+[
+  {
+    "label": "igbench-analysis",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\build_igbench_analysis.py"
+    ],
+    "started": "2026-12-18T07:09:02+0800",
+    "finished": "2026-12-18T07:09:04+0800",
+    "exit_code": 0,
+    "wall_seconds": 2.022,
+    "harness_cpu_seconds": 0.0,
+    "harness_cpu_utilisation": 0.0,
+    "harness_peak_rss_bytes": 6770688,
+    "harness_mean_rss_bytes": 6770688,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 3.29,
+        "cpu_percent_max": 3.29,
+        "mem_bytes_max": 234356736.0,
+        "samples": 1
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 3.68,
+        "cpu_percent_max": 3.68,
+        "mem_bytes_max": 74920755.2,
+        "samples": 1
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 0.0,
+        "cpu_percent_max": 0.0,
+        "mem_bytes_max": 10844792422.4,
+        "samples": 1
+      }
+    },
+    "database_bytes_before": 36875747667,
+    "database_bytes_after": 36875747667,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

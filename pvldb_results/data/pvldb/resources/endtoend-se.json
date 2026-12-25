@@ -1,0 +1,40 @@
+[
+  {
+    "label": "endtoend-se",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_endtoend.py",
+      "--datasets",
+      "se-dba",
+      "se-superuser",
+      "--statements",
+      "80"
+    ],
+    "started": "2026-12-18T05:05:11+0800",
+    "finished": "2026-12-18T06:14:33+0800",
+    "exit_code": 0,
+    "wall_seconds": 4162.201,
+    "harness_cpu_seconds": 3169.281,
+    "harness_cpu_utilisation": 0.761,
+    "harness_peak_rss_bytes": 618188800,
+    "harness_mean_rss_bytes": 427164098,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.7933169533169522,
+        "cpu_percent_max": 5.18,
+        "mem_bytes_max": 175636480.0,
+        "samples": 407
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 251.75238329238348,
+        "cpu_percent_max": 346.54,
+        "mem_bytes_max": 12111807774.72,
+        "samples": 407
+      }
+    },
+    "database_bytes_before": 34221100912,
+    "database_bytes_after": 34226147184,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

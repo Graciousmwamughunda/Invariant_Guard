@@ -1,0 +1,11 @@
+
+===== 2026-12-18T08:39:49+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\pvldb_collect.py --llm-generations
+wrote D:\InvariantGuard-PVLDB\pvldb_results (647 files, 0.29 GiB); 0 file(s) split
+
+===== 2026-12-18T23:29:57+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\pvldb_collect.py --llm-generations
+existing pvldb_results/ kept as pvldb_results.previous-20261218-232957/
+wrote D:\InvariantGuard-PVLDB\pvldb_results (735 files, 0.37 GiB); 0 file(s) split
+
+===== 2026-12-19T07:56:14+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\pvldb_collect.py --llm-generations
+existing pvldb_results/ kept as pvldb_results.previous-20261219-075614/
+wrote D:\InvariantGuard-PVLDB\pvldb_results (987 files, 0.39 GiB); 0 file(s) split

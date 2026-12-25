@@ -1,0 +1,52 @@
+{
+  "database": "ig_imdb",
+  "build_seconds": 315.48,
+  "built_at": "2026-12-17T15:02:08Z",
+  "tables": {
+    "imdb.episode": {
+      "rows": 10101053,
+      "columns_with_stats": 4,
+      "columns": 4
+    },
+    "imdb.import_state": {
+      "rows": 7,
+      "columns_with_stats": 3,
+      "columns": 3
+    },
+    "imdb.person": {
+      "rows": 15871547,
+      "columns_with_stats": 6,
+      "columns": 6
+    },
+    "imdb.principal": {
+      "rows": 103245838,
+      "columns_with_stats": 6,
+      "columns": 6
+    },
+    "imdb.rating": {
+      "rows": 1740438,
+      "columns_with_stats": 3,
+      "columns": 3
+    },
+    "imdb.title": {
+      "rows": 13041328,
+      "columns_with_stats": 9,
+      "columns": 9
+    },
+    "imdb.title_aka": {
+      "rows": 60871388,
+      "columns_with_stats": 8,
+      "columns": 8
+    },
+    "imdb.title_director": {
+      "rows": 9627171,
+      "columns_with_stats": 2,
+      "columns": 2
+    },
+    "imdb.title_writer": {
+      "rows": 15293876,
+      "columns_with_stats": 2,
+      "columns": 2
+    }
+  }
+}

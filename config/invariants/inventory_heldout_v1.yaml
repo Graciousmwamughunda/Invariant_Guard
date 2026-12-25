@@ -1,0 +1,23 @@
+version: 1
+invariants:
+  - id: stock.quantity.nonnegative
+    description: Inventory quantities remain nonnegative.
+    scope: {tables: [stock], columns: [quantity], operations: [insert, update]}
+    post_query: SELECT COALESCE(bool_and(quantity >= 0), TRUE) FROM stock
+    relation: point
+    params: {operator: eq, expected: true}
+    severity: 10
+  - id: stock.product.integrity
+    description: Stock references existing products.
+    scope: {tables: [stock, products], columns: [product_id], operations: [delete, insert, truncate]}
+    post_query: SELECT NOT EXISTS (SELECT 1 FROM stock s LEFT JOIN products p ON p.product_id=s.product_id WHERE p.product_id IS NULL)
+    relation: structural
+    params: {operator: eq, expected: true}
+    severity: 9
+  - id: orders.quantity.nonnegative
+    description: Order quantities remain nonnegative.
+    scope: {tables: [orders], columns: [quantity], operations: [insert, update]}
+    post_query: SELECT COALESCE(bool_and(quantity > 0), TRUE) FROM orders
+    relation: point
+    params: {operator: eq, expected: true}
+    severity: 9

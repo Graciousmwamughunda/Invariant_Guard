@@ -1,0 +1,9 @@
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_1", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateTableAsStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_2", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "2 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_3", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "4 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_5", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "2 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_6", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_7", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateDomainStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_8", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: IndexStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_9", "category": "bird-na", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-full-virtual_idol-virtual_idol_M_10", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: AlterTableStmt", "sql": null, "op": null, "target": null, "qualified": []}

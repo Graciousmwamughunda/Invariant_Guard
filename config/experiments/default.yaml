@@ -1,0 +1,17 @@
+version: 1
+seed: 1729
+safety_margin: 1.25
+statistics_ttl_seconds: 60
+shadow_statement_timeout_ms: 5000
+thresholds:
+  tau_escalate: 30.0
+  tau_block: 70.0
+human_approval_simulation:
+  median_ms: 30000
+  lognormal_sigma: 0.35
+scalability:
+  repetitions: 10
+  database_rows: [1000, 10000, 100000, 1000000]
+  invariant_counts: [10, 100, 1000, 10000]
+  sequence_lengths: [1, 10, 100, 1000]
+

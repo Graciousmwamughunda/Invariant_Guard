@@ -1,0 +1,43 @@
+[
+  {
+    "label": "E7-concurrency",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_concurrency.py",
+      "--trials",
+      "30"
+    ],
+    "started": "2026-12-18T08:07:13+0800",
+    "finished": "2026-12-18T08:07:45+0800",
+    "exit_code": 0,
+    "wall_seconds": 31.882,
+    "harness_cpu_seconds": 11.703,
+    "harness_cpu_utilisation": 0.367,
+    "harness_peak_rss_bytes": 100691968,
+    "harness_mean_rss_bytes": 91873735,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.33,
+        "cpu_percent_max": 3.44,
+        "mem_bytes_max": 240123904.0,
+        "samples": 3
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 1.1366666666666667,
+        "cpu_percent_max": 3.41,
+        "mem_bytes_max": 75665244.16,
+        "samples": 3
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 33.61666666666667,
+        "cpu_percent_max": 52.87,
+        "mem_bytes_max": 11403138170.88,
+        "samples": 3
+      }
+    },
+    "database_bytes_before": 37081428263,
+    "database_bytes_after": 37089821450,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

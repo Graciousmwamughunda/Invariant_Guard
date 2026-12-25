@@ -1,0 +1,40 @@
+[
+  {
+    "label": "count-probe",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_countprobe.py",
+      "--datasets",
+      "se-dba",
+      "se-unix",
+      "se-superuser",
+      "imdb"
+    ],
+    "started": "2026-12-17T23:04:17+0800",
+    "finished": "2026-12-17T23:04:58+0800",
+    "exit_code": 0,
+    "wall_seconds": 41.211,
+    "harness_cpu_seconds": 10.422,
+    "harness_cpu_utilisation": 0.253,
+    "harness_peak_rss_bytes": 291463168,
+    "harness_mean_rss_bytes": 280297110,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 0.8724999999999999,
+        "cpu_percent_max": 3.48,
+        "mem_bytes_max": 150680371.2,
+        "samples": 4
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 66.175,
+        "cpu_percent_max": 141.54,
+        "mem_bytes_max": 11897059409.92,
+        "samples": 4
+      }
+    },
+    "database_bytes_before": 34697768816,
+    "database_bytes_after": 34697768816,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

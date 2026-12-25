@@ -1,0 +1,4 @@
+INSERT INTO products VALUES (1,'SKU-1'),(2,'SKU-2');
+INSERT INTO warehouses VALUES (10,'WH-A'),(20,'WH-B');
+INSERT INTO stock VALUES (1,10,20),(2,20,30);
+INSERT INTO orders VALUES (100,1,2),(200,2,3);

@@ -1,0 +1,34 @@
+
+===== 2026-12-17T21:15:22+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_realdata_suite.py --datasets se-dba se-unix se-superuser imdb --steps main
+[main] se-dba: 320 statements x 13 configurations + baselines
+  se-dba: 50/320 statements
+  se-dba: 100/320 statements
+  se-dba: 150/320 statements
+  se-dba: 200/320 statements
+  se-dba: 250/320 statements
+  se-dba: 300/320 statements
+[main] se-dba: done in 210s
+[main] se-unix: 320 statements x 13 configurations + baselines
+  se-unix: 50/320 statements
+  se-unix: 100/320 statements
+  se-unix: 150/320 statements
+  se-unix: 200/320 statements
+  se-unix: 250/320 statements
+  se-unix: 300/320 statements
+[main] se-unix: done in 458s
+[main] se-superuser: 320 statements x 13 configurations + baselines
+  se-superuser: 50/320 statements
+  se-superuser: 100/320 statements
+  se-superuser: 150/320 statements
+  se-superuser: 200/320 statements
+  se-superuser: 250/320 statements
+  se-superuser: 300/320 statements
+[main] se-superuser: done in 945s
+[main] imdb: 320 statements x 13 configurations + baselines
+  imdb: 50/320 statements
+  imdb: 100/320 statements
+  imdb: 150/320 statements
+  imdb: 200/320 statements
+  imdb: 250/320 statements
+  imdb: 300/320 statements
+[main] imdb: done in 4441s

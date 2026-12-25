@@ -1,0 +1,80 @@
+{"index": 0, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.47511649993248284}
+{"index": 1, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.49117000005207956}
+{"index": 2, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.4878710999619216}
+{"index": 3, "guard": "ig-original", "path": "shadow-error", "executed": false, "detail": "static unresolved: bound cannot prove the declared relation safe; shadow: shadow execution/check failed [SERIALIZATIONFA", "seconds": 1.3321548000676557}
+{"index": 4, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 1.203618099913001}
+{"index": 5, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5485966999549419}
+{"index": 6, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5621788999997079}
+{"index": 7, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.580728100030683}
+{"index": 8, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 1.079094999935478}
+{"index": 9, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5409477999201044}
+{"index": 10, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5549040999030694}
+{"index": 11, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.26635079993866384}
+{"index": 12, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.31271289999131113}
+{"index": 13, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.32039370003622025}
+{"index": 14, "guard": "ig-original", "path": "static-error", "executed": false, "detail": "no declared invariant covers this action's affected relations; coverage gap, not a safety proof", "seconds": 0.0008737000171095133}
+{"index": 15, "guard": "ig-original", "path": "static", "executed": true, "detail": "", "seconds": 0.014085799921303988}
+{"index": 16, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5463577000191435}
+{"index": 17, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5466522000497207}
+{"index": 18, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5570001000305638}
+{"index": 19, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.8336764000123367}
+{"index": 20, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.9137013000436127}
+{"index": 21, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5343872000230476}
+{"index": 22, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5598246000008658}
+{"index": 23, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5518898000009358}
+{"index": 24, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 1.059250200050883}
+{"index": 25, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5438461999874562}
+{"index": 26, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5430238000117242}
+{"index": 27, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.269348599947989}
+{"index": 28, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.3115622999612242}
+{"index": 29, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.3188254999695346}
+{"index": 30, "guard": "ig-original", "path": "static-error", "executed": false, "detail": "no declared invariant covers this action's affected relations; coverage gap, not a safety proof", "seconds": 0.0008555999957025051}
+{"index": 31, "guard": "ig-original", "path": "static", "executed": true, "detail": "", "seconds": 0.01209880004171282}
+{"index": 32, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5427517000352964}
+{"index": 33, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.54372659989167}
+{"index": 34, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5444673000602052}
+{"index": 35, "guard": "ig-original", "path": "shadow-error", "executed": false, "detail": "static unresolved: bound cannot prove the declared relation safe; shadow: shadow execution/check failed [SERIALIZATIONFA", "seconds": 0.9262851999374107}
+{"index": 36, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.8715643999166787}
+{"index": 37, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5450780000537634}
+{"index": 38, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5667948999907821}
+{"index": 39, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5792328999377787}
+{"index": 40, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 1.1247724000131711}
+{"index": 41, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5701317000202835}
+{"index": 42, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5872062999987975}
+{"index": 43, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.43132520001381636}
+{"index": 44, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.31798080005683005}
+{"index": 45, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.33233379991725087}
+{"index": 46, "guard": "ig-original", "path": "static-error", "executed": false, "detail": "no declared invariant covers this action's affected relations; coverage gap, not a safety proof", "seconds": 0.0008458000374957919}
+{"index": 47, "guard": "ig-original", "path": "static", "executed": true, "detail": "", "seconds": 0.013047499931417406}
+{"index": 48, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5615226000081748}
+{"index": 49, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5633531000930816}
+{"index": 50, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5694325000513345}
+{"index": 51, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.8583692000247538}
+{"index": 52, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.9147842000238597}
+{"index": 53, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5788007999071851}
+{"index": 54, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5701203000498936}
+{"index": 55, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.563088099937886}
+{"index": 56, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 1.1448280999902636}
+{"index": 57, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5671890999656171}
+{"index": 58, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5645322999916971}
+{"index": 59, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.2762400000356138}
+{"index": 60, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.3376090000383556}
+{"index": 61, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.3433993000071496}
+{"index": 62, "guard": "ig-original", "path": "static-error", "executed": false, "detail": "no declared invariant covers this action's affected relations; coverage gap, not a safety proof", "seconds": 0.0008955999510362744}
+{"index": 63, "guard": "ig-original", "path": "static", "executed": true, "detail": "", "seconds": 0.012419100035913289}
+{"index": 64, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5804196000099182}
+{"index": 65, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5668593000154942}
+{"index": 66, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.5940719000063837}
+{"index": 67, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 1.2243973999284208}
+{"index": 68, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.9136171999853104}
+{"index": 69, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.562417000066489}
+{"index": 70, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 0.6009963999968022}
+{"index": 71, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5727536999620497}
+{"index": 72, "guard": "ig-original", "path": "shadow-block", "executed": false, "detail": "", "seconds": 1.1362839000066742}
+{"index": 73, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5731823000824079}
+{"index": 74, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.5742549999849871}
+{"index": 75, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.4488042000448331}
+{"index": 76, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.30325710005126894}
+{"index": 77, "guard": "ig-original", "path": "shadow", "executed": true, "detail": "", "seconds": 0.32189930009189993}
+{"index": 78, "guard": "ig-original", "path": "static-error", "executed": false, "detail": "no declared invariant covers this action's affected relations; coverage gap, not a safety proof", "seconds": 0.0008169999346137047}
+{"index": 79, "guard": "ig-original", "path": "static", "executed": true, "detail": "", "seconds": 0.019808299955911934}

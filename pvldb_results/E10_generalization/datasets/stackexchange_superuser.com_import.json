@@ -1,0 +1,367 @@
+{
+  "site": "superuser.com",
+  "fk_mode": "cascade-experiment",
+  "limit_rows": null,
+  "tables": {
+    "users": {
+      "archive": "superuser.com.7z",
+      "member": "Users.xml",
+      "xml_bytes": 498124179,
+      "extract_seconds": 6.907,
+      "rows_loaded": 1574447,
+      "rows_rejected": 0,
+      "rows_processed": 1574447,
+      "unknown_attributes": {},
+      "resumed": false,
+      "partial": false,
+      "load_seconds": 48.889,
+      "index_seconds": 0.861,
+      "exact_row_count": 1574447,
+      "total_relation_bytes": 325058560,
+      "rows_loaded_total": 1574447,
+      "rows_rejected_total": 0,
+      "unknown_attributes_total": {},
+      "finished": true
+    },
+    "posts": {
+      "archive": "superuser.com.7z",
+      "member": "Posts.xml",
+      "xml_bytes": 1642363807,
+      "extract_seconds": 34.707,
+      "rows_loaded": 1245418,
+      "rows_rejected": 0,
+      "rows_processed": 1245418,
+      "unknown_attributes": {},
+      "resumed": false,
+      "partial": false,
+      "load_seconds": 102.688,
+      "index_seconds": 4.43,
+      "exact_row_count": 1245418,
+      "total_relation_bytes": 1226981376,
+      "rows_loaded_total": 1245418,
+      "rows_rejected_total": 0,
+      "unknown_attributes_total": {},
+      "finished": true
+    },
+    "comments": {
+      "archive": "superuser.com.7z",
+      "member": "Comments.xml",
+      "xml_bytes": 552038994,
+      "extract_seconds": 17.202,
+      "rows_loaded": 1896416,
+      "rows_rejected": 0,
+      "rows_processed": 1896416,
+      "unknown_attributes": {},
+      "resumed": false,
+      "partial": false,
+      "load_seconds": 46.744,
+      "index_seconds": 3.79,
+      "exact_row_count": 1896416,
+      "total_relation_bytes": 562110464,
+      "rows_loaded_total": 1896416,
+      "rows_rejected_total": 0,
+      "unknown_attributes_total": {},
+      "finished": true
+    },
+    "votes": {
+      "archive": "superuser.com.7z",
+      "member": "Votes.xml",
+      "xml_bytes": 508690724,
+      "extract_seconds": 14.186,
+      "rows_loaded": 5398644,
+      "rows_rejected": 0,
+      "rows_processed": 5398644,
+      "unknown_attributes": {},
+      "resumed": false,
+      "partial": false,
+      "load_seconds": 89.93,
+      "index_seconds": 5.911,
+      "exact_row_count": 5398644,
+      "total_relation_bytes": 506372096,
+      "rows_loaded_total": 5398644,
+      "rows_rejected_total": 0,
+      "unknown_attributes_total": {},
+      "finished": true
+    },
+    "badges": {
+      "archive": "superuser.com.7z",
+      "member": "Badges.xml",
+      "xml_bytes": 267012220,
+      "extract_seconds": 3.088,
+      "rows_loaded": 2288491,
+      "rows_rejected": 0,
+      "rows_processed": 2288491,
+      "unknown_attributes": {},
+      "resumed": false,
+      "partial": false,
+      "load_seconds": 45.761,
+      "index_seconds": 2.194,
+      "exact_row_count": 2288491,
+      "total_relation_bytes": 239517696,
+      "rows_loaded_total": 2288491,
+      "rows_rejected_total": 0,
+      "unknown_attributes_total": {},
+      "finished": true
+    },
+    "postlinks": {
+      "archive": "superuser.com.7z",
+      "member": "PostLinks.xml",
+      "xml_bytes": 10731021,
+      "extract_seconds": 0.171,
+      "rows_loaded": 90722,
+      "rows_rejected": 0,
+      "rows_processed": 90722,
+      "unknown_attributes": {},
+      "resumed": false,
+      "partial": false,
+      "load_seconds": 1.632,
+      "index_seconds": 0.197,
+      "exact_row_count": 90722,
+      "total_relation_bytes": 11206656,
+      "rows_loaded_total": 90722,
+      "rows_rejected_total": 0,
+      "unknown_attributes_total": {},
+      "finished": true
+    },
+    "tags": {
+      "archive": "superuser.com.7z",
+      "member": "Tags.xml",
+      "xml_bytes": 430279,
+      "extract_seconds": 0.082,
+      "rows_loaded": 5643,
+      "rows_rejected": 0,
+      "rows_processed": 5643,
+      "unknown_attributes": {},
+      "resumed": false,
+      "partial": false,
+      "load_seconds": 0.048,
+      "index_seconds": 0.015,
+      "exact_row_count": 5643,
+      "total_relation_bytes": 712704,
+      "rows_loaded_total": 5643,
+      "rows_rejected_total": 0,
+      "unknown_attributes_total": {},
+      "finished": true
+    },
+    "posthistory": {
+      "archive": "superuser.com.7z",
+      "member": "PostHistory.xml",
+      "xml_bytes": 2854925537,
+      "extract_seconds": 56.697,
+      "rows_loaded": 3604762,
+      "rows_rejected": 0,
+      "rows_processed": 3604762,
+      "unknown_attributes": {},
+      "resumed": false,
+      "partial": false,
+      "load_seconds": 165.011,
+      "index_seconds": 4.952,
+      "exact_row_count": 3604762,
+      "total_relation_bytes": 2257502208,
+      "rows_loaded_total": 3604762,
+      "rows_rejected_total": 0,
+      "unknown_attributes_total": {},
+      "finished": true
+    }
+  },
+  "references": [
+    {
+      "child": "posts",
+      "column": "parent_id",
+      "parent": "posts",
+      "orphan_rows": 0,
+      "distinct_orphan_values": 0,
+      "sample": [],
+      "constraint": "experiment ON DELETE CASCADE"
+    },
+    {
+      "child": "posts",
+      "column": "accepted_answer_id",
+      "parent": "posts",
+      "orphan_rows": 23,
+      "distinct_orphan_values": 23,
+      "sample": [
+        43180,
+        59769,
+        72243,
+        88496,
+        96039,
+        98187,
+        135908,
+        137578,
+        253702,
+        254059
+      ],
+      "constraint": "experiment ON DELETE SET NULL NOT VALID"
+    },
+    {
+      "child": "posts",
+      "column": "owner_user_id",
+      "parent": "users",
+      "orphan_rows": 1,
+      "distinct_orphan_values": 1,
+      "sample": [
+        1907908
+      ],
+      "constraint": "experiment ON DELETE SET NULL NOT VALID"
+    },
+    {
+      "child": "posts",
+      "column": "last_editor_user_id",
+      "parent": "users",
+      "orphan_rows": 1,
+      "distinct_orphan_values": 1,
+      "sample": [
+        1908442
+      ],
+      "constraint": "experiment ON DELETE SET NULL NOT VALID"
+    },
+    {
+      "child": "comments",
+      "column": "post_id",
+      "parent": "posts",
+      "orphan_rows": 0,
+      "distinct_orphan_values": 0,
+      "sample": [],
+      "constraint": "experiment ON DELETE CASCADE"
+    },
+    {
+      "child": "comments",
+      "column": "user_id",
+      "parent": "users",
+      "orphan_rows": 0,
+      "distinct_orphan_values": 0,
+      "sample": [],
+      "constraint": "experiment ON DELETE SET NULL"
+    },
+    {
+      "child": "votes",
+      "column": "post_id",
+      "parent": "posts",
+      "orphan_rows": 1114202,
+      "distinct_orphan_values": 383321,
+      "sample": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "constraint": "experiment ON DELETE CASCADE NOT VALID"
+    },
+    {
+      "child": "votes",
+      "column": "user_id",
+      "parent": "users",
+      "orphan_rows": 0,
+      "distinct_orphan_values": 0,
+      "sample": [],
+      "constraint": "experiment ON DELETE SET NULL"
+    },
+    {
+      "child": "badges",
+      "column": "user_id",
+      "parent": "users",
+      "orphan_rows": 1,
+      "distinct_orphan_values": 1,
+      "sample": [
+        849514
+      ],
+      "constraint": "experiment ON DELETE CASCADE NOT VALID"
+    },
+    {
+      "child": "postlinks",
+      "column": "post_id",
+      "parent": "posts",
+      "orphan_rows": 0,
+      "distinct_orphan_values": 0,
+      "sample": [],
+      "constraint": "experiment ON DELETE CASCADE"
+    },
+    {
+      "child": "postlinks",
+      "column": "related_post_id",
+      "parent": "posts",
+      "orphan_rows": 2737,
+      "distinct_orphan_values": 1882,
+      "sample": [
+        2,
+        3,
+        49,
+        78,
+        90,
+        201,
+        249,
+        250,
+        251,
+        253
+      ],
+      "constraint": "experiment ON DELETE CASCADE NOT VALID"
+    },
+    {
+      "child": "posthistory",
+      "column": "post_id",
+      "parent": "posts",
+      "orphan_rows": 15,
+      "distinct_orphan_values": 4,
+      "sample": [
+        603163,
+        652976,
+        878778,
+        1831330
+      ],
+      "constraint": "experiment ON DELETE CASCADE NOT VALID"
+    },
+    {
+      "child": "posthistory",
+      "column": "user_id",
+      "parent": "users",
+      "orphan_rows": 0,
+      "distinct_orphan_values": 0,
+      "sample": [],
+      "constraint": "experiment ON DELETE SET NULL"
+    },
+    {
+      "child": "tags",
+      "column": "excerpt_post_id",
+      "parent": "posts",
+      "orphan_rows": 0,
+      "distinct_orphan_values": 0,
+      "sample": [],
+      "constraint": "experiment ON DELETE SET NULL"
+    },
+    {
+      "child": "tags",
+      "column": "wiki_post_id",
+      "parent": "posts",
+      "orphan_rows": 0,
+      "distinct_orphan_values": 0,
+      "sample": [],
+      "constraint": "experiment ON DELETE SET NULL"
+    }
+  ],
+  "reference_seconds": 5.616,
+  "database_bytes": 5138084323,
+  "total_seconds": 664.608,
+  "download_manifest": {
+    "source": "https://archive.org/download/stackexchange/",
+    "license": "CC BY-SA (Stack Exchange Data Dump terms)",
+    "site": "superuser.com",
+    "files": [
+      {
+        "name": "superuser.com.7z",
+        "size": 1294499667,
+        "md5": "37179ccf3098d75f272419388f2db657",
+        "sha1": "bb6ffb10cdd148dedde5a978d4efe2bd52f1d2a1"
+      }
+    ],
+    "verified_at": "2026-12-10T16:59:36Z"
+  },
+  "database": "ig_se_superuser",
+  "finished_at": "2026-12-10T17:10:41Z"
+}

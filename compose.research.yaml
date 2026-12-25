@@ -1,0 +1,60 @@
+# Research database for the large experiments (persistent, tuned).
+#
+#   docker compose -f compose.research.yaml up -d --wait
+#
+# Sized for a 32 GB / 1 TB SSD Windows + Docker Desktop machine: PostgreSQL is
+# limited to IG_PG_MEM_LIMIT (default 12g) and gets ~4 GB shared buffers, so
+# Docker Desktop, the Python harness and Windows keep the rest.  All values are
+# overridable from .env (see .env.example).  Data lives in the named volume
+# `ig_research_pgdata` and survives restarts; remove it with
+#   docker compose -f compose.research.yaml down -v
+name: invariantguard-research
+
+services:
+  pgresearch:
+    image: ${POSTGRES_IMAGE:-postgres:16.4-bookworm}
+    environment:
+      POSTGRES_DB: invariantguard
+      POSTGRES_USER: invariantguard
+      POSTGRES_PASSWORD: ${IG_RESEARCH_PASSWORD:-invariantguard_dev_only}
+    ports:
+      - "${IG_RESEARCH_PORT:-55433}:5432"
+    shm_size: ${IG_PG_SHM_SIZE:-1g}
+    mem_limit: ${IG_PG_MEM_LIMIT:-12g}
+    cpus: ${IG_PG_CPUS:-4}  # must not exceed the CPUs Docker Desktop has
+    command:
+      - postgres
+      - -c
+      - shared_buffers=${IG_PG_SHARED_BUFFERS:-4GB}
+      - -c
+      - effective_cache_size=${IG_PG_EFFECTIVE_CACHE_SIZE:-10GB}
+      - -c
+      - work_mem=${IG_PG_WORK_MEM:-64MB}
+      - -c
+      - maintenance_work_mem=${IG_PG_MAINTENANCE_WORK_MEM:-1GB}
+      - -c
+      - max_wal_size=${IG_PG_MAX_WAL_SIZE:-8GB}
+      - -c
+      - checkpoint_timeout=15min
+      - -c
+      - max_worker_processes=${IG_PG_MAX_WORKERS:-8}
+      - -c
+      - max_parallel_workers=${IG_PG_MAX_PARALLEL_WORKERS:-4}
+      - -c
+      - max_parallel_workers_per_gather=${IG_PG_PARALLEL_PER_GATHER:-2}
+      - -c
+      - max_parallel_maintenance_workers=${IG_PG_PARALLEL_MAINTENANCE:-2}
+      - -c
+      - random_page_cost=1.1
+      - -c
+      - wal_compression=on
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U invariantguard -d invariantguard"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+    volumes:
+      - ig_research_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ig_research_pgdata:

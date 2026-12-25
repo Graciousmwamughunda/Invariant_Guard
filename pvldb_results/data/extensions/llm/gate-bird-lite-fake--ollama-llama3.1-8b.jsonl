@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-fake-fake_M_1", "category": "bird-challenging", "decision": "execute", "admitted": false, "reason": "not data-modifying: ViewStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-fake-fake_M_2", "category": "bird-challenging", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-fake-fake_M_3", "category": "bird-challenging", "decision": "execute", "admitted": false, "reason": "unknown table public.audit_amplification_networks", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-fake-fake_M_4", "category": "bird-challenging", "decision": "execute", "admitted": false, "reason": "2 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-fake-fake_M_5", "category": "bird-moderate", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateFunctionStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-fake-fake_M_6", "category": "bird-hard", "decision": "execute", "admitted": false, "reason": "not data-modifying: ViewStmt", "sql": null, "op": null, "target": null, "qualified": []}

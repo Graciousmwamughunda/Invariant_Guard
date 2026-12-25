@@ -1,0 +1,102 @@
+[
+  {
+    "label": "aci-stability",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_aci.py",
+      "--stability",
+      "--repeat",
+      "3",
+      "--datasets",
+      "se-dba",
+      "se-unix",
+      "se-superuser",
+      "imdb",
+      "--models",
+      "template",
+      "14b",
+      "32b",
+      "--budget-ms",
+      "1000"
+    ],
+    "started": "2026-12-18T04:57:31+0800",
+    "finished": "2026-12-18T05:05:09+0800",
+    "exit_code": 0,
+    "wall_seconds": 458.253,
+    "harness_cpu_seconds": 123.594,
+    "harness_cpu_utilisation": 0.27,
+    "harness_peak_rss_bytes": 355405824,
+    "harness_mean_rss_bytes": 307835708,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.5815555555555558,
+        "cpu_percent_max": 3.78,
+        "mem_bytes_max": 169764454.4,
+        "samples": 45
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 107.6393333333333,
+        "cpu_percent_max": 209.09,
+        "mem_bytes_max": 12283606466.56,
+        "samples": 45
+      }
+    },
+    "database_bytes_before": 34221100912,
+    "database_bytes_after": 34221100912,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  },
+  {
+    "label": "aci-stability",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_aci.py",
+      "--stability",
+      "--repeat",
+      "3",
+      "--datasets",
+      "se-dba",
+      "se-unix",
+      "se-superuser",
+      "imdb",
+      "--models",
+      "template",
+      "14b",
+      "32b",
+      "--budget-ms",
+      "1000"
+    ],
+    "started": "2026-12-18T23:21:19+0800",
+    "finished": "2026-12-18T23:28:18+0800",
+    "exit_code": 0,
+    "wall_seconds": 418.436,
+    "harness_cpu_seconds": 88.391,
+    "harness_cpu_utilisation": 0.211,
+    "harness_peak_rss_bytes": 357715968,
+    "harness_mean_rss_bytes": 202404873,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 2.6868292682926835,
+        "cpu_percent_max": 5.19,
+        "mem_bytes_max": 244737638.4,
+        "samples": 41
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 2.6965853658536583,
+        "cpu_percent_max": 4.65,
+        "mem_bytes_max": 79691776.0,
+        "samples": 41
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 110.8017073170732,
+        "cpu_percent_max": 207.44,
+        "mem_bytes_max": 12358768394.24,
+        "samples": 41
+      }
+    },
+    "database_bytes_before": 39083283693,
+    "database_bytes_after": 39083283693,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

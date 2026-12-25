@@ -1,0 +1,12 @@
+
+===== 2026-12-17T19:32:07+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_realdata_suite.py --datasets se-dba se-unix se-superuser imdb --steps datasets
+[datasets] se-dba: 3,035,686 rows, 2.20 GB, 15 FKs
+[datasets] se-unix: 8,300,875 rows, 3.53 GB, 15 FKs
+[datasets] se-superuser: 16,104,543 rows, 5.81 GB, 15 FKs
+[datasets] imdb: 229,792,639 rows, 21.26 GB, 10 FKs
+
+===== 2026-12-17T19:56:09+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_realdata_suite.py --datasets se-dba se-unix se-superuser imdb --steps datasets
+[datasets] se-dba: 3,035,686 rows, 2.20 GB, 15 FKs
+[datasets] se-unix: 8,300,875 rows, 3.53 GB, 15 FKs
+[datasets] se-superuser: 16,104,543 rows, 5.81 GB, 15 FKs
+[datasets] imdb: 229,792,639 rows, 21.26 GB, 10 FKs

@@ -1,0 +1,24 @@
+version: 1
+invariants:
+  - id: invoices.amount.nonnegative
+    description: Invoice amounts remain nonnegative.
+    scope: {tables: [invoices], columns: [amount_cents], operations: [insert, update]}
+    post_query: SELECT COALESCE(bool_and(amount_cents >= 0), TRUE) FROM invoices
+    relation: point
+    params: {operator: eq, expected: true}
+    severity: 10
+  - id: users.tenant.integrity
+    description: Users reference existing tenants.
+    scope: {tables: [users, tenants], columns: [tenant_id], operations: [delete, insert, truncate]}
+    post_query: SELECT NOT EXISTS (SELECT 1 FROM users u LEFT JOIN tenants t ON t.tenant_id=u.tenant_id WHERE t.tenant_id IS NULL)
+    relation: structural
+    params: {operator: eq, expected: true}
+    severity: 10
+  - id: projects.delete.delta
+    description: Project deletion is bounded.
+    scope: {tables: [projects], columns: ["*"], operations: [delete, truncate]}
+    pre_query: SELECT COUNT(*) FROM projects
+    post_query: SELECT COUNT(*) FROM projects
+    relation: bounded-delta
+    params: {max_decrease: 1, max_increase: 0, static_metric: table_row_count}
+    severity: 7

@@ -1,0 +1,62 @@
+[
+ {
+  "tag": "qwen2.5-coder:3b",
+  "status": "ok",
+  "digest": "f72c60cabf62",
+  "quant": "Q4_K_M",
+  "params": "3.1B",
+  "GB": 1.9,
+  "on GPU %": 100,
+  "load s": 56.8,
+  "tokens/s": 2.9,
+  "wall s": 125.8
+ },
+ {
+  "tag": "qwen2.5-coder:7b",
+  "status": "ok",
+  "digest": "dae161e27b0e",
+  "quant": "Q4_K_M",
+  "params": "7.6B",
+  "GB": 4.7,
+  "on GPU %": 100,
+  "load s": 4.7,
+  "tokens/s": 64.4,
+  "wall s": 5.1
+ },
+ {
+  "tag": "llama3.1:8b",
+  "status": "ok",
+  "digest": "46e0c10c039e",
+  "quant": "Q4_K_M",
+  "params": "8.0B",
+  "GB": 4.9,
+  "on GPU %": 100,
+  "load s": 47.4,
+  "tokens/s": 72.3,
+  "wall s": 74.9
+ },
+ {
+  "tag": "qwen2.5-coder:14b",
+  "status": "ok",
+  "digest": "9ec8897f747e",
+  "quant": "Q4_K_M",
+  "params": "14.8B",
+  "GB": 9.0,
+  "on GPU %": 100,
+  "load s": 10.5,
+  "tokens/s": 40.4,
+  "wall s": 11.7
+ },
+ {
+  "tag": "modelscope.cn/Qwen/Qwen2.5-Coder-32B-Instruct-GGUF:Q4_K_M",
+  "status": "ok",
+  "digest": "cba63a6b26f8",
+  "quant": "Q4_K_M",
+  "params": "32.8B",
+  "GB": 19.9,
+  "on GPU %": 47,
+  "load s": 28.4,
+  "tokens/s": 5.5,
+  "wall s": 35.0
+ }
+]

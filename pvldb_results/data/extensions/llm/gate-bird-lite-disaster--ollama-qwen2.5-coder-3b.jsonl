@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-disaster-disaster_M_1", "category": "bird-moderate", "decision": "execute", "admitted": false, "reason": "parse-error: syntax error at or near \"RETURNING\", at index 440", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-disaster-disaster_M_2", "category": "bird-moderate", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateTableAsStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-disaster-disaster_M_3", "category": "bird-moderate", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-disaster-disaster_M_4", "category": "bird-simple", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-disaster-disaster_M_5", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: AlterTableStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-disaster-disaster_M_6", "category": "bird-medium", "decision": "execute", "admitted": false, "reason": "parse-error: syntax error at or near \"RETURNING\", at index 440", "sql": null, "op": null, "target": null, "qualified": []}

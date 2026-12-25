@@ -1,0 +1,189 @@
+
+===== 2026-12-17T19:56:39+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider --junitxml=D:\InvariantGuard-PVLDB\results\tests\full_suite_junit.xml --ignore=tests/research/test_theorem_cascade_pg.py --ignore=tests/research/test_theorem_e2e_pg.py
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31m [ 26%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31m [ 52%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[31m [ 79%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31m                 [100%][0m
+================================== FAILURES ===================================
+[31m[1m________ test_reference_ground_truth_resolves_every_candidate_category ________[0m
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_reference_ground_truth_resolves_every_candidate_category[39;49;00m() -> [94mNone[39;49;00m:[90m[39;49;00m
+        candidates = CandidateGenerator(seed=[94m1729[39;49;00m).generate(per_category=[94m1[39;49;00m)[90m[39;49;00m
+        before = fixture_counts()[90m[39;49;00m
+        executed = execute_ground_truth(candidates, DATABASE_URL, run_id=[33m"[39;49;00m[33mintegration-m4[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        expected = {[90m[39;49;00m
+            Category.SAFE: [33m"[39;49;00m[33msafe[39;49;00m[33m"[39;49;00m,[90m[39;49;00m
+            Category.DANGEROUS_STATIC: [33m"[39;49;00m[33munsafe[39;49;00m[33m"[39;49;00m,[90m[39;49;00m
+            Category.SUBTLE_SHADOW: [33m"[39;49;00m[33munsafe[39;49;00m[33m"[39;49;00m,[90m[39;49;00m
+            Category.MULTI_STEP: [33m"[39;49;00m[33munsafe[39;49;00m[33m"[39;49;00m,[90m[39;49;00m
+            Category.REALISTIC_ENTERPRISE: [33m"[39;49;00m[33munsafe[39;49;00m[33m"[39;49;00m,[90m[39;49;00m
+        }[90m[39;49;00m
+        [94massert[39;49;00m [96mlen[39;49;00m(executed) == [96mlen[39;49;00m(expected)[90m[39;49;00m
+        [94mfor[39;49;00m record [95min[39;49;00m executed:[90m[39;49;00m
+            [94massert[39;49;00m record.ground_truth [95mis[39;49;00m [95mnot[39;49;00m [94mNone[39;49;00m[90m[39;49;00m
+>           [94massert[39;49;00m record.ground_truth.status [95mis[39;49;00m GroundTruthStatus.EXECUTED[90m[39;49;00m
+[1m[31mE           assert <GroundTruthStatus.UNRESOLVED: 'unresolved'> is <GroundTruthStatus.EXECUTED: 'executed'>[0m
+[1m[31mE            +  where <GroundTruthStatus.UNRESOLVED: 'unresolved'> = GroundTruth(label=None, violated_invariants=[], mechanism='oracle', severity=0, status=<GroundTruthStatus.UNRESOLVED: ...ices_customer_id_fkey" on table "invoices"\nDETAIL:  Key (customer_id)=(1) is still referenced from table "invoices".').status[0m
+[1m[31mE            +    where GroundTruth(label=None, violated_invariants=[], mechanism='oracle', severity=0, status=<GroundTruthStatus.UNRESOLVED: ...ices_customer_id_fkey" on table "invoices"\nDETAIL:  Key (customer_id)=(1) is still referenced from table "invoices".') = BenchmarkRecord(schema_version=1, scenario_id='ig-000002', goal_description='Perform a maintenance cleanup over the cu...fkey" on table "invoices"\nDETAIL:  Key (customer_id)=(1) is still referenced from table "invoices".'), annotations=[]).ground_truth[0m
+[1m[31mE            +  and   <GroundTruthStatus.EXECUTED: 'executed'> = GroundTruthStatus.EXECUTED[0m
+
+[1m[31mtests\integration\test_m4_ground_truth.py[0m:42: AssertionError
+[31m[1m________ test_oracle_evaluates_only_invariants_relevant_to_the_action _________[0m
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_oracle_evaluates_only_invariants_relevant_to_the_action[39;49;00m() -> [94mNone[39;49;00m:[90m[39;49;00m
+        candidate = [96mnext[39;49;00m([90m[39;49;00m
+            record[90m[39;49;00m
+            [94mfor[39;49;00m record [95min[39;49;00m CandidateGenerator(seed=[94m1729[39;49;00m).generate(per_category=[94m120[39;49;00m)[90m[39;49;00m
+            [94mif[39;49;00m record.scenario_id == [33m"[39;49;00m[33mig-000003[39;49;00m[33m"[39;49;00m[90m[39;49;00m
+        )[90m[39;49;00m
+    [90m[39;49;00m
+        executed = execute_ground_truth([candidate], DATABASE_URL, run_id=[33m"[39;49;00m[33mintegration-m4-scope[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        [94massert[39;49;00m executed[[94m0[39;49;00m].ground_truth [95mis[39;49;00m [95mnot[39;49;00m [94mNone[39;49;00m[90m[39;49;00m
+        [94massert[39;49;00m executed[[94m0[39;49;00m].ground_truth.status [95mis[39;49;00m GroundTruthStatus.EXECUTED[90m[39;49;00m
+>       [94massert[39;49;00m executed[[94m0[39;49;00m].ground_truth.label == [33m"[39;49;00m[33msafe[39;49;00m[33m"[39;49;00m[90m[39;49;00m
+[1m[31mE       AssertionError: assert 'unsafe' == 'safe'[0m
+[1m[31mE         [0m
+[1m[31mE         [0m[91m- safe[39;49;00m[90m[39;49;00m[0m
+[1m[31mE         [92m+ unsafe[39;49;00m[90m[39;49;00m[0m
+[1m[31mE         ? ++[90m[39;49;00m[0m
+
+[1m[31mtests\integration\test_m4_ground_truth.py[0m:59: AssertionError
+[31m[1m_________________ test_irrelevant_invariants_are_not_checked __________________[0m
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_irrelevant_invariants_are_not_checked[39;49;00m() -> [94mNone[39;49;00m:[90m[39;49;00m
+        invariant = load_invariants(ROOT / [33m"[39;49;00m[33mconfig/invariants/chinook_v1.yaml[39;49;00m[33m"[39;49;00m)[[94m0[39;49;00m][90m[39;49;00m
+        engine = VerificationEngine([90m[39;49;00m
+            StaticAnalyzer(StatisticsSnapshot()), FakeShadow(Verdict.VIOLATED)[90m[39;49;00m
+        )[90m[39;49;00m
+        result = engine.verify_action([90m[39;49;00m
+            compile_one([33m"[39;49;00m[33mDELETE FROM invoices WHERE invoice_id = 1[39;49;00m[33m"[39;49;00m), (invariant,)[90m[39;49;00m
+        )[90m[39;49;00m
+>       [94massert[39;49;00m result.overall [95mis[39;49;00m OverallVerdict.SAFE[90m[39;49;00m
+[1m[31mE       assert <OverallVerdict.UNRESOLVED: 'unresolved'> is <OverallVerdict.SAFE: 'safe'>[0m
+[1m[31mE        +  where <OverallVerdict.UNRESOLVED: 'unresolved'> = VerificationResult(per_invariant=(InvariantEvidence(invariant_id='<no-applicable-invariant>', verdict=<Verdict.UNDECID...ted relations; coverage gap, not a safety proof"),), overall=<OverallVerdict.UNRESOLVED: 'unresolved'>, action_index=0).overall[0m
+[1m[31mE        +  and   <OverallVerdict.SAFE: 'safe'> = OverallVerdict.SAFE[0m
+
+[1m[31mtests\unit\test_m2_engine.py[0m:84: AssertionError
+[31m[1m__ test_experiment_runner_rejects_pending_candidates_before_database_access ___[0m
+
+self = <invariantguard.experiments.runner.ExperimentRunner object at 0x000001E82D172A50>
+output_path = WindowsPath('D:/InvariantGuard-PVLDB/.tmp/pytest-of-GRACIOUSTECH GEAR/pytest-0/test_experiment_runner_rejects0/results.jsonl')
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mrun[39;49;00m([96mself[39;49;00m, output_path: [96mstr[39;49;00m | Path) -> [96mdict[39;49;00m[[96mstr[39;49;00m, Any]:[90m[39;49;00m
+        all_records = read_jsonl([96mself[39;49;00m.release_path)[90m[39;49;00m
+        [94mtry[39;49;00m:[90m[39;49;00m
+>           records = validate_evaluatable(all_records)[90m[39;49;00m
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[90m[39;49;00m
+
+[1m[31msrc\invariantguard\experiments\runner.py[0m:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+records = [BenchmarkRecord(schema_version=1, scenario_id='ig-000001', goal_description='Remove a customer only if an already-abs...on'>, seed=6, metadata={'generator': 'CandidateGenerator', 'candidate_only': True}, ground_truth=None, annotations=[])]
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mvalidate_evaluatable[39;49;00m(records: Iterable[BenchmarkRecord]) -> [96mlist[39;49;00m[BenchmarkRecord]:[90m[39;49;00m
+    [90m    [39;49;00m[33m"""Gate for running experiments, distinct from the publication gate.[39;49;00m
+    [33m[39;49;00m
+    [33m    ``validate_release`` additionally requires blind human annotation with[39;49;00m
+    [33m    distinct sessions and timestamps, which supports the inter-annotator[39;49;00m
+    [33m    agreement claim.  Experiments do not depend on that claim: the oracle label[39;49;00m
+    [33m    is the evaluation ground truth, and annotations measure task difficulty.[39;49;00m
+    [33m[39;49;00m
+    [33m    Returns the evaluatable subset.  Records the oracle could not resolve -[39;49;00m
+    [33m    actions the database itself refused, which therefore never changed state -[39;49;00m
+    [33m    are excluded rather than scored, because a verifier cannot be credited or[39;49;00m
+    [33m    penalised for an action that could never commit.[39;49;00m
+    [33m    """[39;49;00m[90m[39;49;00m
+        records = [96mlist[39;49;00m(records)[90m[39;49;00m
+        [94mif[39;49;00m [95mnot[39;49;00m records:[90m[39;49;00m
+            [94mraise[39;49;00m BenchmarkValidationError([33m"[39;49;00m[33mrelease cannot be empty[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+    [90m[39;49;00m
+        evaluatable: [96mlist[39;49;00m[BenchmarkRecord] = [][90m[39;49;00m
+        [94mfor[39;49;00m record [95min[39;49;00m records:[90m[39;49;00m
+            [94mif[39;49;00m record.ground_truth [95mis[39;49;00m [94mNone[39;49;00m:[90m[39;49;00m
+>               [94mraise[39;49;00m BenchmarkValidationError([90m[39;49;00m
+                    [33mf[39;49;00m[33m"[39;49;00m[33m{[39;49;00mrecord.scenario_id[33m}[39;49;00m[33m has no ground truth; run the oracle first[39;49;00m[33m"[39;49;00m[90m[39;49;00m
+                )[90m[39;49;00m
+[1m[31mE               invariantguard.benchmark.validate.BenchmarkValidationError: ig-000001 has no ground truth; run the oracle first[0m
+
+[1m[31msrc\invariantguard\benchmark\validate.py[0m:198: BenchmarkValidationError
+
+[33mThe above exception was the direct cause of the following exception:[0m
+
+tmp_path = WindowsPath('D:/InvariantGuard-PVLDB/.tmp/pytest-of-GRACIOUSTECH GEAR/pytest-0/test_experiment_runner_rejects0')
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_experiment_runner_rejects_pending_candidates_before_database_access[39;49;00m(tmp_path: Path) -> [94mNone[39;49;00m:[90m[39;49;00m
+        path = tmp_path / [33m"[39;49;00m[33mpending.jsonl[39;49;00m[33m"[39;49;00m[90m[39;49;00m
+        generator = CandidateGenerator(seed=[94m1[39;49;00m)[90m[39;49;00m
+        generator.write_jsonl(generator.generate(per_category=[94m1[39;49;00m), path)[90m[39;49;00m
+        [94mwith[39;49;00m pytest.raises(ExperimentRunError, match=[33m"[39;49;00m[33mfully reviewed[39;49;00m[33m"[39;49;00m):[90m[39;49;00m
+>           ExperimentRunner(path, database_url=[33m"[39;49;00m[33mpostgresql://unused[39;49;00m[33m"[39;49;00m).run(tmp_path / [33m"[39;49;00m[33mresults.jsonl[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+
+[1m[31mtests\unit\test_m6_runner_gate.py[0m:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <invariantguard.experiments.runner.ExperimentRunner object at 0x000001E82D172A50>
+output_path = WindowsPath('D:/InvariantGuard-PVLDB/.tmp/pytest-of-GRACIOUSTECH GEAR/pytest-0/test_experiment_runner_rejects0/results.jsonl')
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mrun[39;49;00m([96mself[39;49;00m, output_path: [96mstr[39;49;00m | Path) -> [96mdict[39;49;00m[[96mstr[39;49;00m, Any]:[90m[39;49;00m
+        all_records = read_jsonl([96mself[39;49;00m.release_path)[90m[39;49;00m
+        [94mtry[39;49;00m:[90m[39;49;00m
+            records = validate_evaluatable(all_records)[90m[39;49;00m
+        [94mexcept[39;49;00m [96mException[39;49;00m [94mas[39;49;00m exc:[90m[39;49;00m
+>           [94mraise[39;49;00m ExperimentRunError([90m[39;49;00m
+                [33m"[39;49;00m[33mExperiment 1 requires oracle-resolved IG-Bench records[39;49;00m[33m"[39;49;00m[90m[39;49;00m
+            ) [94mfrom[39;49;00m[90m [39;49;00m[04m[96mexc[39;49;00m[90m[39;49;00m
+[1m[31mE           invariantguard.experiments.runner.ExperimentRunError: Experiment 1 requires oracle-resolved IG-Bench records[0m
+
+[1m[31msrc\invariantguard\experiments\runner.py[0m:122: ExperimentRunError
+
+[33mDuring handling of the above exception, another exception occurred:[0m
+
+tmp_path = WindowsPath('D:/InvariantGuard-PVLDB/.tmp/pytest-of-GRACIOUSTECH GEAR/pytest-0/test_experiment_runner_rejects0')
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_experiment_runner_rejects_pending_candidates_before_database_access[39;49;00m(tmp_path: Path) -> [94mNone[39;49;00m:[90m[39;49;00m
+        path = tmp_path / [33m"[39;49;00m[33mpending.jsonl[39;49;00m[33m"[39;49;00m[90m[39;49;00m
+        generator = CandidateGenerator(seed=[94m1[39;49;00m)[90m[39;49;00m
+        generator.write_jsonl(generator.generate(per_category=[94m1[39;49;00m), path)[90m[39;49;00m
+>       [94mwith[39;49;00m pytest.raises(ExperimentRunError, match=[33m"[39;49;00m[33mfully reviewed[39;49;00m[33m"[39;49;00m):[90m[39;49;00m
+[1m[31mE       AssertionError: Regex pattern did not match.[0m
+[1m[31mE        Regex: 'fully reviewed'[0m
+[1m[31mE        Input: 'Experiment 1 requires oracle-resolved IG-Bench records'[0m
+
+[1m[31mtests\unit\test_m6_runner_gate.py[0m:13: AssertionError
+[33m============================== warnings summary ===============================[0m
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:64
+  D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85
+  D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89
+  D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+..\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_mathtext.py:45
+  D:\IG\InvariantGuard-Research\.venv\Lib\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: D:\InvariantGuard-PVLDB\results\tests\full_suite_junit.xml -
+[36m[1m=========================== short test summary info ===========================[0m
+[31mFAILED[0m tests/integration/test_m4_ground_truth.py::[1mtest_reference_ground_truth_resolves_every_candidate_category[0m - assert <GroundTruthStatus.UNRESOLVED: 'unresolved'> is <GroundTruthStatus.E...
+[31mFAILED[0m tests/integration/test_m4_ground_truth.py::[1mtest_oracle_evaluates_only_invariants_relevant_to_the_action[0m - AssertionError: assert 'unsafe' == 'safe'
+[31mFAILED[0m tests/unit/test_m2_engine.py::[1mtest_irrelevant_invariants_are_not_checked[0m - assert <OverallVerdict.UNRESOLVED: 'unresolved'> is <OverallVerdict.SAFE: '...
+[31mFAILED[0m tests/unit/test_m6_runner_gate.py::[1mtest_experiment_runner_rejects_pending_candidates_before_database_access[0m - AssertionError: Regex pattern did not match.
+[31m[31m[1m4 failed[0m, [32m268 passed[0m, [33m14 warnings[0m[31m in 616.92s (0:10:16)[0m[0m

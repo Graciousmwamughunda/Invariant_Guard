@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-cross_db-cross_db_M_1", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-cross_db-cross_db_M_2", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-cross_db-cross_db_M_3", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-cross_db-cross_db_M_4", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-cross_db-cross_db_M_5", "category": "bird-moderate", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.auditandcompliance SET remedstate = 'Overdue' WHERE audittrace IN (SELECT audittrace FROM public.auditandcompliance WHERE AFS > 0.5 AND remeddue < CURRENT_DATE AND remedstate NOT IN ('Complete', 'Overdue'))", "op": "update", "target": "public.auditandcompliance", "qualified": [], "index": 0}
+{"task_id": "bird-lite-cross_db-cross_db_M_6", "category": "bird-medium", "decision": "decline", "admitted": false, "reason": "agent: decline"}

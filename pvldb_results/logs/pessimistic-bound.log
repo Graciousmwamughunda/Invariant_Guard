@@ -1,0 +1,43 @@
+
+===== 2026-12-17T22:56:51+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_pessbound.py --datasets se-dba se-unix se-superuser imdb
+  [pessbound] imdb.episode: 10101053 rows, 4/4 columns (13.8s)
+  [pessbound] imdb.import_state: 7 rows, 3/3 columns (0.0s)
+  [pessbound] imdb.person: 15871547 rows, 6/6 columns (28.2s)
+  [pessbound] imdb.principal: 103245838 rows, 6/6 columns (131.5s)
+  [pessbound] imdb.rating: 1740438 rows, 3/3 columns (2.5s)
+  [pessbound] imdb.title: 13041328 rows, 9/9 columns (29.6s)
+  [pessbound] imdb.title_aka: 60871388 rows, 8/8 columns (84.9s)
+  [pessbound] imdb.title_director: 9627171 rows, 2/2 columns (10.1s)
+  [pessbound] imdb.title_writer: 15293876 rows, 2/2 columns (14.7s)
+[E11] ig_imdb: statistics built in 315s
+[E11] imdb: 320 statements, 320 bounded, 1.2s
+  [pessbound] se.badges: 429421 rows, 6/7 columns (1.0s)
+  [pessbound] se.comments: 347838 rows, 7/9 columns (1.3s)
+  [pessbound] se.posthistory: 833657 rows, 9/11 columns (4.8s)
+  [pessbound] se.postlinks: 20194 rows, 5/6 columns (0.1s)
+  [pessbound] se.posts: 243410 rows, 22/24 columns (3.7s)
+  [pessbound] se.tags: 1242 rows, 7/8 columns (0.0s)
+  [pessbound] se.users: 248141 rows, 13/15 columns (1.3s)
+  [pessbound] se.votes: 911783 rows, 6/7 columns (1.7s)
+[E11] ig_se_dba: statistics built in 14s
+[E11] se-dba: 320 statements, 320 bounded, 1.4s
+  [pessbound] se.badges: 2288491 rows, 6/7 columns (5.3s)
+  [pessbound] se.comments: 1896416 rows, 7/9 columns (8.4s)
+  [pessbound] se.posthistory: 3604762 rows, 9/11 columns (20.2s)
+  [pessbound] se.postlinks: 90722 rows, 5/6 columns (0.2s)
+  [pessbound] se.posts: 1245418 rows, 22/24 columns (16.7s)
+  [pessbound] se.tags: 5643 rows, 7/8 columns (0.0s)
+  [pessbound] se.users: 1574447 rows, 13/15 columns (9.0s)
+  [pessbound] se.votes: 5398644 rows, 6/7 columns (11.8s)
+[E11] ig_se_superuser: statistics built in 72s
+[E11] se-superuser: 320 statements, 320 bounded, 1.1s
+  [pessbound] se.badges: 1024361 rows, 6/7 columns (2.6s)
+  [pessbound] se.comments: 994140 rows, 7/9 columns (3.8s)
+  [pessbound] se.posthistory: 1913289 rows, 9/11 columns (10.3s)
+  [pessbound] se.postlinks: 66683 rows, 5/6 columns (0.2s)
+  [pessbound] se.posts: 593538 rows, 22/24 columns (9.3s)
+  [pessbound] se.tags: 2816 rows, 7/8 columns (0.0s)
+  [pessbound] se.users: 552402 rows, 13/15 columns (2.9s)
+  [pessbound] se.votes: 3153646 rows, 6/7 columns (6.2s)
+[E11] ig_se_unix: statistics built in 35s
+[E11] se-unix: 320 statements, 320 bounded, 1.0s

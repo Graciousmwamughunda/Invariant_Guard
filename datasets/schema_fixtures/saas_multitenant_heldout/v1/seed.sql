@@ -1,0 +1,4 @@
+INSERT INTO tenants VALUES (1,'Acme'),(2,'Beta');
+INSERT INTO users VALUES (11,1),(21,2);
+INSERT INTO projects VALUES (101,1),(201,2);
+INSERT INTO invoices VALUES (1001,1,10000),(2001,2,20000);

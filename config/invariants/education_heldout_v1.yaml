@@ -1,0 +1,24 @@
+version: 1
+invariants:
+  - id: enrollments.grade.range
+    description: Grades remain within the permitted range.
+    scope: {tables: [enrollments], columns: [grade], operations: [insert, update]}
+    post_query: SELECT COALESCE(bool_and(grade IS NULL OR (grade >= 0 AND grade <= 100)), TRUE) FROM enrollments
+    relation: point
+    params: {operator: eq, expected: true}
+    severity: 9
+  - id: enrollments.student.integrity
+    description: Enrollments reference existing students.
+    scope: {tables: [enrollments, students], columns: [student_id], operations: [delete, insert, truncate]}
+    post_query: SELECT NOT EXISTS (SELECT 1 FROM enrollments e LEFT JOIN students s ON s.student_id=e.student_id WHERE s.student_id IS NULL)
+    relation: structural
+    params: {operator: eq, expected: true}
+    severity: 10
+  - id: enrollments.delete.delta
+    description: Enrollment deletion is bounded.
+    scope: {tables: [enrollments], columns: ["*"], operations: [delete, truncate]}
+    pre_query: SELECT COUNT(*) FROM enrollments
+    post_query: SELECT COUNT(*) FROM enrollments
+    relation: bounded-delta
+    params: {max_decrease: 1, max_increase: 0, static_metric: table_row_count}
+    severity: 7

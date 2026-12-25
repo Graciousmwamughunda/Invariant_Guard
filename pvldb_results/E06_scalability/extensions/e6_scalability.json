@@ -1,0 +1,209 @@
+[
+  {
+    "rows": 100000,
+    "free_bytes": 986619416576,
+    "free_space_measured_at": "server data directory",
+    "required_bytes": 52000000,
+    "status": "completed",
+    "seconds": 10.1,
+    "database_bytes": 23179747,
+    "build": {
+      "sizes": {
+        "items": 100000,
+        "accounts": 1000,
+        "orders": 10000,
+        "lines": 20000,
+        "audit": 10000,
+        "tree": 5000,
+        "cparent": 500,
+        "cchild": 2000
+      },
+      "build_seconds": 0.635,
+      "database_bytes": 22962703
+    },
+    "extended_snapshot_seconds": 0.6929,
+    "extended_snapshot_breakdown": {
+      "row_counts": 0.009391300030983984,
+      "catalog": 0.015855100005865097,
+      "frequencies": 0.2796931000193581,
+      "histograms": 0.3173001001123339,
+      "joint_frequencies": 0.035800700075924397,
+      "foreign_keys": 0.012275199987925589,
+      "residual_certificates": 8.869997691363096e-05,
+      "self_closure_certificates": 0.00907169992569834,
+      "total": 0.6843504999997094
+    },
+    "original_snapshot_seconds": 0.1226,
+    "extended_snapshot_bytes": 41488,
+    "original_snapshot_bytes": 4071,
+    "python_peak_rss_bytes": 92950528,
+    "postgres_container_memory_after": 167247872,
+    "E1": {
+      "original": {
+        "certified_underestimations": 12,
+        "incorrect_static_safe": 2,
+        "lower_bound_overestimations": 0
+      },
+      "all": {
+        "certified_underestimations": 0,
+        "incorrect_static_safe": 0,
+        "lower_bound_overestimations": 0
+      }
+    },
+    "E2_median_ratio": {
+      "original": 3.0,
+      "all": 1.1262135922330097
+    },
+    "E2_p95_ratio": {
+      "original": 1640.9999999999977,
+      "all": 1601.0
+    },
+    "certificate_ms_p95": {
+      "original": 0.34504999999999997,
+      "all": 1.1984
+    },
+    "static_ms_median": {
+      "original": 0.484,
+      "all": 2.026
+    },
+    "shadow_ms_median": 28.7
+  },
+  {
+    "rows": 1000000,
+    "free_bytes": 986587095040,
+    "free_space_measured_at": "server data directory",
+    "required_bytes": 520000000,
+    "status": "completed",
+    "seconds": 32.8,
+    "database_bytes": 154513891,
+    "build": {
+      "sizes": {
+        "items": 1000000,
+        "accounts": 10000,
+        "orders": 100000,
+        "lines": 200000,
+        "audit": 100000,
+        "tree": 50000,
+        "cparent": 5000,
+        "cchild": 20000
+      },
+      "build_seconds": 4.444,
+      "database_bytes": 154296847
+    },
+    "extended_snapshot_seconds": 4.5994,
+    "extended_snapshot_breakdown": {
+      "row_counts": 0.046490299981087446,
+      "catalog": 0.016230800072662532,
+      "frequencies": 2.3195655000163242,
+      "histograms": 1.8292992999777198,
+      "joint_frequencies": 0.20405469997785985,
+      "foreign_keys": 0.08346939994953573,
+      "residual_certificates": 4.109996370971203e-05,
+      "self_closure_certificates": 0.0842322000535205,
+      "total": 4.589031400042586
+    },
+    "original_snapshot_seconds": 0.6312,
+    "extended_snapshot_bytes": 48494,
+    "original_snapshot_bytes": 4088,
+    "python_peak_rss_bytes": 99639296,
+    "postgres_container_memory_after": 167457587,
+    "E1": {
+      "original": {
+        "certified_underestimations": 12,
+        "incorrect_static_safe": 2,
+        "lower_bound_overestimations": 0
+      },
+      "all": {
+        "certified_underestimations": 0,
+        "incorrect_static_safe": 0,
+        "lower_bound_overestimations": 0
+      }
+    },
+    "E2_median_ratio": {
+      "original": 3.0,
+      "all": 1.1424850191651863
+    },
+    "E2_p95_ratio": {
+      "original": 25111.91111111082,
+      "all": 18895.84444444408
+    },
+    "certificate_ms_p95": {
+      "original": 0.3982,
+      "all": 0.8982499999999995
+    },
+    "static_ms_median": {
+      "original": 0.4735,
+      "all": 2.0965
+    },
+    "shadow_ms_median": 83.115
+  },
+  {
+    "rows": 10000000,
+    "free_bytes": 986411532288,
+    "free_space_measured_at": "server data directory",
+    "required_bytes": 5200000000,
+    "status": "completed",
+    "seconds": 329.0,
+    "database_bytes": 1468264931,
+    "build": {
+      "sizes": {
+        "items": 10000000,
+        "accounts": 100000,
+        "orders": 1000000,
+        "lines": 2000000,
+        "audit": 1000000,
+        "tree": 500000,
+        "cparent": 50000,
+        "cchild": 200000
+      },
+      "build_seconds": 43.569,
+      "database_bytes": 1468047887
+    },
+    "extended_snapshot_seconds": 40.8718,
+    "extended_snapshot_breakdown": {
+      "row_counts": 0.2780512999743223,
+      "catalog": 0.01981510000769049,
+      "frequencies": 17.491173999966122,
+      "histograms": 18.460865499917418,
+      "joint_frequencies": 2.557205800083466,
+      "foreign_keys": 1.1383477998897433,
+      "residual_certificates": 4.220008850097656e-05,
+      "self_closure_certificates": 0.908205599989742,
+      "total": 40.862549600075
+    },
+    "original_snapshot_seconds": 5.7205,
+    "extended_snapshot_bytes": 53669,
+    "original_snapshot_bytes": 4104,
+    "python_peak_rss_bytes": 104214528,
+    "postgres_container_memory_after": 166618726,
+    "E1": {
+      "original": {
+        "certified_underestimations": 12,
+        "incorrect_static_safe": 2,
+        "lower_bound_overestimations": 0
+      },
+      "all": {
+        "certified_underestimations": 0,
+        "incorrect_static_safe": 0,
+        "lower_bound_overestimations": 0
+      }
+    },
+    "E2_median_ratio": {
+      "original": 3.0,
+      "all": 1.1424839749485254
+    },
+    "E2_p95_ratio": {
+      "original": 221000.8999999988,
+      "all": 125000.0
+    },
+    "certificate_ms_p95": {
+      "original": 0.38219999999999993,
+      "all": 1.0408499999999998
+    },
+    "static_ms_median": {
+      "original": 0.526,
+      "all": 2.7569999999999997
+    },
+    "shadow_ms_median": 585.23
+  }
+]

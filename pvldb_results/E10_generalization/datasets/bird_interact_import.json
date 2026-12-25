@@ -1,0 +1,1290 @@
+{
+  "ig_bird_lite_alien": {
+    "set": "lite",
+    "bird_database": "alien",
+    "tables": {
+      "observationalconditions": 1000,
+      "observatories": 963,
+      "researchprocess": 1000,
+      "signaladvancedphenomena": 1000,
+      "signalclassification": 1000,
+      "signaldecoding": 1000,
+      "signaldynamics": 1000,
+      "signalprobabilities": 1000,
+      "signals": 1000,
+      "sourceproperties": 1000,
+      "telescopes": 949
+    },
+    "rows_total": 10912,
+    "foreign_keys": 10,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11669987,
+    "files": {
+      "observatories": {
+        "errors": 0
+      },
+      "telescopes": {
+        "errors": 0
+      },
+      "signals": {
+        "errors": 0
+      },
+      "signalprobabilities": {
+        "errors": 0
+      },
+      "signaladvancedphenomena": {
+        "errors": 0
+      },
+      "signalclassification": {
+        "errors": 0
+      },
+      "signaldecoding": {
+        "errors": 0
+      },
+      "signaldynamics": {
+        "errors": 0
+      },
+      "researchprocess": {
+        "errors": 0
+      },
+      "observationalconditions": {
+        "errors": 0
+      },
+      "sourceproperties": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 2.4
+  },
+  "ig_bird_lite_archeology": {
+    "set": "lite",
+    "bird_database": "archeology",
+    "tables": {
+      "equipment": 993,
+      "personnel": 940,
+      "projects": 947,
+      "scanconservation": 1000,
+      "scanenvironment": 1000,
+      "scanfeatures": 1000,
+      "scanmesh": 1000,
+      "scanpointcloud": 1000,
+      "scanprocessing": 1000,
+      "scanqc": 1000,
+      "scanregistration": 1000,
+      "scans": 999,
+      "scanspatial": 1000,
+      "sites": 942
+    },
+    "rows_total": 13821,
+    "foreign_keys": 21,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 12480995,
+    "files": {
+      "projects": {
+        "errors": 0
+      },
+      "personnel": {
+        "errors": 0
+      },
+      "sites": {
+        "errors": 0
+      },
+      "equipment": {
+        "errors": 0
+      },
+      "scans": {
+        "errors": 0
+      },
+      "scanenvironment": {
+        "errors": 0
+      },
+      "scanpointcloud": {
+        "errors": 0
+      },
+      "scanmesh": {
+        "errors": 0
+      },
+      "scanspatial": {
+        "errors": 0
+      },
+      "scanfeatures": {
+        "errors": 0
+      },
+      "scanconservation": {
+        "errors": 0
+      },
+      "scanregistration": {
+        "errors": 0
+      },
+      "scanprocessing": {
+        "errors": 0
+      },
+      "scanqc": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 3.1
+  },
+  "ig_bird_lite_credit": {
+    "set": "lite",
+    "bird_database": "credit",
+    "tables": {
+      "bank_and_transactions": 1000,
+      "core_record": 1000,
+      "credit_accounts_and_history": 1000,
+      "credit_and_compliance": 1000,
+      "employment_and_income": 1000,
+      "expenses_and_assets": 1000
+    },
+    "rows_total": 6000,
+    "foreign_keys": 5,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 9679331,
+    "files": {
+      "credit_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 4.6
+  },
+  "ig_bird_lite_cross_db": {
+    "set": "lite",
+    "bird_database": "cross_db",
+    "tables": {
+      "auditandcompliance": 1000,
+      "compliance": 1000,
+      "dataflow": 999,
+      "dataprofile": 1000,
+      "riskmanagement": 1000,
+      "securityprofile": 1000,
+      "vendormanagement": 1000
+    },
+    "rows_total": 6999,
+    "foreign_keys": 13,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 9818595,
+    "files": {
+      "dataflow": {
+        "errors": 0
+      },
+      "riskmanagement": {
+        "errors": 0
+      },
+      "dataprofile": {
+        "errors": 0
+      },
+      "securityprofile": {
+        "errors": 0
+      },
+      "vendormanagement": {
+        "errors": 0
+      },
+      "compliance": {
+        "errors": 0
+      },
+      "auditandcompliance": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 6.7
+  },
+  "ig_bird_lite_crypto": {
+    "set": "lite",
+    "bird_database": "crypto",
+    "tables": {
+      "accountbalances": 1000,
+      "analyticsindicators": 1000,
+      "fees": 1000,
+      "marketdata": 1000,
+      "marketstats": 1000,
+      "orderexecutions": 1000,
+      "orders": 999,
+      "riskandmargin": 1000,
+      "systemmonitoring": 1000,
+      "users": 1000
+    },
+    "rows_total": 9999,
+    "foreign_keys": 9,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 12366307,
+    "files": {
+      "crypto_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 8.4
+  },
+  "ig_bird_lite_cybermarket": {
+    "set": "lite",
+    "bird_database": "cybermarket",
+    "tables": {
+      "buyers": 1997,
+      "communication": 1997,
+      "investigation": 1997,
+      "markets": 1997,
+      "products": 1997,
+      "riskanalysis": 1997,
+      "securitymonitoring": 1997,
+      "transactions": 1997,
+      "vendors": 1997
+    },
+    "rows_total": 17973,
+    "foreign_keys": 16,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 13586915,
+    "files": {
+      "markets": {
+        "errors": 0
+      },
+      "vendors": {
+        "errors": 0
+      },
+      "buyers": {
+        "errors": 0
+      },
+      "products": {
+        "errors": 0
+      },
+      "transactions": {
+        "errors": 0
+      },
+      "communication": {
+        "errors": 0
+      },
+      "riskanalysis": {
+        "errors": 0
+      },
+      "securitymonitoring": {
+        "errors": 0
+      },
+      "investigation": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 17.4
+  },
+  "ig_bird_lite_disaster": {
+    "set": "lite",
+    "bird_database": "disaster",
+    "tables": {
+      "beneficiariesandassessments": 999,
+      "coordinationandevaluation": 999,
+      "disasterevents": 999,
+      "distributionhubs": 999,
+      "environmentandhealth": 999,
+      "financials": 999,
+      "humanresources": 999,
+      "operations": 999,
+      "supplies": 999,
+      "transportation": 999
+    },
+    "rows_total": 9990,
+    "foreign_keys": 17,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11014627,
+    "files": {
+      "disaster_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 8.2
+  },
+  "ig_bird_lite_fake": {
+    "set": "lite",
+    "bird_database": "fake",
+    "tables": {
+      "account": 998,
+      "contentbehavior": 998,
+      "messaginganalysis": 998,
+      "moderationaction": 998,
+      "networkmetrics": 998,
+      "profile": 998,
+      "securitydetection": 998,
+      "sessionbehavior": 998,
+      "technicalinfo": 998
+    },
+    "rows_total": 8982,
+    "foreign_keys": 11,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11653603,
+    "files": {
+      "fake_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 7.6
+  },
+  "ig_bird_lite_gaming": {
+    "set": "lite",
+    "bird_database": "gaming",
+    "tables": {
+      "audioandmedia": 1000,
+      "deviceidentity": 1000,
+      "interactionandcontrol": 1000,
+      "mechanical": 1000,
+      "performance": 1000,
+      "physicaldurability": 1000,
+      "rgb": 1000,
+      "testsessions": 1000
+    },
+    "rows_total": 8000,
+    "foreign_keys": 12,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10482147,
+    "files": {
+      "testsessions": {
+        "errors": 0
+      },
+      "performance": {
+        "errors": 0
+      },
+      "deviceidentity": {
+        "errors": 0
+      },
+      "mechanical": {
+        "errors": 0
+      },
+      "audioandmedia": {
+        "errors": 0
+      },
+      "rgb": {
+        "errors": 0
+      },
+      "physicaldurability": {
+        "errors": 0
+      },
+      "interactionandcontrol": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 1.8
+  },
+  "ig_bird_lite_insider": {
+    "set": "lite",
+    "bird_database": "insider",
+    "tables": {
+      "advancedbehavior": 1000,
+      "compliancecase": 1000,
+      "enforcementactions": 1000,
+      "investigationdetails": 1000,
+      "sentimentandfundamentals": 1000,
+      "trader": 995,
+      "transactionrecord": 999
+    },
+    "rows_total": 6994,
+    "foreign_keys": 10,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 9826787,
+    "files": {
+      "insider_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 5.7
+  },
+  "ig_bird_lite_mental": {
+    "set": "lite",
+    "bird_database": "mental",
+    "tables": {
+      "assessmentbasics": 999,
+      "assessmentsocialanddiagnosis": 999,
+      "assessmentsymptomsandrisk": 999,
+      "clinicians": 941,
+      "encounters": 999,
+      "facilities": 595,
+      "patients": 1000,
+      "treatmentbasics": 1000,
+      "treatmentoutcomes": 1000
+    },
+    "rows_total": 8532,
+    "foreign_keys": 9,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10154467,
+    "files": {
+      "mental_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 6.9
+  },
+  "ig_bird_lite_museum": {
+    "set": "lite",
+    "bird_database": "museum",
+    "tables": {
+      "airqualityreadings": 951,
+      "artifactratings": 951,
+      "artifactscore": 951,
+      "artifactsecurityaccess": 951,
+      "conditionassessments": 951,
+      "conservationandmaintenance": 951,
+      "environmentalreadingscore": 951,
+      "exhibitionhalls": 951,
+      "lightandradiationreadings": 951,
+      "riskassessments": 951,
+      "sensitivitydata": 951,
+      "showcases": 951,
+      "surfaceandphysicalreadings": 951,
+      "usagerecords": 951
+    },
+    "rows_total": 13314,
+    "foreign_keys": 21,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 12177891,
+    "files": {
+      "artifactscore": {
+        "errors": 0
+      },
+      "artifactratings": {
+        "errors": 0
+      },
+      "sensitivitydata": {
+        "errors": 0
+      },
+      "exhibitionhalls": {
+        "errors": 0
+      },
+      "showcases": {
+        "errors": 0
+      },
+      "environmentalreadingscore": {
+        "errors": 0
+      },
+      "airqualityreadings": {
+        "errors": 0
+      },
+      "surfaceandphysicalreadings": {
+        "errors": 0
+      },
+      "lightandradiationreadings": {
+        "errors": 0
+      },
+      "conditionassessments": {
+        "errors": 0
+      },
+      "riskassessments": {
+        "errors": 0
+      },
+      "conservationandmaintenance": {
+        "errors": 0
+      },
+      "usagerecords": {
+        "errors": 0
+      },
+      "artifactsecurityaccess": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 3.3
+  },
+  "ig_bird_lite_news": {
+    "set": "lite",
+    "bird_database": "news",
+    "tables": {
+      "articles": 1000,
+      "devices": 993,
+      "interactionmetrics": 1000,
+      "interactions": 1000,
+      "recommendations": 999,
+      "sessions": 1000,
+      "systemperformance": 1000,
+      "users": 994
+    },
+    "rows_total": 7986,
+    "foreign_keys": 10,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10523107,
+    "files": {
+      "news_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 6.5
+  },
+  "ig_bird_lite_polar": {
+    "set": "lite",
+    "bird_database": "polar",
+    "tables": {
+      "cabinenvironment": 1000,
+      "chassisandvehicle": 1000,
+      "communication": 1000,
+      "engineandfluids": 1000,
+      "equipment": 1000,
+      "lightingandsafety": 1000,
+      "location": 1000,
+      "operationmaintenance": 1000,
+      "powerbattery": 1000,
+      "scientific": 1000,
+      "thermalsolarwindandgrid": 1000,
+      "transmission": 1000,
+      "waterandwaste": 1000,
+      "weatherandstructure": 1000
+    },
+    "rows_total": 14000,
+    "foreign_keys": 24,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 12472803,
+    "files": {
+      "polar_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 11.6
+  },
+  "ig_bird_lite_robot": {
+    "set": "lite",
+    "bird_database": "robot",
+    "tables": {
+      "actuation_data": 1000,
+      "joint_condition": 1000,
+      "joint_performance": 1000,
+      "maintenance_and_fault": 1000,
+      "mechanical_status": 1000,
+      "operation": 1000,
+      "performance_and_safety": 1000,
+      "robot_details": 1000,
+      "robot_record": 1000,
+      "system_controller": 1000
+    },
+    "rows_total": 10000,
+    "foreign_keys": 24,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10908131,
+    "files": {
+      "robot_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 8.1
+  },
+  "ig_bird_lite_solar": {
+    "set": "lite",
+    "bird_database": "solar",
+    "tables": {
+      "alerts": 1000,
+      "electrical": 1000,
+      "environment": 1000,
+      "inverter": 1000,
+      "maintenance": 1000,
+      "panel": 1000,
+      "performance": 1000,
+      "plant": 1000
+    },
+    "rows_total": 8000,
+    "foreign_keys": 12,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10637795,
+    "files": {
+      "solar_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 6.5
+  },
+  "ig_bird_lite_vaccine": {
+    "set": "lite",
+    "bird_database": "vaccine",
+    "tables": {
+      "container": 900,
+      "datalogger": 900,
+      "regulatoryandmaintenance": 900,
+      "sensordata": 900,
+      "shipments": 900,
+      "transportinfo": 900,
+      "vaccinedetails": 900
+    },
+    "rows_total": 6300,
+    "foreign_keys": 11,
+    "cascade_foreign_keys": 6,
+    "database_bytes": 9974243,
+    "files": {
+      "shipments": {
+        "errors": 0
+      },
+      "container": {
+        "errors": 0
+      },
+      "transportinfo": {
+        "errors": 0
+      },
+      "vaccinedetails": {
+        "errors": 0
+      },
+      "regulatoryandmaintenance": {
+        "errors": 0
+      },
+      "sensordata": {
+        "errors": 0
+      },
+      "datalogger": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 1.5
+  },
+  "ig_bird_lite_virtual": {
+    "set": "lite",
+    "bird_database": "virtual",
+    "tables": {
+      "additionalnotes": 1000,
+      "commerceandcollection": 1000,
+      "engagement": 1000,
+      "eventsandclub": 1000,
+      "fans": 993,
+      "interactions": 1000,
+      "loyaltyandachievements": 1000,
+      "membershipandspending": 1000,
+      "moderationandcompliance": 1000,
+      "preferencesandsettings": 1000,
+      "retentionandinfluence": 1000,
+      "socialcommunity": 1000,
+      "supportandfeedback": 1000,
+      "virtualidols": 939
+    },
+    "rows_total": 13932,
+    "foreign_keys": 22,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11940323,
+    "files": {
+      "virtual_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 11.0
+  },
+  "ig_bird_full_archeology_scan": {
+    "set": "full",
+    "bird_database": "archeology_scan",
+    "tables": {
+      "conservation": 455,
+      "environment": 908,
+      "equipment": 944,
+      "features": 539,
+      "mesh": 839,
+      "personnel": 900,
+      "pointcloud": 697,
+      "processing": 821,
+      "projects": 905,
+      "qualitycontrol": 667,
+      "registration": 729,
+      "scans": 1000,
+      "sites": 900,
+      "spatial": 342
+    },
+    "rows_total": 10646,
+    "foreign_keys": 21,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11907555,
+    "files": {
+      "archeology_scan_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 8.4
+  },
+  "ig_bird_full_cold_chain_pharma_compliance": {
+    "set": "full",
+    "bird_database": "cold_chain_pharma_compliance",
+    "tables": {
+      "carriers": 798,
+      "environmentalmonitoring": 821,
+      "incidentandriskmanagement": 821,
+      "insuranceclaims": 821,
+      "monitoringdevices": 450,
+      "productbatches": 821,
+      "products": 300,
+      "qualitycompliance": 821,
+      "reviewsandimprovements": 821,
+      "shipments": 821,
+      "shipsensorlink": 821,
+      "vehicles": 498
+    },
+    "rows_total": 8614,
+    "foreign_keys": 10,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 12153315,
+    "files": {
+      "cold_chain_pharma_compliance_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 7.0
+  },
+  "ig_bird_full_cross_border": {
+    "set": "full",
+    "bird_database": "cross_border",
+    "tables": {
+      "AuditAndCompliance": 240,
+      "Compliance": 240,
+      "DataFlow": 999,
+      "DataProfile": 870,
+      "RiskManagement": 870,
+      "SecurityProfile": 430,
+      "VendorManagement": 240
+    },
+    "rows_total": 3889,
+    "foreign_keys": 13,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10244579,
+    "files": {
+      "cross_border_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 3.3
+  },
+  "ig_bird_full_crypto_exchange": {
+    "set": "full",
+    "bird_database": "crypto_exchange",
+    "tables": {
+      "Exchange_OrderType_Map": 857,
+      "accountbalances": 1000,
+      "analyticsindicators": 1000,
+      "fees": 1000,
+      "marketdata": 605,
+      "marketstats": 1000,
+      "orderExecutions": 999,
+      "orders": 970,
+      "riskandmargin": 2,
+      "systemmonitoring": 1000,
+      "users": 201
+    },
+    "rows_total": 8634,
+    "foreign_keys": 7,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10785251,
+    "files": {
+      "crypto_exchange_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 7.0
+  },
+  "ig_bird_full_cybermarket_pattern": {
+    "set": "full",
+    "bird_database": "cybermarket_pattern",
+    "tables": {
+      "alerts": 1000,
+      "buyers": 990,
+      "communications": 1000,
+      "connection_security": 1000,
+      "markets": 954,
+      "products": 999,
+      "risk_analytics": 1000,
+      "transaction_products": 1000,
+      "transactions": 1000,
+      "vendor_countries": 1000,
+      "vendor_markets": 1000,
+      "vendor_payment_methods": 998,
+      "vendors": 994
+    },
+    "rows_total": 12935,
+    "foreign_keys": 14,
+    "cascade_foreign_keys": 9,
+    "database_bytes": 13169123,
+    "files": {
+      "cybermarket_pattern_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 10.1
+  },
+  "ig_bird_full_disaster_relief": {
+    "set": "full",
+    "bird_database": "disaster_relief",
+    "tables": {
+      "beneficiariesandassessments": 800,
+      "coordinationandevaluation": 967,
+      "disasterevents": 1000,
+      "distributionhubs": 405,
+      "environmentandhealth": 20,
+      "financials": 201,
+      "humanresources": 57,
+      "operation_hub_map": 800,
+      "operations": 231,
+      "supplies": 312,
+      "transportation": 987
+    },
+    "rows_total": 5780,
+    "foreign_keys": 16,
+    "cascade_foreign_keys": 2,
+    "database_bytes": 10342883,
+    "files": {
+      "disaster_relief_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 4.8
+  },
+  "ig_bird_full_exchange_traded_funds": {
+    "set": "full",
+    "bird_database": "exchange_traded_funds",
+    "tables": {
+      "annual_returns": 28748,
+      "bond_allocations": 3438,
+      "bond_ratings": 9,
+      "categories": 83,
+      "exchanges": 4,
+      "families": 150,
+      "family_categories": 923,
+      "family_exchanges": 280,
+      "funds": 2310,
+      "holdings": 21887,
+      "performance": 2310,
+      "risk_metrics": 1507,
+      "sector_allocations": 17776,
+      "sectors": 11,
+      "securities": 3342
+    },
+    "rows_total": 82778,
+    "foreign_keys": 16,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 25956835,
+    "files": {
+      "exchange_traded_funds_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 59.7
+  },
+  "ig_bird_full_fake_account": {
+    "set": "full",
+    "bird_database": "fake_account",
+    "tables": {
+      "account_clusters": 1354,
+      "accounts": 670,
+      "behavioral_scores": 670,
+      "cluster_analysis": 200,
+      "content_activity": 670,
+      "interaction_metrics": 670,
+      "monitoring": 670,
+      "network_metrics": 670,
+      "platforms": 471,
+      "profiles": 670,
+      "risk_and_moderation": 670,
+      "security_sessions": 670
+    },
+    "rows_total": 8055,
+    "foreign_keys": 11,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11170275,
+    "files": {
+      "fake_account_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 5.8
+  },
+  "ig_bird_full_households": {
+    "set": "full",
+    "bird_database": "households",
+    "tables": {
+      "amenities": 1581,
+      "households": 1581,
+      "infrastructure": 75,
+      "locations": 122,
+      "properties": 1577,
+      "service_types": 31,
+      "transportation_assets": 1581
+    },
+    "rows_total": 6548,
+    "foreign_keys": 6,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 9671139,
+    "files": {
+      "households_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 4.6
+  },
+  "ig_bird_full_hulushows": {
+    "set": "full",
+    "bird_database": "hulushows",
+    "tables": {
+      "availabilitys": 1000,
+      "companies": 34,
+      "content_info": 1000,
+      "core": 1000,
+      "promo_info": 1000,
+      "rollups": 7,
+      "show_rollups": 7000
+    },
+    "rows_total": 11041,
+    "foreign_keys": 6,
+    "cascade_foreign_keys": 5,
+    "database_bytes": 14709219,
+    "files": {
+      "hulushows_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 8.8
+  },
+  "ig_bird_full_insider_trading": {
+    "set": "full",
+    "bird_database": "insider_trading",
+    "tables": {
+      "corporate_events": 999,
+      "enforcement_actions": 999,
+      "instruments": 5,
+      "manipulation_signals": 999,
+      "market_conditions": 999,
+      "order_behaviour": 999,
+      "order_status_types": 9,
+      "reg_compliance": 999,
+      "sentiment_analytics": 999,
+      "trade_records": 998,
+      "trader_relationships": 995,
+      "traders": 995
+    },
+    "rows_total": 9995,
+    "foreign_keys": 10,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10793443,
+    "files": {
+      "insider_trading_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 7.4
+  },
+  "ig_bird_full_labor_certification_applications": {
+    "set": "full",
+    "bird_database": "labor_certification_applications",
+    "tables": {
+      "attorney": 386,
+      "case_attorney": 727,
+      "case_worksite": 981,
+      "cases": 981,
+      "employer": 546,
+      "employer_poc": 578,
+      "preparer": 290,
+      "prevailing_wage": 981,
+      "worksite": 854
+    },
+    "rows_total": 6324,
+    "foreign_keys": 8,
+    "cascade_foreign_keys": 2,
+    "database_bytes": 10400227,
+    "files": {
+      "labor_certification_applications_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 4.6
+  },
+  "ig_bird_full_mental_health": {
+    "set": "full",
+    "bird_database": "mental_health",
+    "tables": {
+      "assessmentbasics": 921,
+      "assessmentsocialanddiagnosis": 652,
+      "assessmentsymptomsandrisk": 523,
+      "clinicians": 753,
+      "encounters": 351,
+      "facilities": 541,
+      "patients": 893,
+      "treatmentbasics": 453,
+      "treatmentoutcomes": 316
+    },
+    "rows_total": 5403,
+    "foreign_keys": 9,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 9982435,
+    "files": {
+      "mental_healths_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 4.1
+  },
+  "ig_bird_full_museum_artifact": {
+    "set": "full",
+    "bird_database": "museum_artifact",
+    "tables": {
+      "AirQualityReadings": 1000,
+      "ArtifactRatings": 10,
+      "ArtifactSecurityAccess": 3,
+      "ArtifactsCore": 995,
+      "ConditionAssessments": 1000,
+      "ConservationAndMaintenance": 1000,
+      "EnvironmentalReadingsCore": 999,
+      "ExhibitionHalls": 20,
+      "LightAndRadiationReadings": 1000,
+      "Monitor_Showcase_Map": 1000,
+      "RiskAssessments": 1000,
+      "SensitivityData": 3,
+      "Showcases": 953,
+      "SurfaceAndPhysicalReadings": 1000,
+      "UsageRecords": 1000
+    },
+    "rows_total": 10983,
+    "foreign_keys": 15,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11375075,
+    "files": {
+      "museum_artifact_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 7.9
+  },
+  "ig_bird_full_organ_transplant": {
+    "set": "full",
+    "bird_database": "organ_transplant",
+    "tables": {
+      "administrative_and_review": 641,
+      "allocation_details": 561,
+      "clinical": 607,
+      "compatibility_metrics": 870,
+      "data_source_and_quality": 859,
+      "demographics": 659,
+      "function_and_recovery": 513,
+      "hla_info": 534,
+      "logistics": 518,
+      "medical_history": 575,
+      "recipients_demographics": 787,
+      "recipients_immunology": 645,
+      "risk_evaluation": 774,
+      "transplant_matching": 947
+    },
+    "rows_total": 9490,
+    "foreign_keys": 25,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10842595,
+    "files": {
+      "organ_transplant_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 6.1
+  },
+  "ig_bird_full_planets_data": {
+    "set": "full",
+    "bird_database": "planets_data",
+    "tables": {
+      "data_quality_tracking": 3372,
+      "instruments_surveys": 3,
+      "orbital_characteristics": 3371,
+      "physical_properties": 3359,
+      "planet_instrument_observations": 2683,
+      "planets": 3372,
+      "stars": 2509
+    },
+    "rows_total": 18669,
+    "foreign_keys": 6,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 12644835,
+    "files": {
+      "planets_data_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 12.0
+  },
+  "ig_bird_full_polar_equipment": {
+    "set": "full",
+    "bird_database": "polar_equipment",
+    "tables": {
+      "CabinEnvironment": 346,
+      "ChassisAndVehicle": 1000,
+      "Communication": 850,
+      "EngineAndFluids": 467,
+      "Equipment": 1000,
+      "EquipmentType": 6,
+      "LightingAndSafety": 693,
+      "Location": 20,
+      "OperationMaintenance": 859,
+      "PowerBattery": 899,
+      "Scientific": 768,
+      "StationEquipmentType": 120,
+      "ThermalSolarWindAndGrid": 1000,
+      "Transmission": 976,
+      "WaterAndWaste": 1000,
+      "WeatherAndStructure": 1000
+    },
+    "rows_total": 11004,
+    "foreign_keys": 27,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11809251,
+    "files": {
+      "polar_equipment_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 7.4
+  },
+  "ig_bird_full_reverse_logistics": {
+    "set": "full",
+    "bird_database": "reverse_logistics",
+    "tables": {
+      "case_management": 1500,
+      "customers": 206,
+      "financial_management": 995,
+      "orders": 1488,
+      "products": 333,
+      "quality_assessment": 1500,
+      "return_processing": 26,
+      "returns": 1500
+    },
+    "rows_total": 7548,
+    "foreign_keys": 5,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 12063203,
+    "files": {
+      "reverse_logistics_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 5.4
+  },
+  "ig_bird_full_robot_fault_prediction": {
+    "set": "full",
+    "bird_database": "robot_fault_prediction",
+    "tables": {
+      "actuation_data": 1000,
+      "joint_condition": 1000,
+      "joint_performance": 1000,
+      "maintenance_and_fault": 513,
+      "mechanical_status": 728,
+      "operation": 1000,
+      "performance_and_safety": 479,
+      "robot_details": 951,
+      "robot_record": 951,
+      "system_controller": 1000
+    },
+    "rows_total": 8622,
+    "foreign_keys": 17,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11448803,
+    "files": {
+      "robot_fault_prediction_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 5.7
+  },
+  "ig_bird_full_solar_panel": {
+    "set": "full",
+    "bird_database": "solar_panel",
+    "tables": {
+      "alert": 998,
+      "electrical_performance": 998,
+      "environmental_conditions": 998,
+      "inspection": 4,
+      "mechanical_condition": 998,
+      "operational_metrics": 998,
+      "panel_models": 596,
+      "plant_panel_model": 1000,
+      "plant_record": 998,
+      "plants": 939
+    },
+    "rows_total": 8527,
+    "foreign_keys": 9,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 11964899,
+    "files": {
+      "solar_panel_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 5.8
+  },
+  "ig_bird_full_sports_events": {
+    "set": "full",
+    "bird_database": "sports_events",
+    "tables": {
+      "circuits": 77,
+      "constructor_results": 1953,
+      "constructor_standings": 1680,
+      "constructors": 212,
+      "driver_standings": 2000,
+      "drivers": 861,
+      "lap_times": 1472,
+      "pit_stops": 1500,
+      "qualifying": 2101,
+      "races": 1125,
+      "sprint_results": 360
+    },
+    "rows_total": 13341,
+    "foreign_keys": 17,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10432995,
+    "files": {
+      "sports_events_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 8.4
+  },
+  "ig_bird_full_virtual_idol": {
+    "set": "full",
+    "bird_database": "virtual_idol",
+    "tables": {
+      "additionalnotes": 52,
+      "commerceandcollection": 356,
+      "engagement": 555,
+      "eventsandclub": 117,
+      "fans": 972,
+      "interactions": 821,
+      "loyaltyandachievements": 64,
+      "membershipandspending": 659,
+      "moderationandcompliance": 25,
+      "preferencesandsettings": 106,
+      "retentionandinfluence": 52,
+      "socialcommunity": 185,
+      "supportandfeedback": 39,
+      "virtualidols": 742
+    },
+    "rows_total": 4745,
+    "foreign_keys": 22,
+    "cascade_foreign_keys": 0,
+    "database_bytes": 10138083,
+    "files": {
+      "virtual_idol_full": {
+        "errors": 0
+      }
+    },
+    "load_errors": 0,
+    "seconds": 3.3
+  }
+}

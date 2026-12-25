@@ -1,0 +1,50 @@
+
+===== 2026-12-18T05:05:11+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_endtoend.py --datasets se-dba se-superuser --statements 80
+[E10] se-dba: building stacks
+[E10] se-dba: warm-up pass (80 statements, no guard)
+[E10] se-dba/idle/none: 32.756 stmt/s, p50 11.73 ms, p95 107.47 ms, paths {'execute': 80}; background {}
+[E10] se-dba/idle/shadow-only: 2.197 stmt/s, p50 610.23 ms, p95 746.82 ms, paths {'shadow': 58, 'shadow-block': 22}; background {}
+[E10] se-dba/idle/ig-original: 7.551 stmt/s, p50 148.74 ms, p95 275.87 ms, paths {'shadow': 57, 'shadow-block': 13, 'static-error': 5, 'static': 5}; background {}
+[E10] se-dba/idle/ig-extended: 2.366 stmt/s, p50 622.48 ms, p95 765.53 ms, paths {'shadow': 38, 'shadow-block': 18, 'static': 20, 'static-block': 4}; background {}
+[E10] se-dba/idle/pessbound: 2.197 stmt/s, p50 618.44 ms, p95 755.17 ms, paths {'shadow': 49, 'shadow-block': 22, 'static': 9}; background {}
+[E10] se-dba/read/none: 29.302 stmt/s, p50 19.34 ms, p95 112.74 ms, paths {'execute': 80}; background {'read': 5287.7}
+[E10] se-dba/read/shadow-only: 1.958 stmt/s, p50 637.26 ms, p95 890.78 ms, paths {'shadow': 58, 'shadow-block': 22}; background {'read': 8656.8}
+[E10] se-dba/read/ig-original: 6.614 stmt/s, p50 170.97 ms, p95 296.26 ms, paths {'shadow': 57, 'shadow-block': 13, 'static-error': 5, 'static': 5}; background {'read': 6894.9}
+[E10] se-dba/read/ig-extended: 2.012 stmt/s, p50 737.42 ms, p95 918.63 ms, paths {'shadow': 38, 'shadow-block': 18, 'static': 20, 'static-block': 4}; background {'read': 8151.9}
+[E10] se-dba/read/pessbound: 1.849 stmt/s, p50 731.21 ms, p95 904.3 ms, paths {'shadow': 49, 'shadow-block': 22, 'static': 9}; background {'read': 8276.4}
+[E10] se-dba/write-other/none: 16.902 stmt/s, p50 20.95 ms, p95 172.86 ms, paths {'execute': 80}; background {'read': 3744.9, 'write': 959.8}
+[E10] se-dba/write-other/shadow-only: 1.874 stmt/s, p50 728.44 ms, p95 902.23 ms, paths {'shadow': 58, 'shadow-block': 22}; background {'read': 4059.2, 'write': 1556.5}
+[E10] se-dba/write-other/ig-original: 6.779 stmt/s, p50 170.4 ms, p95 291.15 ms, paths {'shadow': 57, 'shadow-block': 13, 'static-error': 5, 'static': 5}; background {'read': 4074.7, 'write': 1273.5}
+[E10] se-dba: re-certified (22s)
+[E10] se-dba/write-other/ig-extended: 1.868 stmt/s, p50 702.64 ms, p95 1274.61 ms, paths {'shadow': 26, 'shadow-block': 18, 'static': 17, 'shadow-error': 15, 'static-block': 4}; background {'read': 4274.5, 'write': 1469.5}
+[E10] se-dba/write-other/pessbound: 1.715 stmt/s, p50 731.78 ms, p95 1255.33 ms, paths {'shadow': 37, 'shadow-block': 22, 'static': 6, 'shadow-error': 15}; background {'read': 4053.8, 'write': 1420.7}
+[E10] se-dba/write-same/none: 29.759 stmt/s, p50 19.69 ms, p95 126.23 ms, paths {'execute': 80}; background {'read': 3756.9, 'write': 808.0}
+[E10] se-dba/write-same/shadow-only: 1.723 stmt/s, p50 736.16 ms, p95 1184.62 ms, paths {'shadow': 58, 'shadow-error': 7, 'shadow-block': 15}; background {'read': 4206.0, 'write': 1525.5}
+[E10] se-dba/write-same/ig-original: 7.298 stmt/s, p50 135.83 ms, p95 306.7 ms, paths {'shadow': 57, 'shadow-error': 1, 'shadow-block': 12, 'static-error': 5, 'static': 5}; background {'read': 3954.6, 'write': 1216.0}
+[E10] se-dba: re-certified (23s)
+[E10] se-dba/write-same/ig-extended: 1.495 stmt/s, p50 980.02 ms, p95 1106.87 ms, paths {'shadow-error': 55, 'shadow-block': 2, 'static': 18, 'shadow': 4, 'static-block': 1}; background {'read': 4322.5, 'write': 1454.1}
+[E10] se-dba/write-same/pessbound: 1.504 stmt/s, p50 968.09 ms, p95 1085.17 ms, paths {'shadow-error': 55, 'shadow-block': 3, 'static': 9, 'shadow': 13}; background {'read': 4173.4, 'write': 1418.0}
+[E10] se-superuser: building stacks
+[E10] se-superuser: warm-up pass (80 statements, no guard)
+[E10] se-superuser/idle/none: 10.246 stmt/s, p50 16.77 ms, p95 419.82 ms, paths {'execute': 80}; background {}
+[E10] se-superuser/idle/shadow-only: 0.447 stmt/s, p50 3029.71 ms, p95 3760.23 ms, paths {'shadow': 47, 'shadow-block': 33}; background {}
+[E10] se-superuser/idle/ig-original: 1.83 stmt/s, p50 590.76 ms, p95 1089.76 ms, paths {'shadow': 42, 'shadow-block': 28, 'static-error': 5, 'static': 5}; background {}
+[E10] se-superuser/idle/ig-extended: 0.443 stmt/s, p50 3028.03 ms, p95 3756.94 ms, paths {'shadow': 40, 'shadow-block': 30, 'static-block': 3, 'static': 7}; background {}
+[E10] se-superuser/idle/pessbound: 0.449 stmt/s, p50 3006.07 ms, p95 3741.95 ms, paths {'shadow': 42, 'shadow-block': 33, 'static': 5}; background {}
+[E10] se-superuser/read/none: 10.408 stmt/s, p50 19.43 ms, p95 408.54 ms, paths {'execute': 80}; background {'read': 6779.7}
+[E10] se-superuser/read/shadow-only: 0.386 stmt/s, p50 3511.07 ms, p95 4448.93 ms, paths {'shadow': 47, 'shadow-block': 33}; background {'read': 8911.6}
+[E10] se-superuser/read/ig-original: 1.592 stmt/s, p50 675.18 ms, p95 1078.63 ms, paths {'shadow': 42, 'shadow-block': 28, 'static-error': 5, 'static': 5}; background {'read': 8180.8}
+[E10] se-superuser/read/ig-extended: 0.398 stmt/s, p50 3544.97 ms, p95 4500.84 ms, paths {'shadow': 40, 'shadow-block': 30, 'static-block': 3, 'static': 7}; background {'read': 8900.3}
+[E10] se-superuser/read/pessbound: 0.364 stmt/s, p50 3530.54 ms, p95 4431.58 ms, paths {'shadow': 42, 'shadow-block': 33, 'static': 5}; background {'read': 8842.5}
+[E10] se-superuser/write-other/none: 9.407 stmt/s, p50 25.85 ms, p95 418.69 ms, paths {'execute': 80}; background {'read': 4112.8, 'write': 1173.2}
+[E10] se-superuser/write-other/shadow-only: 0.386 stmt/s, p50 3542.87 ms, p95 4502.33 ms, paths {'shadow': 47, 'shadow-block': 33}; background {'read': 4439.1, 'write': 1686.1}
+[E10] se-superuser/write-other/ig-original: 1.648 stmt/s, p50 668.9 ms, p95 1199.12 ms, paths {'shadow': 42, 'shadow-block': 28, 'static-error': 5, 'static': 5}; background {'read': 4370.4, 'write': 1576.2}
+[E10] se-superuser: re-certified (114s)
+[E10] se-superuser/write-other/ig-extended: 0.376 stmt/s, p50 3539.81 ms, p95 6009.2 ms, paths {'shadow': 30, 'shadow-block': 27, 'static-block': 3, 'shadow-error': 15, 'static': 5}; background {'read': 4556.1, 'write': 1525.6}
+[E10] se-superuser/write-other/pessbound: 0.345 stmt/s, p50 3522.78 ms, p95 5921.85 ms, paths {'shadow': 30, 'shadow-block': 30, 'shadow-error': 15, 'static': 5}; background {'read': 4404.2, 'write': 1483.0}
+[E10] se-superuser/write-same/none: 8.725 stmt/s, p50 28.06 ms, p95 457.57 ms, paths {'execute': 80}; background {'read': 4051.1, 'write': 1021.2}
+[E10] se-superuser/write-same/shadow-only: 0.375 stmt/s, p50 3478.39 ms, p95 5676.88 ms, paths {'shadow': 47, 'shadow-block': 30, 'shadow-error': 3}; background {'read': 4335.3, 'write': 1649.5}
+[E10] se-superuser/write-same/ig-original: 1.87 stmt/s, p50 554.9 ms, p95 1144.83 ms, paths {'shadow': 42, 'shadow-block': 26, 'shadow-error': 2, 'static-error': 5, 'static': 5}; background {'read': 4182.7, 'write': 1490.1}
+[E10] se-superuser: re-certified (115s)
+[E10] se-superuser/write-same/ig-extended: 0.283 stmt/s, p50 5259.39 ms, p95 5863.55 ms, paths {'shadow-error': 55, 'static-block': 1, 'shadow': 10, 'shadow-block': 7, 'static': 7}; background {'read': 4515.3, 'write': 1518.2}
+[E10] se-superuser/write-same/pessbound: 0.28 stmt/s, p50 5240.14 ms, p95 5827.64 ms, paths {'shadow-error': 55, 'shadow-block': 8, 'shadow': 12, 'static': 5}; background {'read': 4396.9, 'write': 1507.8}

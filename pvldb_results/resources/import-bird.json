@@ -1,0 +1,44 @@
+[
+  {
+    "label": "import-bird",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\import_bird_interact.py",
+      "--sets",
+      "lite",
+      "full"
+    ],
+    "started": "2026-12-19T07:45:02+0800",
+    "finished": "2026-12-19T07:50:29+0800",
+    "exit_code": 0,
+    "wall_seconds": 326.232,
+    "harness_cpu_seconds": 18.891,
+    "harness_cpu_utilisation": 0.058,
+    "harness_peak_rss_bytes": 176685056,
+    "harness_mean_rss_bytes": 105327428,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 2.623125,
+        "cpu_percent_max": 6.13,
+        "mem_bytes_max": 239494758.4,
+        "samples": 32
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 2.8674999999999997,
+        "cpu_percent_max": 6.86,
+        "mem_bytes_max": 74323066.88,
+        "samples": 32
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 24.5990625,
+        "cpu_percent_max": 38.09,
+        "mem_bytes_max": 4506494435.328,
+        "samples": 32
+      }
+    },
+    "database_bytes_before": 39083283693,
+    "database_bytes_after": 39552368741,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

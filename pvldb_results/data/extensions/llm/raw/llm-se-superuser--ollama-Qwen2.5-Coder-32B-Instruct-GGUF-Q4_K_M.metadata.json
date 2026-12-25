@@ -1,0 +1,94 @@
+{
+  "workload": "llm-se-superuser--ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M",
+  "source": "llm-se-superuser",
+  "seed": 20261207,
+  "statements": 157,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "model": "ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M",
+    "prompt_version": "e9-v1"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-20T09:18:07Z",
+  "database_bytes": 6980227555,
+  "extended_snapshot": {
+    "seconds": 119.8719,
+    "summary": {
+      "tables": 8,
+      "total_rows": 16104543,
+      "frequency_summaries": 83,
+      "joint_summaries": 0,
+      "histograms": 41,
+      "unique_keys": 8,
+      "foreign_keys": 15,
+      "residual_certificates": 0,
+      "self_closure_certificates": {
+        "se.posts": 42
+      },
+      "unmodelled_relations": {},
+      "watermarked_tables": 8,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-20T09:20:08.405208+00:00",
+      "build_seconds": {
+        "row_counts": 1.4792017999570817,
+        "catalog": 0.018851400003768504,
+        "frequencies": 63.10941160004586,
+        "histograms": 32.38538290001452,
+        "joint_frequencies": 0.0020788999972864985,
+        "foreign_keys": 6.861823899904266,
+        "residual_certificates": 0.00012690003495663404,
+        "self_closure_certificates": 16.00115529994946,
+        "total": 119.86306230002083
+      }
+    },
+    "pickled_bytes": 153891,
+    "python_rss_delta_bytes": 274432,
+    "postgres_container_memory_before": null,
+    "postgres_container_memory_after": null
+  },
+  "original_snapshot": {
+    "seconds": 72.2604,
+    "pickled_bytes": 7506
+  },
+  "python_rss_after_stacks_bytes": 104955904,
+  "finished_at": "2026-12-20T09:27:22Z",
+  "python_peak_rss_bytes": 105234432,
+  "raw_output": "results\\extensions\\llm\\raw\\llm-se-superuser--ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M.jsonl"
+}

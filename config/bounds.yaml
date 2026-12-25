@@ -1,0 +1,8 @@
+provider: certified
+fallback_provider: exact_scan
+staleness_policy: fail_closed
+cascade_depth_cap: 8
+# Research extension: set IG_BOUND_PROVIDER (or ExperimentRunner(bound_provider=...))
+# to an ablation name (original, fixed, fixed+atoms, fixed+r6, fixed+r7, fixed+r8,
+# fixed+interval, all).  `original` (default) reproduces the historical runs.
+extended_provider_config: config/extensions.yaml

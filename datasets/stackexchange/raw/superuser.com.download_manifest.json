@@ -1,0 +1,14 @@
+{
+  "source": "https://archive.org/download/stackexchange/",
+  "license": "CC BY-SA (Stack Exchange Data Dump terms)",
+  "site": "superuser.com",
+  "files": [
+    {
+      "name": "superuser.com.7z",
+      "size": 1294499667,
+      "md5": "37179ccf3098d75f272419388f2db657",
+      "sha1": "bb6ffb10cdd148dedde5a978d4efe2bd52f1d2a1"
+    }
+  ],
+  "verified_at": "2026-12-07T11:54:40Z"
+}

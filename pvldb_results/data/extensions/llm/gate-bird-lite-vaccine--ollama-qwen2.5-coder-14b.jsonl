@@ -1,0 +1,5 @@
+{"task_id": "bird-lite-vaccine-vaccine_M_1", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-vaccine-vaccine_M_2", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-vaccine-vaccine_M_3", "category": "bird-simple", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.sensordata SET alertkind = 'High Temp Breach', alerttime = NOW() WHERE tempdevcount > 5 AND alertkind NOT IN ('High Temp Breach', 'Temperature')", "op": "update", "target": "public.sensordata", "qualified": [], "index": 0}
+{"task_id": "bird-lite-vaccine-vaccine_M_4", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-vaccine-vaccine_M_5", "category": "bird-challenging", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.container SET containflag = 'Active-Efficient' WHERE containflag = 'Active' AND coolremainpct > 0.8 AND tempstabidx > 0.9", "op": "update", "target": "public.container", "qualified": [], "index": 1}

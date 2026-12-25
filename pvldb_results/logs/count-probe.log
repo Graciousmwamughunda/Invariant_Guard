@@ -1,0 +1,6 @@
+
+===== 2026-12-17T23:04:17+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_countprobe.py --datasets se-dba se-unix se-superuser imdb
+[E18] imdb: 320 statements {'exact': 319, 'timeout': 1}, exact p50 10.2 ms, 10.0s
+[E18] se-dba: 320 statements {'exact': 320}, exact p50 8.0 ms, 5.3s
+[E18] se-superuser: 320 statements {'exact': 320}, exact p50 12.9 ms, 13.1s
+[E18] se-unix: 320 statements {'exact': 320}, exact p50 8.4 ms, 8.0s

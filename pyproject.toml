@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools==82.0.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invariantguard"
+version = "0.2.0"
+description = "Pre-execution invariant verification for PostgreSQL agent actions"
+requires-python = "==3.11.*"
+dependencies = [
+  "pglast==7.25",  # 7.7 (original pin) is not on PyPI
+  "psycopg[binary,pool]==3.2.9",
+  "pydantic==2.11.7",
+  "PyYAML==6.0.2",
+  "jsonschema==4.24.0",
+  "psutil==7.0.0",
+  "defusedxml==0.7.1",
+  "py7zr==1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==8.4.1",
+  "pytest-asyncio==1.0.0",
+  "nbformat==5.10.4",
+  "jupyterlab==4.4.5",
+  "pandas==2.3.1",
+  "matplotlib==3.10.3",
+  "seaborn==0.13.2",
+  "Jinja2==3.1.6",
+  "hypothesis==6.140.2",
+]
+
+[project.scripts]
+invariantguard = "invariantguard.cli:main"
+ig-experiment = "invariantguard.experiments.runner:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers --strict-config"
+testpaths = ["tests"]
+markers = [
+  "integration: requires the disposable PostgreSQL fixture",
+  "safety: exercises a load-bearing safety property",
+  "external: requires an external service such as an LLM API",
+]

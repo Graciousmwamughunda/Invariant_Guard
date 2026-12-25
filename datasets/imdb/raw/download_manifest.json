@@ -1,0 +1,44 @@
+{
+  "title.basics": {
+    "bytes": 231682064,
+    "sha256": "98debf1534767ac44f2f633b85c9eebde5c2c83c19a7b884e796b3d4dbc5b778",
+    "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+    "mtime": "2026-12-07T11:57:50Z"
+  },
+  "name.basics": {
+    "bytes": 314038154,
+    "sha256": "a89141fb230b07024d65e13baebcbea53bc39cdb1615e1c9797e2604f8ee98c5",
+    "url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+    "mtime": "2026-12-07T11:58:02Z"
+  },
+  "title.akas": {
+    "bytes": 526686680,
+    "sha256": "72a4735b3a6a0ba8b6d3aa69089861b4a7fb722fcf8bd85faaa1ea6db677fc60",
+    "url": "https://datasets.imdbws.com/title.akas.tsv.gz",
+    "mtime": "2026-12-07T11:58:23Z"
+  },
+  "title.principals": {
+    "bytes": 794145480,
+    "sha256": "57a156a58dfd31608c257e9386b2dd6b1a58ff505e403c180ab835c9f6549633",
+    "url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+    "mtime": "2026-12-07T11:58:53Z"
+  },
+  "title.crew": {
+    "bytes": 84499917,
+    "sha256": "eba8ee086503efd10dca610463e62b0a56b96476c205a774e993d2ccbeedf302",
+    "url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+    "mtime": "2026-12-07T11:58:56Z"
+  },
+  "title.episode": {
+    "bytes": 55825216,
+    "sha256": "613ca2b76d7e8e006460035353b8e72232408be32ef7cb9b44852daa18c963e8",
+    "url": "https://datasets.imdbws.com/title.episode.tsv.gz",
+    "mtime": "2026-12-07T11:58:59Z"
+  },
+  "title.ratings": {
+    "bytes": 8795845,
+    "sha256": "4cf7702f9bad6716f7d98afbf2d0c0dea7d4beb57d7032a0249f864055feb674",
+    "url": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "mtime": "2026-12-07T11:58:59Z"
+  }
+}

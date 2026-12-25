@@ -1,0 +1,110 @@
+[
+  {
+    "label": "aci-report",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_aci.py",
+      "--report-only"
+    ],
+    "started": "2026-12-17T23:12:28+0800",
+    "finished": "2026-12-17T23:12:30+0800",
+    "exit_code": 0,
+    "wall_seconds": 1.579,
+    "harness_cpu_seconds": 0.016,
+    "harness_cpu_utilisation": 0.01,
+    "harness_peak_rss_bytes": 7892992,
+    "harness_mean_rss_bytes": 7892992,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 3.45,
+        "cpu_percent_max": 3.45,
+        "mem_bytes_max": 166828441.6,
+        "samples": 1
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 3.43,
+        "cpu_percent_max": 3.43,
+        "mem_bytes_max": 11735998136.32,
+        "samples": 1
+      }
+    },
+    "database_bytes_before": 34697768816,
+    "database_bytes_after": 34697768816,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  },
+  {
+    "label": "aci-report",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_aci.py",
+      "--report-only"
+    ],
+    "started": "2026-12-18T05:05:09+0800",
+    "finished": "2026-12-18T05:05:11+0800",
+    "exit_code": 0,
+    "wall_seconds": 1.616,
+    "harness_cpu_seconds": 0.0,
+    "harness_cpu_utilisation": 0.0,
+    "harness_peak_rss_bytes": 6455296,
+    "harness_mean_rss_bytes": 6455296,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 3.62,
+        "cpu_percent_max": 3.62,
+        "mem_bytes_max": 169449881.6,
+        "samples": 1
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 3.48,
+        "cpu_percent_max": 3.48,
+        "mem_bytes_max": 11628623953.92,
+        "samples": 1
+      }
+    },
+    "database_bytes_before": 34221100912,
+    "database_bytes_after": 34221100912,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  },
+  {
+    "label": "aci-report",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_aci.py",
+      "--report-only"
+    ],
+    "started": "2026-12-18T23:28:18+0800",
+    "finished": "2026-12-18T23:28:20+0800",
+    "exit_code": 0,
+    "wall_seconds": 1.962,
+    "harness_cpu_seconds": 0.0,
+    "harness_cpu_utilisation": 0.0,
+    "harness_peak_rss_bytes": 6475776,
+    "harness_mean_rss_bytes": 6475776,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 3.34,
+        "cpu_percent_max": 3.34,
+        "mem_bytes_max": 240962764.8,
+        "samples": 1
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 3.46,
+        "cpu_percent_max": 3.46,
+        "mem_bytes_max": 74784440.32,
+        "samples": 1
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 3.5,
+        "cpu_percent_max": 3.5,
+        "mem_bytes_max": 11864847155.2,
+        "samples": 1
+      }
+    },
+    "database_bytes_before": 39083283693,
+    "database_bytes_after": 39083283693,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

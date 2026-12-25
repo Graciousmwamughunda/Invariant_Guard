@@ -1,0 +1,92 @@
+{
+  "workload": "llm-bird-full-disaster_relief--qwen2.5-coder-3b-instruct-q4_k_m",
+  "source": "llm-bird-full-disaster_relief",
+  "seed": 20261207,
+  "statements": 1,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "model": "qwen2.5-coder-3b-instruct-q4_k_m",
+    "prompt_version": "e9-v1"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-18T23:51:11Z",
+  "database_bytes": 10539491,
+  "extended_snapshot": {
+    "seconds": 0.257,
+    "summary": {
+      "tables": 11,
+      "total_rows": 5780,
+      "frequency_summaries": 114,
+      "joint_summaries": 1,
+      "histograms": 15,
+      "unique_keys": 11,
+      "foreign_keys": 16,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 11,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-18T23:51:13.389386+00:00",
+      "build_seconds": {
+        "row_counts": 0.009114300017245114,
+        "catalog": 0.021919600083492696,
+        "frequencies": 0.16639640007633716,
+        "histograms": 0.024963999981991947,
+        "joint_frequencies": 0.004780899966135621,
+        "foreign_keys": 0.012178000062704086,
+        "residual_certificates": 4.3599982745945454e-05,
+        "self_closure_certificates": 1.800013706088066e-06,
+        "total": 0.24557809997349977
+      }
+    },
+    "pickled_bytes": 138379,
+    "python_rss_delta_bytes": 98304,
+    "postgres_container_memory_before": 238551040,
+    "postgres_container_memory_after": 238551040
+  },
+  "original_snapshot": {
+    "seconds": 0.0935,
+    "pickled_bytes": 10724
+  },
+  "python_rss_after_stacks_bytes": 100896768,
+  "finished_at": "2026-12-18T23:51:15Z",
+  "python_peak_rss_bytes": 100896768,
+  "raw_output": "results\\extensions\\llm\\raw\\llm-bird-full-disaster_relief--qwen2.5-coder-3b-instruct-q4_k_m.jsonl"
+}

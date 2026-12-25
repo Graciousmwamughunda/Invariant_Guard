@@ -1,0 +1,9 @@
+{"task_id": "bird-full-insider_trading-insider_trading_12", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-insider_trading-insider_trading_M_1", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-insider_trading-insider_trading_M_2", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-insider_trading-insider_trading_M_3", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-insider_trading-insider_trading_M_4", "category": "bird-na", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.reg_compliance SET invest_prior = 'High' WHERE LOWER(file_state) IN ('missing', 'delayed')", "op": "update", "target": "public.reg_compliance", "qualified": [], "index": 0}
+{"task_id": "bird-full-insider_trading-insider_trading_M_5", "category": "bird-na", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.reg_compliance SET mon_inten = 'Enhanced' FROM public.trade_records tr WHERE reg_compliance.REC_COMP = tr.REC_KEY AND LOWER(tr.freq_tag) = 'high' AND reg_compliance.mon_inten = 'Standard'", "op": "update", "target": "public.reg_compliance", "qualified": [], "index": 1}
+{"task_id": "bird-full-insider_trading-insider_trading_M_6", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-insider_trading-insider_trading_M_7", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-insider_trading-insider_trading_M_8", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}

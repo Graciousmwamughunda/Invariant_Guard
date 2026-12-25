@@ -1,0 +1,4 @@
+
+===== 2026-12-18T08:38:58+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\build_research_report.py
+fatal: not a git repository (or any of the parent directories): .git
+wrote D:\InvariantGuard-PVLDB\results\reports\RESULTS.md

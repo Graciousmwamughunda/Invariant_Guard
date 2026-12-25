@@ -1,0 +1,42 @@
+[
+  {
+    "label": "aci-ablation",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_aci.py",
+      "--ablation",
+      "--datasets",
+      "se-dba",
+      "se-superuser",
+      "se-unix",
+      "--budget-ms",
+      "1000"
+    ],
+    "started": "2026-12-17T23:11:06+0800",
+    "finished": "2026-12-17T23:12:28+0800",
+    "exit_code": 0,
+    "wall_seconds": 82.239,
+    "harness_cpu_seconds": 27.0,
+    "harness_cpu_utilisation": 0.328,
+    "harness_peak_rss_bytes": 343638016,
+    "harness_mean_rss_bytes": 300386676,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 2.1025,
+        "cpu_percent_max": 3.42,
+        "mem_bytes_max": 167457587.2,
+        "samples": 8
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 107.0625,
+        "cpu_percent_max": 172.73,
+        "mem_bytes_max": 11821897482.24,
+        "samples": 8
+      }
+    },
+    "database_bytes_before": 34697768816,
+    "database_bytes_after": 34697768816,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "label": "pip-llama",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "install",
+      "llama-cpp-python"
+    ],
+    "started": "2026-12-17T19:33:17+0800",
+    "finished": "2026-12-17T19:44:07+0800",
+    "exit_code": 1,
+    "wall_seconds": 649.983,
+    "harness_cpu_seconds": 43.203,
+    "harness_cpu_utilisation": 0.066,
+    "harness_peak_rss_bytes": 136429568,
+    "harness_mean_rss_bytes": 67454864,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.61609375,
+        "cpu_percent_max": 3.98,
+        "mem_bytes_max": 82218844.16,
+        "samples": 64
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 1.6549999999999998,
+        "cpu_percent_max": 4.05,
+        "mem_bytes_max": 10624675348.48,
+        "samples": 64
+      }
+    },
+    "database_bytes_before": 34778250637,
+    "database_bytes_after": 34778250637,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

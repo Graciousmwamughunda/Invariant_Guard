@@ -1,0 +1,3 @@
+ACTV|Active
+CMPT|Completed
+TOOLONGID|Bad

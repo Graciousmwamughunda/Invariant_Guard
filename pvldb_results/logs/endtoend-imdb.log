@@ -1,0 +1,9 @@
+
+===== 2026-12-18T06:14:33+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_endtoend.py --datasets imdb --statements 40 --modes idle
+[E10] imdb: building stacks
+[E10] imdb: warm-up pass (40 statements, no guard)
+[E10] imdb/idle/none: 15.386 stmt/s, p50 14.26 ms, p95 747.03 ms, paths {'execute': 40}; background {}
+[E10] imdb/idle/shadow-only: 0.076 stmt/s, p50 17509.94 ms, p95 23885.48 ms, paths {'shadow': 19, 'shadow-block': 21}; background {}
+[E10] imdb/idle/ig-original: 0.487 stmt/s, p50 1433.19 ms, p95 10707.8 ms, paths {'shadow': 27, 'shadow-block': 7, 'static': 2, 'static-error': 4}; background {}
+[E10] imdb/idle/ig-extended: 0.085 stmt/s, p50 17430.32 ms, p95 19489.69 ms, paths {'shadow': 13, 'shadow-block': 21, 'static': 6}; background {}
+[E10] imdb/idle/pessbound: 0.087 stmt/s, p50 17393.27 ms, p95 18407.93 ms, paths {'shadow': 13, 'shadow-block': 21, 'static': 6}; background {}

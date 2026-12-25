@@ -1,0 +1,7 @@
+{
+  "annotator_oracle_agreement": 0.7416666666666667,
+  "cohen_kappa": 0.5040000000000001,
+  "disagreement_count": 155,
+  "fixture_count": 3,
+  "scenario_count": 600
+}

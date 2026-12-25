@@ -1,0 +1,92 @@
+{
+  "workload": "llm-bird-lite-alien--ollama-llama3.1-8b",
+  "source": "llm-bird-lite-alien",
+  "seed": 20261207,
+  "statements": 3,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "model": "ollama-llama3.1-8b",
+    "prompt_version": "e9-v1"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-21T04:07:55Z",
+  "database_bytes": 12489187,
+  "extended_snapshot": {
+    "seconds": 0.2551,
+    "summary": {
+      "tables": 11,
+      "total_rows": 10912,
+      "frequency_summaries": 136,
+      "joint_summaries": 0,
+      "histograms": 3,
+      "unique_keys": 11,
+      "foreign_keys": 10,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 11,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-21T04:07:57.343616+00:00",
+      "build_seconds": {
+        "row_counts": 0.00937870005145669,
+        "catalog": 0.018479699967429042,
+        "frequencies": 0.19207049999386072,
+        "histograms": 0.00684639997780323,
+        "joint_frequencies": 0.0019136000191792846,
+        "foreign_keys": 0.008589999983087182,
+        "residual_certificates": 2.219993621110916e-05,
+        "self_closure_certificates": 2.400018274784088e-06,
+        "total": 0.24285430007148534
+      }
+    },
+    "pickled_bytes": 62480,
+    "python_rss_delta_bytes": 0,
+    "postgres_container_memory_before": null,
+    "postgres_container_memory_after": null
+  },
+  "original_snapshot": {
+    "seconds": 0.1523,
+    "pickled_bytes": 10114
+  },
+  "python_rss_after_stacks_bytes": 101326848,
+  "finished_at": "2026-12-21T04:08:00Z",
+  "python_peak_rss_bytes": 101326848,
+  "raw_output": "results\\extensions\\llm\\raw\\llm-bird-lite-alien--ollama-llama3.1-8b.jsonl"
+}

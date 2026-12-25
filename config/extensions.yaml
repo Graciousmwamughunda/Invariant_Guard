@@ -1,0 +1,24 @@
+# Research-extension configuration (see docs/extension_soundness_theorems.md).
+# The ablation harness overrides `flags`; the pipeline default enables all
+# individually validated extensions.
+flags:
+  exact_atoms: true     # exact value frequencies / histograms / null counts for single atoms
+  r6_joint: true        # Extension A: joint conjunction certificates
+  r7_overlap: true      # Extension B: Hunter-Worsley overlap subtraction
+  r8_cascade: true      # Extension C: relation-level cascade fixpoint + residual certificates
+  interval: true        # Extension D: certified lower bounds -> static violations
+summaries:
+  topk: 256                     # exact top-k value frequencies per column
+  histogram_buckets: 64         # exact-count integer histograms
+  joint_topk: 256
+  max_text_avg_width: 64        # skip wide text columns (pg_stats only *selects* columns)
+  joint_pairs: []               # extra [table, col_a, col_b] pairs to summarise
+  joint_pairs_from_indexes: true
+  commutation_certificates: true
+  self_reference_certificates: true   # R8: data-verified max subtree of self-referencing cascades
+  self_reference_max_depth: 64
+  max_disjuncts_for_overlap: 16
+  widening_iterations: 64
+  statement_timeout_ms: 0
+cascade_depth_cap: 8            # used only by the fixed (non-R8) path-sum baseline
+max_cascade_paths: 4096

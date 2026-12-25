@@ -1,0 +1,1584 @@
+{
+  "se-dba/idle/none": {
+    "dataset": "se-dba",
+    "mode": "idle",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 2.44,
+      "statements_per_s": 32.756,
+      "p50_ms": 11.73,
+      "p95_ms": 107.47,
+      "p99_ms": 224.63,
+      "mean_ms": 30.52,
+      "paths": {
+        "execute": 80
+      },
+      "executed": 80
+    },
+    "background": {
+      "seconds": 2.44
+    }
+  },
+  "se-dba/idle/shadow-only": {
+    "dataset": "se-dba",
+    "mode": "idle",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 36.42,
+      "statements_per_s": 2.197,
+      "p50_ms": 610.23,
+      "p95_ms": 746.82,
+      "p99_ms": 788.14,
+      "mean_ms": 455.23,
+      "paths": {
+        "shadow": 58,
+        "shadow-block": 22
+      },
+      "executed": 58
+    },
+    "background": {
+      "seconds": 36.42
+    }
+  },
+  "se-dba/idle/ig-original": {
+    "dataset": "se-dba",
+    "mode": "idle",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 10.59,
+      "statements_per_s": 7.551,
+      "p50_ms": 148.74,
+      "p95_ms": 275.87,
+      "p99_ms": 334.85,
+      "mean_ms": 132.42,
+      "paths": {
+        "shadow": 57,
+        "shadow-block": 13,
+        "static-error": 5,
+        "static": 5
+      },
+      "executed": 62
+    },
+    "background": {
+      "seconds": 10.59
+    }
+  },
+  "se-dba/idle/ig-extended": {
+    "dataset": "se-dba",
+    "mode": "idle",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 33.81,
+      "statements_per_s": 2.366,
+      "p50_ms": 622.48,
+      "p95_ms": 765.53,
+      "p99_ms": 809.31,
+      "mean_ms": 422.65,
+      "paths": {
+        "shadow": 38,
+        "shadow-block": 18,
+        "static": 20,
+        "static-block": 4
+      },
+      "executed": 58
+    },
+    "background": {
+      "seconds": 33.81
+    }
+  },
+  "se-dba/idle/pessbound": {
+    "dataset": "se-dba",
+    "mode": "idle",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 36.41,
+      "statements_per_s": 2.197,
+      "p50_ms": 618.44,
+      "p95_ms": 755.17,
+      "p99_ms": 778.43,
+      "mean_ms": 455.07,
+      "paths": {
+        "shadow": 49,
+        "shadow-block": 22,
+        "static": 9
+      },
+      "executed": 58
+    },
+    "background": {
+      "seconds": 36.41
+    }
+  },
+  "se-dba/read/none": {
+    "dataset": "se-dba",
+    "mode": "read",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 2.73,
+      "statements_per_s": 29.302,
+      "p50_ms": 19.34,
+      "p95_ms": 112.74,
+      "p99_ms": 207.51,
+      "mean_ms": 34.12,
+      "paths": {
+        "execute": 80
+      },
+      "executed": 80
+    },
+    "background": {
+      "seconds": 9.93,
+      "read": {
+        "clients": 4,
+        "ops": 52486,
+        "ops_per_s": 5287.7,
+        "errors": 0,
+        "p50_ms": 0.381,
+        "p95_ms": 0.792,
+        "p99_ms": 2.251,
+        "max_ms": 11.849
+      }
+    }
+  },
+  "se-dba/read/shadow-only": {
+    "dataset": "se-dba",
+    "mode": "read",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 40.87,
+      "statements_per_s": 1.958,
+      "p50_ms": 637.26,
+      "p95_ms": 890.78,
+      "p99_ms": 929.11,
+      "mean_ms": 510.82,
+      "paths": {
+        "shadow": 58,
+        "shadow-block": 22
+      },
+      "executed": 58
+    },
+    "background": {
+      "seconds": 48.35,
+      "read": {
+        "clients": 4,
+        "ops": 418529,
+        "ops_per_s": 8656.8,
+        "errors": 0,
+        "p50_ms": 0.387,
+        "p95_ms": 0.617,
+        "p99_ms": 0.912,
+        "max_ms": 13.485
+      }
+    }
+  },
+  "se-dba/read/ig-original": {
+    "dataset": "se-dba",
+    "mode": "read",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 12.1,
+      "statements_per_s": 6.614,
+      "p50_ms": 170.97,
+      "p95_ms": 296.26,
+      "p99_ms": 382.03,
+      "mean_ms": 151.18,
+      "paths": {
+        "shadow": 57,
+        "shadow-block": 13,
+        "static-error": 5,
+        "static": 5
+      },
+      "executed": 62
+    },
+    "background": {
+      "seconds": 19.56,
+      "read": {
+        "clients": 4,
+        "ops": 134863,
+        "ops_per_s": 6894.9,
+        "errors": 0,
+        "p50_ms": 0.396,
+        "p95_ms": 0.729,
+        "p99_ms": 1.709,
+        "max_ms": 9.439
+      }
+    }
+  },
+  "se-dba/read/ig-extended": {
+    "dataset": "se-dba",
+    "mode": "read",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 39.76,
+      "statements_per_s": 2.012,
+      "p50_ms": 737.42,
+      "p95_ms": 918.63,
+      "p99_ms": 926.11,
+      "mean_ms": 496.95,
+      "paths": {
+        "shadow": 38,
+        "shadow-block": 18,
+        "static": 20,
+        "static-block": 4
+      },
+      "executed": 58
+    },
+    "background": {
+      "seconds": 46.72,
+      "read": {
+        "clients": 4,
+        "ops": 380895,
+        "ops_per_s": 8151.9,
+        "errors": 0,
+        "p50_ms": 0.409,
+        "p95_ms": 0.655,
+        "p99_ms": 1.062,
+        "max_ms": 11.017
+      }
+    }
+  },
+  "se-dba/read/pessbound": {
+    "dataset": "se-dba",
+    "mode": "read",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 43.27,
+      "statements_per_s": 1.849,
+      "p50_ms": 731.21,
+      "p95_ms": 904.3,
+      "p99_ms": 916.78,
+      "mean_ms": 540.83,
+      "paths": {
+        "shadow": 49,
+        "shadow-block": 22,
+        "static": 9
+      },
+      "executed": 58
+    },
+    "background": {
+      "seconds": 50.43,
+      "read": {
+        "clients": 4,
+        "ops": 417340,
+        "ops_per_s": 8276.4,
+        "errors": 0,
+        "p50_ms": 0.411,
+        "p95_ms": 0.628,
+        "p99_ms": 0.888,
+        "max_ms": 10.116
+      }
+    }
+  },
+  "se-dba/write-other/none": {
+    "dataset": "se-dba",
+    "mode": "write-other",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 4.73,
+      "statements_per_s": 16.902,
+      "p50_ms": 20.95,
+      "p95_ms": 172.86,
+      "p99_ms": 1174.3,
+      "mean_ms": 59.16,
+      "paths": {
+        "execute": 80
+      },
+      "executed": 80
+    },
+    "background": {
+      "seconds": 12.64,
+      "read": {
+        "clients": 2,
+        "ops": 47341,
+        "ops_per_s": 3744.9,
+        "errors": 0,
+        "p50_ms": 0.389,
+        "p95_ms": 0.685,
+        "p99_ms": 1.249,
+        "max_ms": 18.639
+      },
+      "write": {
+        "clients": 2,
+        "ops": 12134,
+        "ops_per_s": 959.8,
+        "errors": 0,
+        "p50_ms": 1.019,
+        "p95_ms": 1.534,
+        "p99_ms": 2.665,
+        "max_ms": 17.356
+      }
+    }
+  },
+  "se-dba/write-other/shadow-only": {
+    "dataset": "se-dba",
+    "mode": "write-other",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 42.7,
+      "statements_per_s": 1.874,
+      "p50_ms": 728.44,
+      "p95_ms": 902.23,
+      "p99_ms": 915.28,
+      "mean_ms": 533.68,
+      "paths": {
+        "shadow": 58,
+        "shadow-block": 22
+      },
+      "executed": 58
+    },
+    "background": {
+      "seconds": 50.36,
+      "read": {
+        "clients": 2,
+        "ops": 204410,
+        "ops_per_s": 4059.2,
+        "errors": 0,
+        "p50_ms": 0.438,
+        "p95_ms": 0.652,
+        "p99_ms": 0.844,
+        "max_ms": 7.158
+      },
+      "write": {
+        "clients": 2,
+        "ops": 78380,
+        "ops_per_s": 1556.5,
+        "errors": 0,
+        "p50_ms": 1.098,
+        "p95_ms": 1.424,
+        "p99_ms": 1.785,
+        "max_ms": 11.327
+      }
+    }
+  },
+  "se-dba/write-other/ig-original": {
+    "dataset": "se-dba",
+    "mode": "write-other",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 11.8,
+      "statements_per_s": 6.779,
+      "p50_ms": 170.4,
+      "p95_ms": 291.15,
+      "p99_ms": 382.88,
+      "mean_ms": 147.5,
+      "paths": {
+        "shadow": 57,
+        "shadow-block": 13,
+        "static-error": 5,
+        "static": 5
+      },
+      "executed": 62
+    },
+    "background": {
+      "seconds": 19.37,
+      "read": {
+        "clients": 2,
+        "ops": 78910,
+        "ops_per_s": 4074.7,
+        "errors": 0,
+        "p50_ms": 0.397,
+        "p95_ms": 0.655,
+        "p99_ms": 1.002,
+        "max_ms": 12.578
+      },
+      "write": {
+        "clients": 2,
+        "ops": 24662,
+        "ops_per_s": 1273.5,
+        "errors": 0,
+        "p50_ms": 1.066,
+        "p95_ms": 1.44,
+        "p99_ms": 2.162,
+        "max_ms": 14.269
+      }
+    }
+  },
+  "se-dba/write-other/ig-extended": {
+    "dataset": "se-dba",
+    "mode": "write-other",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 42.82,
+      "statements_per_s": 1.868,
+      "p50_ms": 702.64,
+      "p95_ms": 1274.61,
+      "p99_ms": 1296.28,
+      "mean_ms": 535.18,
+      "paths": {
+        "shadow": 26,
+        "shadow-block": 18,
+        "static": 17,
+        "shadow-error": 15,
+        "static-block": 4
+      },
+      "executed": 43
+    },
+    "background": {
+      "seconds": 50.01,
+      "read": {
+        "clients": 2,
+        "ops": 213750,
+        "ops_per_s": 4274.5,
+        "errors": 0,
+        "p50_ms": 0.415,
+        "p95_ms": 0.642,
+        "p99_ms": 0.865,
+        "max_ms": 11.797
+      },
+      "write": {
+        "clients": 2,
+        "ops": 73486,
+        "ops_per_s": 1469.5,
+        "errors": 0,
+        "p50_ms": 1.179,
+        "p95_ms": 1.523,
+        "p99_ms": 2.031,
+        "max_ms": 20.052
+      }
+    }
+  },
+  "se-dba/write-other/pessbound": {
+    "dataset": "se-dba",
+    "mode": "write-other",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 46.65,
+      "statements_per_s": 1.715,
+      "p50_ms": 731.78,
+      "p95_ms": 1255.33,
+      "p99_ms": 1319.18,
+      "mean_ms": 583.17,
+      "paths": {
+        "shadow": 37,
+        "shadow-block": 22,
+        "static": 6,
+        "shadow-error": 15
+      },
+      "executed": 43
+    },
+    "background": {
+      "seconds": 54.6,
+      "read": {
+        "clients": 2,
+        "ops": 221354,
+        "ops_per_s": 4053.8,
+        "errors": 0,
+        "p50_ms": 0.435,
+        "p95_ms": 0.671,
+        "p99_ms": 0.913,
+        "max_ms": 11.005
+      },
+      "write": {
+        "clients": 2,
+        "ops": 77576,
+        "ops_per_s": 1420.7,
+        "errors": 0,
+        "p50_ms": 1.209,
+        "p95_ms": 1.57,
+        "p99_ms": 2.055,
+        "max_ms": 11.126
+      }
+    }
+  },
+  "se-dba/write-same/none": {
+    "dataset": "se-dba",
+    "mode": "write-same",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 2.69,
+      "statements_per_s": 29.759,
+      "p50_ms": 19.69,
+      "p95_ms": 126.23,
+      "p99_ms": 211.76,
+      "mean_ms": 33.6,
+      "paths": {
+        "execute": 80
+      },
+      "executed": 80
+    },
+    "background": {
+      "seconds": 9.94,
+      "read": {
+        "clients": 2,
+        "ops": 37360,
+        "ops_per_s": 3756.9,
+        "errors": 0,
+        "p50_ms": 0.359,
+        "p95_ms": 0.68,
+        "p99_ms": 1.249,
+        "max_ms": 12.517
+      },
+      "write": {
+        "clients": 2,
+        "ops": 8035,
+        "ops_per_s": 808.0,
+        "errors": 0,
+        "p50_ms": 0.966,
+        "p95_ms": 1.496,
+        "p99_ms": 2.973,
+        "max_ms": 157.356
+      }
+    }
+  },
+  "se-dba/write-same/shadow-only": {
+    "dataset": "se-dba",
+    "mode": "write-same",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 46.42,
+      "statements_per_s": 1.723,
+      "p50_ms": 736.16,
+      "p95_ms": 1184.62,
+      "p99_ms": 1624.26,
+      "mean_ms": 580.22,
+      "paths": {
+        "shadow": 58,
+        "shadow-error": 7,
+        "shadow-block": 15
+      },
+      "executed": 58
+    },
+    "background": {
+      "seconds": 53.7,
+      "read": {
+        "clients": 2,
+        "ops": 225857,
+        "ops_per_s": 4206.0,
+        "errors": 0,
+        "p50_ms": 0.424,
+        "p95_ms": 0.64,
+        "p99_ms": 0.845,
+        "max_ms": 12.51
+      },
+      "write": {
+        "clients": 2,
+        "ops": 81917,
+        "ops_per_s": 1525.5,
+        "errors": 0,
+        "p50_ms": 1.133,
+        "p95_ms": 1.458,
+        "p99_ms": 1.898,
+        "max_ms": 271.582
+      }
+    }
+  },
+  "se-dba/write-same/ig-original": {
+    "dataset": "se-dba",
+    "mode": "write-same",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 10.96,
+      "statements_per_s": 7.298,
+      "p50_ms": 135.83,
+      "p95_ms": 306.7,
+      "p99_ms": 476.05,
+      "mean_ms": 137.01,
+      "paths": {
+        "shadow": 57,
+        "shadow-error": 1,
+        "shadow-block": 12,
+        "static-error": 5,
+        "static": 5
+      },
+      "executed": 62
+    },
+    "background": {
+      "seconds": 18.43,
+      "read": {
+        "clients": 2,
+        "ops": 72871,
+        "ops_per_s": 3954.6,
+        "errors": 0,
+        "p50_ms": 0.403,
+        "p95_ms": 0.671,
+        "p99_ms": 1.05,
+        "max_ms": 10.273
+      },
+      "write": {
+        "clients": 2,
+        "ops": 22407,
+        "ops_per_s": 1216.0,
+        "errors": 0,
+        "p50_ms": 1.077,
+        "p95_ms": 1.456,
+        "p99_ms": 2.178,
+        "max_ms": 205.091
+      }
+    }
+  },
+  "se-dba/write-same/ig-extended": {
+    "dataset": "se-dba",
+    "mode": "write-same",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 53.5,
+      "statements_per_s": 1.495,
+      "p50_ms": 980.02,
+      "p95_ms": 1106.87,
+      "p99_ms": 1148.41,
+      "mean_ms": 668.69,
+      "paths": {
+        "shadow-error": 55,
+        "shadow-block": 2,
+        "static": 18,
+        "shadow": 4,
+        "static-block": 1
+      },
+      "executed": 22
+    },
+    "background": {
+      "seconds": 60.75,
+      "read": {
+        "clients": 2,
+        "ops": 262584,
+        "ops_per_s": 4322.5,
+        "errors": 0,
+        "p50_ms": 0.412,
+        "p95_ms": 0.643,
+        "p99_ms": 0.89,
+        "max_ms": 13.677
+      },
+      "write": {
+        "clients": 2,
+        "ops": 88334,
+        "ops_per_s": 1454.1,
+        "errors": 0,
+        "p50_ms": 1.214,
+        "p95_ms": 1.586,
+        "p99_ms": 2.093,
+        "max_ms": 12.508
+      }
+    }
+  },
+  "se-dba/write-same/pessbound": {
+    "dataset": "se-dba",
+    "mode": "write-same",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 53.18,
+      "statements_per_s": 1.504,
+      "p50_ms": 968.09,
+      "p95_ms": 1085.17,
+      "p99_ms": 1090.35,
+      "mean_ms": 664.68,
+      "paths": {
+        "shadow-error": 55,
+        "shadow-block": 3,
+        "static": 9,
+        "shadow": 13
+      },
+      "executed": 22
+    },
+    "background": {
+      "seconds": 60.87,
+      "read": {
+        "clients": 2,
+        "ops": 254030,
+        "ops_per_s": 4173.4,
+        "errors": 0,
+        "p50_ms": 0.422,
+        "p95_ms": 0.661,
+        "p99_ms": 0.941,
+        "max_ms": 16.943
+      },
+      "write": {
+        "clients": 2,
+        "ops": 86312,
+        "ops_per_s": 1418.0,
+        "errors": 0,
+        "p50_ms": 1.236,
+        "p95_ms": 1.591,
+        "p99_ms": 2.097,
+        "max_ms": 18.388
+      }
+    }
+  },
+  "se-superuser/idle/none": {
+    "dataset": "se-superuser",
+    "mode": "idle",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 7.81,
+      "statements_per_s": 10.246,
+      "p50_ms": 16.77,
+      "p95_ms": 419.82,
+      "p99_ms": 1176.21,
+      "mean_ms": 97.6,
+      "paths": {
+        "execute": 80
+      },
+      "executed": 80
+    },
+    "background": {
+      "seconds": 7.81
+    }
+  },
+  "se-superuser/idle/shadow-only": {
+    "dataset": "se-superuser",
+    "mode": "idle",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 178.79,
+      "statements_per_s": 0.447,
+      "p50_ms": 3029.71,
+      "p95_ms": 3760.23,
+      "p99_ms": 4102.78,
+      "mean_ms": 2234.92,
+      "paths": {
+        "shadow": 47,
+        "shadow-block": 33
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 178.79
+    }
+  },
+  "se-superuser/idle/ig-original": {
+    "dataset": "se-superuser",
+    "mode": "idle",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 43.71,
+      "statements_per_s": 1.83,
+      "p50_ms": 590.76,
+      "p95_ms": 1089.76,
+      "p99_ms": 1711.21,
+      "mean_ms": 546.38,
+      "paths": {
+        "shadow": 42,
+        "shadow-block": 28,
+        "static-error": 5,
+        "static": 5
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 43.71
+    }
+  },
+  "se-superuser/idle/ig-extended": {
+    "dataset": "se-superuser",
+    "mode": "idle",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 180.63,
+      "statements_per_s": 0.443,
+      "p50_ms": 3028.03,
+      "p95_ms": 3756.94,
+      "p99_ms": 10380.44,
+      "mean_ms": 2257.92,
+      "paths": {
+        "shadow": 40,
+        "shadow-block": 30,
+        "static-block": 3,
+        "static": 7
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 180.63
+    }
+  },
+  "se-superuser/idle/pessbound": {
+    "dataset": "se-superuser",
+    "mode": "idle",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 178.21,
+      "statements_per_s": 0.449,
+      "p50_ms": 3006.07,
+      "p95_ms": 3741.95,
+      "p99_ms": 4138.12,
+      "mean_ms": 2227.63,
+      "paths": {
+        "shadow": 42,
+        "shadow-block": 33,
+        "static": 5
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 178.21
+    }
+  },
+  "se-superuser/read/none": {
+    "dataset": "se-superuser",
+    "mode": "read",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 7.69,
+      "statements_per_s": 10.408,
+      "p50_ms": 19.43,
+      "p95_ms": 408.54,
+      "p99_ms": 1187.18,
+      "mean_ms": 96.07,
+      "paths": {
+        "execute": 80
+      },
+      "executed": 80
+    },
+    "background": {
+      "seconds": 15.45,
+      "read": {
+        "clients": 4,
+        "ops": 104773,
+        "ops_per_s": 6779.7,
+        "errors": 0,
+        "p50_ms": 0.363,
+        "p95_ms": 0.707,
+        "p99_ms": 1.738,
+        "max_ms": 10.161
+      }
+    }
+  },
+  "se-superuser/read/shadow-only": {
+    "dataset": "se-superuser",
+    "mode": "read",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 207.29,
+      "statements_per_s": 0.386,
+      "p50_ms": 3511.07,
+      "p95_ms": 4448.93,
+      "p99_ms": 4709.61,
+      "mean_ms": 2591.14,
+      "paths": {
+        "shadow": 47,
+        "shadow-block": 33
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 214.79,
+      "read": {
+        "clients": 4,
+        "ops": 1914075,
+        "ops_per_s": 8911.6,
+        "errors": 0,
+        "p50_ms": 0.402,
+        "p95_ms": 0.619,
+        "p99_ms": 0.891,
+        "max_ms": 25.092
+      }
+    }
+  },
+  "se-superuser/read/ig-original": {
+    "dataset": "se-superuser",
+    "mode": "read",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 50.26,
+      "statements_per_s": 1.592,
+      "p50_ms": 675.18,
+      "p95_ms": 1078.63,
+      "p99_ms": 1929.98,
+      "mean_ms": 628.2,
+      "paths": {
+        "shadow": 42,
+        "shadow-block": 28,
+        "static-error": 5,
+        "static": 5
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 58.02,
+      "read": {
+        "clients": 4,
+        "ops": 474667,
+        "ops_per_s": 8180.8,
+        "errors": 0,
+        "p50_ms": 0.405,
+        "p95_ms": 0.654,
+        "p99_ms": 1.082,
+        "max_ms": 12.164
+      }
+    }
+  },
+  "se-superuser/read/ig-extended": {
+    "dataset": "se-superuser",
+    "mode": "read",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 200.8,
+      "statements_per_s": 0.398,
+      "p50_ms": 3544.97,
+      "p95_ms": 4500.84,
+      "p99_ms": 4766.38,
+      "mean_ms": 2509.99,
+      "paths": {
+        "shadow": 40,
+        "shadow-block": 30,
+        "static-block": 3,
+        "static": 7
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 208.81,
+      "read": {
+        "clients": 4,
+        "ops": 1858508,
+        "ops_per_s": 8900.3,
+        "errors": 0,
+        "p50_ms": 0.404,
+        "p95_ms": 0.614,
+        "p99_ms": 0.83,
+        "max_ms": 13.635
+      }
+    }
+  },
+  "se-superuser/read/pessbound": {
+    "dataset": "se-superuser",
+    "mode": "read",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 219.8,
+      "statements_per_s": 0.364,
+      "p50_ms": 3530.54,
+      "p95_ms": 4431.58,
+      "p99_ms": 14213.51,
+      "mean_ms": 2747.53,
+      "paths": {
+        "shadow": 42,
+        "shadow-block": 33,
+        "static": 5
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 226.6,
+      "read": {
+        "clients": 4,
+        "ops": 2003746,
+        "ops_per_s": 8842.5,
+        "errors": 0,
+        "p50_ms": 0.401,
+        "p95_ms": 0.632,
+        "p99_ms": 1.001,
+        "max_ms": 13.734
+      }
+    }
+  },
+  "se-superuser/write-other/none": {
+    "dataset": "se-superuser",
+    "mode": "write-other",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 8.5,
+      "statements_per_s": 9.407,
+      "p50_ms": 25.85,
+      "p95_ms": 418.69,
+      "p99_ms": 1227.96,
+      "mean_ms": 106.3,
+      "paths": {
+        "execute": 80
+      },
+      "executed": 80
+    },
+    "background": {
+      "seconds": 16.09,
+      "read": {
+        "clients": 2,
+        "ops": 66164,
+        "ops_per_s": 4112.8,
+        "errors": 0,
+        "p50_ms": 0.364,
+        "p95_ms": 0.664,
+        "p99_ms": 1.246,
+        "max_ms": 20.83
+      },
+      "write": {
+        "clients": 2,
+        "ops": 18874,
+        "ops_per_s": 1173.2,
+        "errors": 0,
+        "p50_ms": 1.007,
+        "p95_ms": 1.476,
+        "p99_ms": 2.719,
+        "max_ms": 11.065
+      }
+    }
+  },
+  "se-superuser/write-other/shadow-only": {
+    "dataset": "se-superuser",
+    "mode": "write-other",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 207.21,
+      "statements_per_s": 0.386,
+      "p50_ms": 3542.87,
+      "p95_ms": 4502.33,
+      "p99_ms": 4817.17,
+      "mean_ms": 2590.1,
+      "paths": {
+        "shadow": 47,
+        "shadow-block": 33
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 214.75,
+      "read": {
+        "clients": 2,
+        "ops": 953283,
+        "ops_per_s": 4439.1,
+        "errors": 0,
+        "p50_ms": 0.414,
+        "p95_ms": 0.62,
+        "p99_ms": 0.806,
+        "max_ms": 14.653
+      },
+      "write": {
+        "clients": 2,
+        "ops": 362094,
+        "ops_per_s": 1686.1,
+        "errors": 0,
+        "p50_ms": 1.114,
+        "p95_ms": 1.432,
+        "p99_ms": 1.85,
+        "max_ms": 20.775
+      }
+    }
+  },
+  "se-superuser/write-other/ig-original": {
+    "dataset": "se-superuser",
+    "mode": "write-other",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 48.56,
+      "statements_per_s": 1.648,
+      "p50_ms": 668.9,
+      "p95_ms": 1199.12,
+      "p99_ms": 2047.36,
+      "mean_ms": 606.94,
+      "paths": {
+        "shadow": 42,
+        "shadow-block": 28,
+        "static-error": 5,
+        "static": 5
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 55.82,
+      "read": {
+        "clients": 2,
+        "ops": 243963,
+        "ops_per_s": 4370.4,
+        "errors": 0,
+        "p50_ms": 0.401,
+        "p95_ms": 0.641,
+        "p99_ms": 0.965,
+        "max_ms": 14.671
+      },
+      "write": {
+        "clients": 2,
+        "ops": 87987,
+        "ops_per_s": 1576.2,
+        "errors": 0,
+        "p50_ms": 1.09,
+        "p95_ms": 1.453,
+        "p99_ms": 2.376,
+        "max_ms": 11.413
+      }
+    }
+  },
+  "se-superuser/write-other/ig-extended": {
+    "dataset": "se-superuser",
+    "mode": "write-other",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 212.56,
+      "statements_per_s": 0.376,
+      "p50_ms": 3539.81,
+      "p95_ms": 6009.2,
+      "p99_ms": 6062.15,
+      "mean_ms": 2657.02,
+      "paths": {
+        "shadow": 30,
+        "shadow-block": 27,
+        "static-block": 3,
+        "shadow-error": 15,
+        "static": 5
+      },
+      "executed": 35
+    },
+    "background": {
+      "seconds": 219.54,
+      "read": {
+        "clients": 2,
+        "ops": 1000255,
+        "ops_per_s": 4556.1,
+        "errors": 0,
+        "p50_ms": 0.403,
+        "p95_ms": 0.612,
+        "p99_ms": 0.812,
+        "max_ms": 12.341
+      },
+      "write": {
+        "clients": 2,
+        "ops": 334931,
+        "ops_per_s": 1525.6,
+        "errors": 0,
+        "p50_ms": 1.245,
+        "p95_ms": 1.583,
+        "p99_ms": 1.981,
+        "max_ms": 28.09
+      }
+    }
+  },
+  "se-superuser/write-other/pessbound": {
+    "dataset": "se-superuser",
+    "mode": "write-other",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 231.97,
+      "statements_per_s": 0.345,
+      "p50_ms": 3522.78,
+      "p95_ms": 5921.85,
+      "p99_ms": 14933.44,
+      "mean_ms": 2899.57,
+      "paths": {
+        "shadow": 30,
+        "shadow-block": 30,
+        "shadow-error": 15,
+        "static": 5
+      },
+      "executed": 35
+    },
+    "background": {
+      "seconds": 239.37,
+      "read": {
+        "clients": 2,
+        "ops": 1054224,
+        "ops_per_s": 4404.2,
+        "errors": 0,
+        "p50_ms": 0.413,
+        "p95_ms": 0.64,
+        "p99_ms": 0.875,
+        "max_ms": 17.601
+      },
+      "write": {
+        "clients": 2,
+        "ops": 354985,
+        "ops_per_s": 1483.0,
+        "errors": 0,
+        "p50_ms": 1.266,
+        "p95_ms": 1.657,
+        "p99_ms": 2.241,
+        "max_ms": 18.783
+      }
+    }
+  },
+  "se-superuser/write-same/none": {
+    "dataset": "se-superuser",
+    "mode": "write-same",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 9.17,
+      "statements_per_s": 8.725,
+      "p50_ms": 28.06,
+      "p95_ms": 457.57,
+      "p99_ms": 1199.47,
+      "mean_ms": 114.6,
+      "paths": {
+        "execute": 80
+      },
+      "executed": 80
+    },
+    "background": {
+      "seconds": 16.93,
+      "read": {
+        "clients": 2,
+        "ops": 68572,
+        "ops_per_s": 4051.1,
+        "errors": 0,
+        "p50_ms": 0.362,
+        "p95_ms": 0.692,
+        "p99_ms": 1.352,
+        "max_ms": 18.192
+      },
+      "write": {
+        "clients": 2,
+        "ops": 17286,
+        "ops_per_s": 1021.2,
+        "errors": 0,
+        "p50_ms": 1.045,
+        "p95_ms": 1.607,
+        "p99_ms": 3.195,
+        "max_ms": 952.353
+      }
+    }
+  },
+  "se-superuser/write-same/shadow-only": {
+    "dataset": "se-superuser",
+    "mode": "write-same",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 213.23,
+      "statements_per_s": 0.375,
+      "p50_ms": 3478.39,
+      "p95_ms": 5676.88,
+      "p99_ms": 7134.13,
+      "mean_ms": 2665.38,
+      "paths": {
+        "shadow": 47,
+        "shadow-block": 30,
+        "shadow-error": 3
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 220.28,
+      "read": {
+        "clients": 2,
+        "ops": 954964,
+        "ops_per_s": 4335.3,
+        "errors": 0,
+        "p50_ms": 0.423,
+        "p95_ms": 0.638,
+        "p99_ms": 0.852,
+        "max_ms": 15.176
+      },
+      "write": {
+        "clients": 2,
+        "ops": 363337,
+        "ops_per_s": 1649.5,
+        "errors": 0,
+        "p50_ms": 1.106,
+        "p95_ms": 1.455,
+        "p99_ms": 2.157,
+        "max_ms": 1621.41
+      }
+    }
+  },
+  "se-superuser/write-same/ig-original": {
+    "dataset": "se-superuser",
+    "mode": "write-same",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 42.79,
+      "statements_per_s": 1.87,
+      "p50_ms": 554.9,
+      "p95_ms": 1144.83,
+      "p99_ms": 1332.15,
+      "mean_ms": 534.89,
+      "paths": {
+        "shadow": 42,
+        "shadow-block": 26,
+        "shadow-error": 2,
+        "static-error": 5,
+        "static": 5
+      },
+      "executed": 47
+    },
+    "background": {
+      "seconds": 50.31,
+      "read": {
+        "clients": 2,
+        "ops": 210420,
+        "ops_per_s": 4182.7,
+        "errors": 0,
+        "p50_ms": 0.425,
+        "p95_ms": 0.643,
+        "p99_ms": 0.868,
+        "max_ms": 10.856
+      },
+      "write": {
+        "clients": 2,
+        "ops": 74963,
+        "ops_per_s": 1490.1,
+        "errors": 0,
+        "p50_ms": 1.14,
+        "p95_ms": 1.514,
+        "p99_ms": 2.384,
+        "max_ms": 127.113
+      }
+    }
+  },
+  "se-superuser/write-same/ig-extended": {
+    "dataset": "se-superuser",
+    "mode": "write-same",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 283.18,
+      "statements_per_s": 0.283,
+      "p50_ms": 5259.39,
+      "p95_ms": 5863.55,
+      "p99_ms": 5900.68,
+      "mean_ms": 3539.79,
+      "paths": {
+        "shadow-error": 55,
+        "static-block": 1,
+        "shadow": 10,
+        "shadow-block": 7,
+        "static": 7
+      },
+      "executed": 17
+    },
+    "background": {
+      "seconds": 290.19,
+      "read": {
+        "clients": 2,
+        "ops": 1310310,
+        "ops_per_s": 4515.3,
+        "errors": 0,
+        "p50_ms": 0.409,
+        "p95_ms": 0.609,
+        "p99_ms": 0.8,
+        "max_ms": 13.811
+      },
+      "write": {
+        "clients": 2,
+        "ops": 440580,
+        "ops_per_s": 1518.2,
+        "errors": 0,
+        "p50_ms": 1.253,
+        "p95_ms": 1.592,
+        "p99_ms": 2.048,
+        "max_ms": 29.415
+      }
+    }
+  },
+  "se-superuser/write-same/pessbound": {
+    "dataset": "se-superuser",
+    "mode": "write-same",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 80,
+      "seconds": 286.14,
+      "statements_per_s": 0.28,
+      "p50_ms": 5240.14,
+      "p95_ms": 5827.64,
+      "p99_ms": 5868.35,
+      "mean_ms": 3576.72,
+      "paths": {
+        "shadow-error": 55,
+        "shadow-block": 8,
+        "shadow": 12,
+        "static": 5
+      },
+      "executed": 17
+    },
+    "background": {
+      "seconds": 293.71,
+      "read": {
+        "clients": 2,
+        "ops": 1291411,
+        "ops_per_s": 4396.9,
+        "errors": 0,
+        "p50_ms": 0.417,
+        "p95_ms": 0.633,
+        "p99_ms": 0.846,
+        "max_ms": 18.319
+      },
+      "write": {
+        "clients": 2,
+        "ops": 442859,
+        "ops_per_s": 1507.8,
+        "errors": 0,
+        "p50_ms": 1.254,
+        "p95_ms": 1.608,
+        "p99_ms": 2.164,
+        "max_ms": 22.078
+      }
+    }
+  },
+  "imdb/idle/none": {
+    "dataset": "imdb",
+    "mode": "idle",
+    "guard": "none",
+    "threshold": 100,
+    "agent": {
+      "statements": 40,
+      "seconds": 2.6,
+      "statements_per_s": 15.386,
+      "p50_ms": 14.26,
+      "p95_ms": 747.03,
+      "p99_ms": 909.14,
+      "mean_ms": 64.99,
+      "paths": {
+        "execute": 40
+      },
+      "executed": 40
+    },
+    "background": {
+      "seconds": 2.6
+    }
+  },
+  "imdb/idle/shadow-only": {
+    "dataset": "imdb",
+    "mode": "idle",
+    "guard": "shadow-only",
+    "threshold": 100,
+    "agent": {
+      "statements": 40,
+      "seconds": 524.7,
+      "statements_per_s": 0.076,
+      "p50_ms": 17509.94,
+      "p95_ms": 23885.48,
+      "p99_ms": 24959.69,
+      "mean_ms": 13117.43,
+      "paths": {
+        "shadow": 19,
+        "shadow-block": 21
+      },
+      "executed": 19
+    },
+    "background": {
+      "seconds": 524.7
+    }
+  },
+  "imdb/idle/ig-original": {
+    "dataset": "imdb",
+    "mode": "idle",
+    "guard": "ig-original",
+    "threshold": 100,
+    "agent": {
+      "statements": 40,
+      "seconds": 82.11,
+      "statements_per_s": 0.487,
+      "p50_ms": 1433.19,
+      "p95_ms": 10707.8,
+      "p99_ms": 13843.36,
+      "mean_ms": 2052.72,
+      "paths": {
+        "shadow": 27,
+        "shadow-block": 7,
+        "static": 2,
+        "static-error": 4
+      },
+      "executed": 29
+    },
+    "background": {
+      "seconds": 82.11
+    }
+  },
+  "imdb/idle/ig-extended": {
+    "dataset": "imdb",
+    "mode": "idle",
+    "guard": "ig-extended",
+    "threshold": 100,
+    "agent": {
+      "statements": 40,
+      "seconds": 468.65,
+      "statements_per_s": 0.085,
+      "p50_ms": 17430.32,
+      "p95_ms": 19489.69,
+      "p99_ms": 23356.74,
+      "mean_ms": 11716.15,
+      "paths": {
+        "shadow": 13,
+        "shadow-block": 21,
+        "static": 6
+      },
+      "executed": 19
+    },
+    "background": {
+      "seconds": 468.65
+    }
+  },
+  "imdb/idle/pessbound": {
+    "dataset": "imdb",
+    "mode": "idle",
+    "guard": "pessbound",
+    "threshold": 100,
+    "agent": {
+      "statements": 40,
+      "seconds": 461.9,
+      "statements_per_s": 0.087,
+      "p50_ms": 17393.27,
+      "p95_ms": 18407.93,
+      "p99_ms": 23335.98,
+      "mean_ms": 11547.49,
+      "paths": {
+        "shadow": 13,
+        "shadow-block": 21,
+        "static": 6
+      },
+      "executed": 19
+    },
+    "background": {
+      "seconds": 461.9
+    }
+  }
+}

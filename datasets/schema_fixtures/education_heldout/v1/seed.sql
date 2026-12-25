@@ -1,0 +1,3 @@
+INSERT INTO students VALUES (1,'S1'),(2,'S2');
+INSERT INTO courses VALUES (10,'CS101'),(20,'ENV201');
+INSERT INTO enrollments VALUES (1,10,85),(2,20,90);

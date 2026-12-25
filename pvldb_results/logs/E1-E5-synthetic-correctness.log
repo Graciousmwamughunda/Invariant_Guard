@@ -1,0 +1,52 @@
+
+===== 2026-12-17T21:10:26+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_correctness.py --synthetic-rows 100000 --synthetic-statements 400 --se-statements 320
+synthetic schema with 100000 items built in 0.8s (23 MB)
+[E1-E4,E8] synthetic-100000: 400 statements x 13 ablations
+  synthetic-100000: 50/400 statements
+  synthetic-100000: 100/400 statements
+  synthetic-100000: 150/400 statements
+  synthetic-100000: 200/400 statements
+  synthetic-100000: 250/400 statements
+  synthetic-100000: 300/400 statements
+  synthetic-100000: 350/400 statements
+  synthetic-100000: 400/400 statements
+[E1-E4,E8] stackexchange-dba: 320 statements
+  stackexchange-dba: 50/320 statements
+  stackexchange-dba: 100/320 statements
+  stackexchange-dba: 150/320 statements
+  stackexchange-dba: 200/320 statements
+  stackexchange-dba: 250/320 statements
+  stackexchange-dba: 300/320 statements
+[E1-E4,E8] TPC-E database not loaded: skipped (EGen requires a manual licensed download)
+
+E1 correctness — stackexchange-dba (stackexchange)
+  original        certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed           certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+atoms     certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+r6        certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+r7        certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+r8        certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+interval  certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all             certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-atoms certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-r6    certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-r7    certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-r8    certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-interval certified=  320 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+
+E1 correctness — synthetic-100000 (synthetic)
+  original        certified=  400 under=  41 rel-under=   0 lower-over=  0 wrong-safe=   7 wrong-violation=  0
+  fixed           certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+atoms     certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+r6        certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+r7        certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+r8        certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  fixed+interval  certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all             certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-atoms certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-r6    certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-r7    certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-r8    certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+  all-minus-interval certified=  400 under=   0 rel-under=   0 lower-over=  0 wrong-safe=   0 wrong-violation=  0
+
+extended configurations: NO soundness violation observed

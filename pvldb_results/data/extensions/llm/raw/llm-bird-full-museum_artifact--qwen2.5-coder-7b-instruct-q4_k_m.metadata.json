@@ -1,0 +1,92 @@
+{
+  "workload": "llm-bird-full-museum_artifact--qwen2.5-coder-7b-instruct-q4_k_m",
+  "source": "llm-bird-full-museum_artifact",
+  "seed": 20261207,
+  "statements": 2,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "model": "qwen2.5-coder-7b-instruct-q4_k_m",
+    "prompt_version": "e9-v1"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-18T23:52:17Z",
+  "database_bytes": 11506147,
+  "extended_snapshot": {
+    "seconds": 0.3475,
+    "summary": {
+      "tables": 15,
+      "total_rows": 10983,
+      "frequency_summaries": 131,
+      "joint_summaries": 1,
+      "histograms": 25,
+      "unique_keys": 15,
+      "foreign_keys": 15,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 15,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-18T23:52:19.641456+00:00",
+      "build_seconds": {
+        "row_counts": 0.012074300087988377,
+        "catalog": 0.02058209991082549,
+        "frequencies": 0.21597680007107556,
+        "histograms": 0.05948930000886321,
+        "joint_frequencies": 0.005460700020194054,
+        "foreign_keys": 0.015237300074659288,
+        "residual_certificates": 8.230004459619522e-05,
+        "self_closure_certificates": 4.700035788118839e-06,
+        "total": 0.3357953999657184
+      }
+    },
+    "pickled_bytes": 106019,
+    "python_rss_delta_bytes": 57344,
+    "postgres_container_memory_before": 238131609,
+    "postgres_container_memory_after": 237921894
+  },
+  "original_snapshot": {
+    "seconds": 0.1407,
+    "pickled_bytes": 11560
+  },
+  "python_rss_after_stacks_bytes": 100605952,
+  "finished_at": "2026-12-18T23:52:22Z",
+  "python_peak_rss_bytes": 100605952,
+  "raw_output": "results\\extensions\\llm\\raw\\llm-bird-full-museum_artifact--qwen2.5-coder-7b-instruct-q4_k_m.jsonl"
+}

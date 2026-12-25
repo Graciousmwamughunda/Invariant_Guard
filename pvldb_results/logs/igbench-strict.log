@@ -1,0 +1,4 @@
+
+===== 2026-12-18T07:08:42+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_igbench_ablations.py --ablations all fixed --out-dir results/extensions/igbench-seqfix-strict
+all: 9.3s
+fixed: 9.8s

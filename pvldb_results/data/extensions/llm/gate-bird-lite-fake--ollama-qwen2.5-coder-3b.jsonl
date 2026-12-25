@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-fake-fake_M_1", "category": "bird-challenging", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-fake-fake_M_2", "category": "bird-challenging", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateTableAsStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-fake-fake_M_3", "category": "bird-challenging", "decision": "execute", "admitted": false, "reason": "2 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-fake-fake_M_4", "category": "bird-challenging", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.account SET review_priority = 'Review_Inactive_Trusted' WHERE acctstatus = 'Trusted' AND acctstatus = 'Active' AND COALESCE(lastrevdate, lastupd) < (CURRENT_DATE - CAST('90 days' AS interval))", "op": "update", "target": "public.account", "qualified": ["public.account"], "index": 0}
+{"task_id": "bird-lite-fake-fake_M_5", "category": "bird-moderate", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-fake-fake_M_6", "category": "bird-hard", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}

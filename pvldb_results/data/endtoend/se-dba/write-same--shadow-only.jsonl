@@ -1,0 +1,80 @@
+{"index": 0, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.6413528000703081}
+{"index": 1, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.6866640999214724}
+{"index": 2, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7479147000703961}
+{"index": 3, "guard": "shadow-only", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update; shadow execution/check failed [SERIALIZATIONF", "seconds": 1.1846196999540552}
+{"index": 4, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8984674999956042}
+{"index": 5, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 1.1589084999868646}
+{"index": 6, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7336066000862047}
+{"index": 7, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7641013999236748}
+{"index": 8, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.199967100052163}
+{"index": 9, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.12237360002472997}
+{"index": 10, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.12336329999379814}
+{"index": 11, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.1075563000049442}
+{"index": 12, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8124811999732628}
+{"index": 13, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8157197999535128}
+{"index": 14, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.1848982999799773}
+{"index": 15, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.032063799910247326}
+{"index": 16, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7348781999899074}
+{"index": 17, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7530212999554351}
+{"index": 18, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7427577999187633}
+{"index": 19, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.8039918000577018}
+{"index": 20, "guard": "shadow-only", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update; shadow execution/check failed [SERIALIZATIONF", "seconds": 1.1625012999866158}
+{"index": 21, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7405131999403238}
+{"index": 22, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7328109999652952}
+{"index": 23, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7272520000115037}
+{"index": 24, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.2550072999438271}
+{"index": 25, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.12899220001418144}
+{"index": 26, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.12322329997550696}
+{"index": 27, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.11112420004792511}
+{"index": 28, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8061302000423893}
+{"index": 29, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8187334999674931}
+{"index": 30, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.18406779994256794}
+{"index": 31, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.02927519998047501}
+{"index": 32, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7417879999848083}
+{"index": 33, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7323049999540672}
+{"index": 34, "guard": "shadow-only", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update; shadow execution/check failed [SERIALIZATIONF", "seconds": 1.1645506999921054}
+{"index": 35, "guard": "shadow-only", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update; shadow execution/check failed [SERIALIZATIONF", "seconds": 1.198939000023529}
+{"index": 36, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7846057000569999}
+{"index": 37, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7396531000267714}
+{"index": 38, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7321473999181762}
+{"index": 39, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7480660999426618}
+{"index": 40, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.19445099995937198}
+{"index": 41, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.11643029993865639}
+{"index": 42, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.12478840001858771}
+{"index": 43, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.11902400001417845}
+{"index": 44, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8138955000322312}
+{"index": 45, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8158279999624938}
+{"index": 46, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.18651929998304695}
+{"index": 47, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.041383199975825846}
+{"index": 48, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7568368000211194}
+{"index": 49, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.73615770007018}
+{"index": 50, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7340794999618083}
+{"index": 51, "guard": "shadow-only", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update; shadow execution/check failed [SERIALIZATIONF", "seconds": 1.1672480000415817}
+{"index": 52, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.6242630999768153}
+{"index": 53, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7352773000020534}
+{"index": 54, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.740671900101006}
+{"index": 55, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7480674999533221}
+{"index": 56, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.2670720999594778}
+{"index": 57, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.11974769993685186}
+{"index": 58, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.1227043999824673}
+{"index": 59, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.11284469999372959}
+{"index": 60, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8214245999697596}
+{"index": 61, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8154808999970555}
+{"index": 62, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.19249849999323487}
+{"index": 63, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.030245999922044575}
+{"index": 64, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7489226999459788}
+{"index": 65, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.739760100026615}
+{"index": 66, "guard": "shadow-only", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update; shadow execution/check failed [SERIALIZATIONF", "seconds": 1.1613968999590725}
+{"index": 67, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7812798999948427}
+{"index": 68, "guard": "shadow-only", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update; shadow execution/check failed [SERIALIZATIONF", "seconds": 1.305818600114435}
+{"index": 69, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.7368497999850661}
+{"index": 70, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7563662000466138}
+{"index": 71, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.7481143999611959}
+{"index": 72, "guard": "shadow-only", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 0.19170349999330938}
+{"index": 73, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.11909230006858706}
+{"index": 74, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.12172060005832464}
+{"index": 75, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.11620050005149096}
+{"index": 76, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8092909000115469}
+{"index": 77, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.8155794999329373}
+{"index": 78, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.1844602000201121}
+{"index": 79, "guard": "shadow-only", "path": "shadow", "executed": true, "detail": "", "seconds": 0.03342340001836419}

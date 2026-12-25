@@ -1,0 +1,11 @@
+
+===== 2026-12-18T07:01:22+0800 $ docker compose -f compose.crash.yaml up -d --wait
+ Container invariantguard-crash-pgcrash-1 Starting 
+ Container invariantguard-crash-pgcrash-1 Started 
+ Container invariantguard-crash-pgcrash-1 Waiting 
+ Container invariantguard-crash-pgcrash-1 Healthy 
+
+===== 2026-12-18T08:07:45+0800 $ docker compose -f compose.crash.yaml up -d --wait
+ Container invariantguard-crash-pgcrash-1 Running 
+ Container invariantguard-crash-pgcrash-1 Waiting 
+ Container invariantguard-crash-pgcrash-1 Healthy 

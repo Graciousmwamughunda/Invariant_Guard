@@ -1,0 +1,43 @@
+[
+  {
+    "label": "igbench",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_igbench_ablations.py",
+      "--out-dir",
+      "results/extensions/igbench-seqfix"
+    ],
+    "started": "2026-12-18T07:06:43+0800",
+    "finished": "2026-12-18T07:08:42+0800",
+    "exit_code": 0,
+    "wall_seconds": 119.491,
+    "harness_cpu_seconds": 68.984,
+    "harness_cpu_utilisation": 0.577,
+    "harness_peak_rss_bytes": 65527808,
+    "harness_mean_rss_bytes": 63207578,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 23.234166666666667,
+        "cpu_percent_max": 45.98,
+        "mem_bytes_max": 241172480.0,
+        "samples": 12
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 2.3983333333333334,
+        "cpu_percent_max": 3.75,
+        "mem_bytes_max": 80299950.08,
+        "samples": 12
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 1.4733333333333334,
+        "cpu_percent_max": 3.64,
+        "mem_bytes_max": 10844792422.4,
+        "samples": 12
+      }
+    },
+    "database_bytes_before": 36875747667,
+    "database_bytes_after": 36875747667,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

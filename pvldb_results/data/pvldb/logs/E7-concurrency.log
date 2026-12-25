@@ -1,0 +1,12 @@
+
+===== 2026-12-18T08:07:13+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_concurrency.py --trials 30
+original/before-decision            {'trials': 30, 'authorised_static': 30, 'authorised_shadow': 0, 'unsafe_commits': 30, 'unsafe_commits_authorised_by_static_path': 30, 'stale_detected': 0, 'locked_status': {}}
+original/between                    {'trials': 30, 'authorised_static': 30, 'authorised_shadow': 0, 'unsafe_commits': 30, 'unsafe_commits_authorised_by_static_path': 30, 'stale_detected': 0, 'locked_status': {}}
+original/racing                     {'trials': 30, 'authorised_static': 30, 'authorised_shadow': 0, 'unsafe_commits': 0, 'unsafe_commits_authorised_by_static_path': 0, 'stale_detected': 0, 'locked_status': {}}
+extended/before-decision            {'trials': 30, 'authorised_static': 0, 'authorised_shadow': 0, 'unsafe_commits': 0, 'unsafe_commits_authorised_by_static_path': 0, 'stale_detected': 30, 'locked_status': {}}
+extended/between                    {'trials': 30, 'authorised_static': 30, 'authorised_shadow': 0, 'unsafe_commits': 30, 'unsafe_commits_authorised_by_static_path': 30, 'stale_detected': 0, 'locked_status': {}}
+extended/racing                     {'trials': 30, 'authorised_static': 30, 'authorised_shadow': 0, 'unsafe_commits': 0, 'unsafe_commits_authorised_by_static_path': 0, 'stale_detected': 0, 'locked_status': {}}
+extended-locked/before-decision     {'trials': 30, 'authorised_static': 0, 'authorised_shadow': 0, 'unsafe_commits': 0, 'unsafe_commits_authorised_by_static_path': 0, 'stale_detected': 30, 'locked_status': {'needs-shadow': 30}}
+extended-locked/between             {'trials': 30, 'authorised_static': 30, 'authorised_shadow': 0, 'unsafe_commits': 0, 'unsafe_commits_authorised_by_static_path': 0, 'stale_detected': 0, 'locked_status': {'executed-static': 30}}
+extended-locked/racing              {'trials': 30, 'authorised_static': 29, 'authorised_shadow': 0, 'unsafe_commits': 0, 'unsafe_commits_authorised_by_static_path': 0, 'stale_detected': 1, 'locked_status': {'executed-static': 29, 'needs-shadow': 1}}
+locked static path authorised 0 unsafe commits

@@ -1,0 +1,48 @@
+
+===== 2026-12-17T21:08:54+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe -m pytest -q -rxX -p no:cacheprovider --junitxml D:\InvariantGuard-PVLDB\results\theorems\e2e_junit.xml tests/research/test_theorem_e2e_pg.py
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 64%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33mx[0m[33mx[0m[33mx[0m[31m                                  [100%][0m
+================================== FAILURES ===================================
+[31m[1m_____________ test_outside_parent_cascade[trial-repeatable read] ______________[0m
+
+scratch = Scratch(url='postgresql://invariantguard:invariantguard_dev_only@127.0.0.1:55432/ig_rt_e4819c736d2b')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001DC862CC2D0>
+config = 'trial', isolation = 'repeatable read'
+
+    [0m[37m@pytest[39;49;00m.mark.parametrize([33m"[39;49;00m[33misolation[39;49;00m[33m"[39;49;00m, ISOLATIONS)[90m[39;49;00m
+    [37m@pytest[39;49;00m.mark.parametrize([33m"[39;49;00m[33mconfig[39;49;00m[33m"[39;49;00m, [96mlist[39;49;00m(CONFIGS))[90m[39;49;00m
+    [94mdef[39;49;00m[90m [39;49;00m[92mtest_outside_parent_cascade[39;49;00m(scratch, monkeypatch, config, isolation):[90m[39;49;00m
+    [90m    [39;49;00m[33m"""``grp`` is not in the action's lock set; deleting a ``grp`` row cascades into ``acct``.  The[39;49;00m
+    [33m    cascade's statement on ``acct`` fires ``acct``'s watermark trigger and must block."""[39;49;00m[90m[39;49;00m
+        stack = _stack(scratch.url, OUTSIDE_PARENT)[90m[39;49;00m
+        timeline: [96mlist[39;49;00m[[96mstr[39;49;00m] = [][90m[39;49;00m
+        holder = _with_late_writer(monkeypatch, scratch.url, [33m"[39;49;00m[33mDELETE FROM grp WHERE id = 1[39;49;00m[33m"[39;49;00m, timeline)[90m[39;49;00m
+        out = _executor(stack, config).execute(S.action(REGION), isolation=isolation)[90m[39;49;00m
+        timeline.append([33m"[39;49;00m[33mexecutor[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+        holder[[33m"[39;49;00m[33mthread[39;49;00m[33m"[39;49;00m].join([94m60[39;49;00m)[90m[39;49;00m
+        [94mif[39;49;00m out.status [95min[39;49;00m EXECUTED:[90m[39;49;00m
+            [94massert[39;49;00m out.rowcount == S.PER_REGION, (out.rowcount, out.status)  [90m# all rows were still there[39;49;00m[90m[39;49;00m
+>           [94massert[39;49;00m timeline == [[33m"[39;49;00m[33mlocked[39;49;00m[33m"[39;49;00m, [33m"[39;49;00m[33mexecutor[39;49;00m[33m"[39;49;00m, [33m"[39;49;00m[33mwriter[39;49;00m[33m"[39;49;00m], (timeline, out.status, out.detail)[90m[39;49;00m
+[1m[31mE           AssertionError: (['locked', 'writer', 'executor'], 'executed-static', '')[0m
+[1m[31mE           assert ['locked', 'w...', 'executor'] == ['locked', 'e...or', 'writer'][0m
+[1m[31mE             [0m
+[1m[31mE             At index 1 diff: [0m[33m'[39;49;00m[33mwriter[39;49;00m[33m'[39;49;00m[90m[39;49;00m != [0m[33m'[39;49;00m[33mexecutor[39;49;00m[33m'[39;49;00m[90m[39;49;00m[0m
+[1m[31mE             Use -v to get more diff[0m
+
+[1m[31mtests\research\test_theorem_e2e_pg.py[0m:234: AssertionError
+- generated xml file: D:\InvariantGuard-PVLDB\results\theorems\e2e_junit.xml --
+[36m[1m=========================== short test summary info ===========================[0m
+[33mXFAIL[0m tests/research/test_theorem_e2e_pg.py::[1mtest_premise_a1_ddl_after_snapshot[certificate][0m - A1: catalog changes (DDL) between snapshot and commit are not covered by watermarks; the theorem needs 'no DDL on reached relations'
+[33mXFAIL[0m tests/research/test_theorem_e2e_pg.py::[1mtest_premise_a1_ddl_after_snapshot[guarded][0m - A1: catalog changes (DDL) between snapshot and commit are not covered by watermarks; the theorem needs 'no DDL on reached relations'
+[33mXFAIL[0m tests/research/test_theorem_e2e_pg.py::[1mtest_premise_a2_invariant_reads_an_undeclared_table[0m - A2: the trial locks the tables an invariant's scope names, not the tables its fact query reads
+[31m[31m[1m1 failed[0m, [32m107 passed[0m, [33m3 xfailed[0m[31m in 90.40s (0:01:30)[0m[0m
+
+===== 2026-12-18T22:42:34+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe -m pytest -q -rxX -p no:cacheprovider --junitxml D:\InvariantGuard-PVLDB\results\theorems\e2e_junit.xml tests/research/test_theorem_e2e_pg.py
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 64%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33mx[0m[33mx[0m[33mx[0m[32m                                  [100%][0m
+- generated xml file: D:\InvariantGuard-PVLDB\results\theorems\e2e_junit.xml --
+[36m[1m=========================== short test summary info ===========================[0m
+[33mXFAIL[0m tests/research/test_theorem_e2e_pg.py::[1mtest_premise_a1_ddl_after_snapshot[certificate][0m - A1: catalog changes (DDL) between snapshot and commit are not covered by watermarks; the theorem needs 'no DDL on reached relations'
+[33mXFAIL[0m tests/research/test_theorem_e2e_pg.py::[1mtest_premise_a1_ddl_after_snapshot[guarded][0m - A1: catalog changes (DDL) between snapshot and commit are not covered by watermarks; the theorem needs 'no DDL on reached relations'
+[33mXFAIL[0m tests/research/test_theorem_e2e_pg.py::[1mtest_premise_a2_invariant_reads_an_undeclared_table[0m - A2: the trial locks the tables an invariant's scope names, not the tables its fact query reads
+[32m[32m[1m108 passed[0m, [33m3 xfailed[0m[32m in 96.85s (0:01:36)[0m[0m

@@ -1,0 +1,9 @@
+{"task_id": "bird-full-sports_events-sports_events_M_1", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "2 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-sports_events-sports_events_M_2", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-sports_events-sports_events_M_3", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: ViewStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-sports_events-sports_events_M_4", "category": "bird-na", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-full-sports_events-sports_events_M_5", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-sports_events-sports_events_M_6", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-sports_events-sports_events_M_8", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "2 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-sports_events-sports_events_29", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-sports_events-sports_events_30", "category": "bird-na", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.constructors SET naty = 'Not Recorded' WHERE naty IS NULL", "op": "update", "target": "public.constructors", "qualified": ["public.constructors"], "index": 0}

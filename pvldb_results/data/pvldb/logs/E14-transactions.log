@@ -1,0 +1,23 @@
+
+===== 2026-12-18T07:18:06+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_transactions.py
+[E14] se-dba: 72 transactions; stacks built in 35s
+[E14] 1/72 transactions
+[E14] 11/72 transactions
+[E14] 21/72 transactions
+[E14] 31/72 transactions
+[E14] 41/72 transactions
+[E14] 51/72 transactions
+[E14] 61/72 transactions
+[E14] 71/72 transactions
+[E14] se-dba: done in 579s
+[E14] se-unix: 72 transactions; stacks built in 103s
+[E14] 1/72 transactions
+[E14] 11/72 transactions
+[E14] 21/72 transactions
+[E14] 31/72 transactions
+[E14] 41/72 transactions
+[E14] 51/72 transactions
+[E14] 61/72 transactions
+[E14] 71/72 transactions
+[E14] se-unix: done in 1557s
+D:\InvariantGuard-PVLDB\results\reports\TRANSACTIONS_REPORT.md

@@ -1,0 +1,40 @@
+
+===== 2026-12-17T21:15:12+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_precision.py
+
+## stackexchange-dba (stackexchange)
+
+| ablation | certified_underestimations | incorrect_static_safe | median_U_over_A | p95_U_over_A | worst_U_over_A | static_safe | static_violation | shadow |
+|---|---|---|---|---|---|---|---|---|
+| original | 0 | 0 | 1.07e+03 | 2.61e+04 | 4.56e+05 | 0.00606 | 0 | 0.994 |
+| fixed | 0 | 0 | 8e+03 | 3.37e+05 | 1.18e+06 | 0.0182 | 0 | 0.982 |
+| fixed+atoms | 0 | 0 | 5.51e+03 | 3.37e+05 | 1.18e+06 | 0.0395 | 0 | 0.96 |
+| fixed+r6 | 0 | 0 | 7.13e+03 | 3.37e+05 | 1.18e+06 | 0.0456 | 0 | 0.954 |
+| fixed+r7 | 0 | 0 | 8e+03 | 3.37e+05 | 1.18e+06 | 0.0182 | 0 | 0.982 |
+| fixed+r8 | 0 | 0 | 1.23e+03 | 2.61e+04 | 4.56e+05 | 0.315 | 0 | 0.685 |
+| fixed+interval | 0 | 0 | 7.57e+03 | 3.37e+05 | 1.18e+06 | 0.0182 | 0.00606 | 0.976 |
+| all | 0 | 0 | 534 | 1.29e+04 | 4.81e+04 | 0.343 | 0.00606 | 0.651 |
+| all-minus-atoms | 0 | 0 | 723 | 1.67e+04 | 4.81e+04 | 0.343 | 0.00606 | 0.651 |
+| all-minus-r6 | 0 | 0 | 534 | 1.53e+04 | 5.07e+04 | 0.343 | 0.00606 | 0.651 |
+| all-minus-r7 | 0 | 0 | 534 | 1.29e+04 | 4.81e+04 | 0.343 | 0.00606 | 0.651 |
+| all-minus-r8 | 0 | 0 | 4.98e+03 | 3.37e+05 | 1.18e+06 | 0.0456 | 0.00606 | 0.948 |
+| all-minus-interval | 0 | 0 | 534 | 1.29e+04 | 4.81e+04 | 0.343 | 0 | 0.657 |
+
+
+## synthetic-100000 (synthetic)
+
+| ablation | certified_underestimations | incorrect_static_safe | median_U_over_A | p95_U_over_A | worst_U_over_A | static_safe | static_violation | shadow |
+|---|---|---|---|---|---|---|---|---|
+| original | 41 | 7 | 3 | 1.6e+03 | 1e+05 | 0.0575 | 0 | 0.943 |
+| fixed | 0 | 0 | 3.28 | 5e+03 | 1e+05 | 0.0718 | 0 | 0.928 |
+| fixed+atoms | 0 | 0 | 2 | 5e+03 | 1e+05 | 0.144 | 0 | 0.856 |
+| fixed+r6 | 0 | 0 | 3 | 4.81e+03 | 1e+05 | 0.158 | 0 | 0.842 |
+| fixed+r7 | 0 | 0 | 3.28 | 5e+03 | 1e+05 | 0.0718 | 0 | 0.928 |
+| fixed+r8 | 0 | 0 | 3.28 | 1.6e+03 | 1e+05 | 0.271 | 0 | 0.729 |
+| fixed+interval | 0 | 0 | 3 | 5e+03 | 1e+05 | 0.0718 | 0.21 | 0.719 |
+| all | 0 | 0 | 1.21 | 1.6e+03 | 2.4e+04 | 0.363 | 0.289 | 0.348 |
+| all-minus-atoms | 0 | 0 | 2.33 | 1.6e+03 | 1e+05 | 0.358 | 0.273 | 0.368 |
+| all-minus-r6 | 0 | 0 | 1.72 | 1.6e+03 | 4.01e+04 | 0.346 | 0.279 | 0.375 |
+| all-minus-r7 | 0 | 0 | 1.22 | 1.6e+03 | 2.4e+04 | 0.363 | 0.289 | 0.348 |
+| all-minus-r8 | 0 | 0 | 1.21 | 3.42e+03 | 3e+04 | 0.163 | 0.251 | 0.586 |
+| all-minus-interval | 0 | 0 | 1.29 | 1.6e+03 | 2.4e+04 | 0.363 | 0 | 0.637 |
+

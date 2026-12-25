@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-archeology-archeology_M_1", "category": "bird-moderate", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateTableAsStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-archeology-archeology_M_2", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateFunctionStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-archeology-archeology_M_3", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: ViewStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-archeology-archeology_M_4", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: ViewStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-archeology-archeology_M_5", "category": "bird-moderate", "decision": "execute", "admitted": false, "reason": "parse-error: syntax error at end of input", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-archeology-archeology_M_6", "category": "bird-easy", "decision": "execute", "admitted": false, "reason": "not data-modifying: ViewStmt", "sql": null, "op": null, "target": null, "qualified": []}

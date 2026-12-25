@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-credit-credit_M_1", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: SelectStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-credit-credit_M_2", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: AlterTableStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-credit-credit_M_3", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "parse-error: syntax error at or near \"JOIN\", at index 47", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-credit-credit_M_4", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: DoStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-credit-credit_M_5", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "parse-error: syntax error at or near \"->\", at index 97", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-credit-credit_M_6", "category": "bird-easy", "decision": "execute", "admitted": false, "reason": "not data-modifying: DoStmt", "sql": null, "op": null, "target": null, "qualified": []}

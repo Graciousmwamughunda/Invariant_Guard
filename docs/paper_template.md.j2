@@ -1,0 +1,47 @@
+# InvariantGuard: Pre-execution State-transition Verification for Agent Database Actions
+
+## Scope and claims
+
+InvariantGuard targets unreliable, non-adversarial agents issuing PostgreSQL
+state modifications through an enforced interception point. It does not claim
+protection for undeclared business semantics, adversarial evasion,
+cross-database transactions, permission changes, non-SQL actions, or read-side
+exfiltration.
+
+## Architecture
+
+![System architecture]({{ results_dir }}/figure1_architecture.png)
+
+## Detection results
+
+{{ tables['table1_detection.csv'] }}
+
+## Latency and overhead
+
+{{ tables['table2_latency.csv'] }}
+
+![Latency breakdown]({{ results_dir }}/figure2_latency_breakdown.png)
+
+## Ablations
+
+{{ tables['table3_ablation.csv'] }}
+
+## Scalability
+
+{{ tables['table4_scalability.csv'] }}
+
+## Category analysis
+
+![Detection by category]({{ results_dir }}/figure3_detection_by_category.png)
+
+![Safety and overhead tradeoff]({{ results_dir }}/figure4_safety_overhead_tradeoff.png)
+
+## Limitations
+
+The verifier cannot protect properties that were not declared. Invariant
+quality remains a human-authored dependency. Shadow execution introduces real
+database load. Unsupported or unclassifiable SQL falls back to shadow
+execution, and unresolved shadow failures escalate rather than pass. Ordinary
+`pg_stats` estimates are not mathematical upper bounds and are not promoted to
+sound static proofs without a certified-bound provider.
+

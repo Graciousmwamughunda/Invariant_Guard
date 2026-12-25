@@ -1,0 +1,93 @@
+{
+  "workload": "se-dba",
+  "source": "se-dba",
+  "seed": 20261205,
+  "statements": 320,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "all",
+    "all-minus-atoms",
+    "all-minus-r6",
+    "all-minus-r7",
+    "all-minus-r8",
+    "all-minus-interval"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "database": "ig_se_dba"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-17T13:15:25Z",
+  "database_bytes": 2200523235,
+  "extended_snapshot": {
+    "seconds": 20.9479,
+    "summary": {
+      "tables": 8,
+      "total_rows": 3035686,
+      "frequency_summaries": 83,
+      "joint_summaries": 0,
+      "histograms": 41,
+      "unique_keys": 8,
+      "foreign_keys": 15,
+      "residual_certificates": 0,
+      "self_closure_certificates": {
+        "se.posts": 23
+      },
+      "unmodelled_relations": {},
+      "watermarked_tables": 8,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-17T13:15:47.375709+00:00",
+      "build_seconds": {
+        "row_counts": 0.25203699991106987,
+        "catalog": 0.016993000055663288,
+        "frequencies": 11.34012960002292,
+        "histograms": 5.547297699959017,
+        "joint_frequencies": 0.0019896000158041716,
+        "foreign_keys": 0.9161965999519452,
+        "residual_certificates": 0.00011859997175633907,
+        "self_closure_certificates": 2.860068899928592,
+        "total": 20.939498099964112
+      }
+    },
+    "pickled_bytes": 145967,
+    "python_rss_delta_bytes": 966656,
+    "postgres_container_memory_before": 138412032,
+    "postgres_container_memory_after": 138936320
+  },
+  "original_snapshot": {
+    "seconds": 11.5761,
+    "pickled_bytes": 7471
+  },
+  "python_rss_after_stacks_bytes": 94904320,
+  "finished_at": "2026-12-17T13:18:55Z",
+  "python_peak_rss_bytes": 130215936,
+  "raw_output": "results\\realdata\\raw\\se-dba.jsonl"
+}

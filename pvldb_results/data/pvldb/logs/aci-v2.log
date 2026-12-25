@@ -1,0 +1,22 @@
+
+===== 2026-12-17T23:09:46+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_aci.py --v2 --datasets se-dba se-unix se-superuser imdb --budget-ms 1000
+[E19v2] imdb: 320 statements x 1 configurations (full), 14.0s
+[E19v2] se-dba: 320 statements x 1 configurations (full), 12.4s
+[E19v2] se-superuser: 320 statements x 1 configurations (full), 28.0s
+[E19v2] se-unix: 320 statements x 1 configurations (full), 15.7s
+report -> results\reports\ACI_V2_REPORT.md
+
+===== 2026-12-18T23:20:12+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_aci.py --v2 --datasets se-dba se-unix se-superuser imdb --budget-ms 1000
+[E19v2] imdb: done earlier
+[E19v2] se-dba: done earlier
+[E19v2] se-superuser: done earlier
+[E19v2] se-unix: done earlier
+[E19v2] llm-se-superuser--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 1 configurations (full), 11.0s
+[E19v2] llm-se-superuser--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 1 configurations (full), 13.4s
+[E19v2] llm-se-unix--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 1 configurations (full), 7.4s
+[E19v2] llm-se-unix--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 1 configurations (full), 7.0s
+[E19v2] llm-stackexchange--qwen2.5-coder-14b-instruct-q4_k_m: 159 statements x 1 configurations (full), 5.3s
+[E19v2] llm-stackexchange--qwen2.5-coder-32b-instruct-q4_k_m: 157 statements x 1 configurations (full), 3.5s
+report -> results\reports\ACI_V2_REPORT.md
+report -> results\reports\ACI_ABLATION.md
+report -> results\reports\figures\aci_ablation.png

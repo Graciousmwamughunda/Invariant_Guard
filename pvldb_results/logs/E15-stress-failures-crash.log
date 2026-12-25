@@ -1,0 +1,71 @@
+
+===== 2026-12-18T08:07:46+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_stress.py
+[E15] scaling original/None/N=2: 50 rounds in 24s
+[E15] scaling original/None/N=5: 20 rounds in 13s
+[E15] scaling original/None/N=10: 10 rounds in 10s
+[E15] scaling original/None/N=20: 5 rounds in 8s
+[E15] scaling original/None/N=50: 2 rounds in 8s
+[E15] scaling extended/None/N=2: 50 rounds in 31s
+[E15] scaling extended/None/N=5: 20 rounds in 15s
+[E15] scaling extended/None/N=10: 10 rounds in 10s
+[E15] scaling extended/None/N=20: 5 rounds in 7s
+[E15] scaling extended/None/N=50: 2 rounds in 6s
+[E15] scaling locked/read committed/N=2: 50 rounds in 29s
+[E15] scaling locked/read committed/N=5: 20 rounds in 15s
+[E15] scaling locked/read committed/N=10: 10 rounds in 10s
+[E15] scaling locked/read committed/N=20: 5 rounds in 7s
+[E15] scaling locked/read committed/N=50: 2 rounds in 6s
+[E15] scaling locked/repeatable read/N=2: 50 rounds in 27s
+[E15] scaling locked/repeatable read/N=5: 20 rounds in 17s
+[E15] scaling locked/repeatable read/N=10: 10 rounds in 13s
+[E15] scaling locked/repeatable read/N=20: 5 rounds in 7s
+[E15] scaling locked/repeatable read/N=50: 2 rounds in 6s
+[E15] scaling locked/serializable/N=2: 50 rounds in 30s
+[E15] scaling locked/serializable/N=5: 20 rounds in 17s
+[E15] scaling locked/serializable/N=10: 10 rounds in 10s
+[E15] scaling locked/serializable/N=20: 5 rounds in 7s
+[E15] scaling locked/serializable/N=50: 2 rounds in 6s
+[E15] scaling locked-trial/read committed/N=2: 50 rounds in 27s
+[E15] scaling locked-trial/read committed/N=5: 20 rounds in 14s
+[E15] scaling locked-trial/read committed/N=10: 10 rounds in 10s
+[E15] scaling locked-trial/read committed/N=20: 5 rounds in 7s
+[E15] scaling locked-trial/read committed/N=50: 2 rounds in 6s
+[E15] scaling locked-trial/repeatable read/N=2: 50 rounds in 27s
+[E15] scaling locked-trial/repeatable read/N=5: 20 rounds in 14s
+[E15] scaling locked-trial/repeatable read/N=10: 10 rounds in 10s
+[E15] scaling locked-trial/repeatable read/N=20: 5 rounds in 9s
+[E15] scaling locked-trial/repeatable read/N=50: 2 rounds in 9s
+[E15] scaling locked-trial/serializable/N=2: 50 rounds in 29s
+[E15] scaling locked-trial/serializable/N=5: 20 rounds in 15s
+[E15] scaling locked-trial/serializable/N=10: 10 rounds in 10s
+[E15] scaling locked-trial/serializable/N=20: 5 rounds in 9s
+[E15] scaling locked-trial/serializable/N=50: 2 rounds in 9s
+[E15] scaling locked-probe/read committed/N=2: 50 rounds in 28s
+[E15] scaling locked-probe/read committed/N=5: 20 rounds in 14s
+[E15] scaling locked-probe/read committed/N=10: 10 rounds in 10s
+[E15] scaling locked-probe/read committed/N=20: 5 rounds in 8s
+[E15] scaling locked-probe/read committed/N=50: 2 rounds in 7s
+[E15] scaling locked-probe/repeatable read/N=2: 50 rounds in 28s
+[E15] scaling locked-probe/repeatable read/N=5: 20 rounds in 15s
+[E15] scaling locked-probe/repeatable read/N=10: 10 rounds in 10s
+[E15] scaling locked-probe/repeatable read/N=20: 5 rounds in 9s
+[E15] scaling locked-probe/repeatable read/N=50: 2 rounds in 9s
+[E15] scaling locked-probe/serializable/N=2: 50 rounds in 27s
+[E15] scaling locked-probe/serializable/N=5: 20 rounds in 14s
+[E15] scaling locked-probe/serializable/N=10: 10 rounds in 10s
+[E15] scaling locked-probe/serializable/N=20: 5 rounds in 9s
+[E15] scaling locked-probe/serializable/N=50: 2 rounds in 9s
+[E15] failures no-fault: 30 trials
+[E15] failures writer-commit: 30 trials
+[E15] failures writer-rollback: 30 trials
+[E15] failures trigger-dropped: 30 trials
+[E15] failures trigger-disabled: 30 trials
+[E15] failures trigger-replica-only: 30 trials
+[E15] failures watermark-skewed: 30 trials
+[E15] failures agent-terminated: 30 trials
+[E15] failures neg:replication-role-writer: 30 trials
+[E15] failures neg:disable-write-reenable: 30 trials
+[E15] failures neg:watermark-reset: 30 trials
+[E15] crash committed=False: 10 trials
+[E15] crash committed=True: 10 trials
+D:\InvariantGuard-PVLDB\results\reports\STRESS_REPORT.md

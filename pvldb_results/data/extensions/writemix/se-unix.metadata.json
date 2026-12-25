@@ -1,0 +1,20 @@
+{
+  "dataset": "se-unix",
+  "seed": 20261210,
+  "samples": 9,
+  "statements": 108,
+  "guards": [
+    "original",
+    "fixed",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "seconds": 447.9,
+  "finished_at": "2026-12-18T00:07:12Z"
+}

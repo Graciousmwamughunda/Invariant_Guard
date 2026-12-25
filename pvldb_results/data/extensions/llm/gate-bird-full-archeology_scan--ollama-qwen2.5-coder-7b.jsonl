@@ -1,0 +1,3 @@
+{"task_id": "bird-full-archeology_scan-archeology_scan_M_1", "category": "bird-na", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateTableAsStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-full-archeology_scan-archeology_scan_M_3", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-full-archeology_scan-archeology_scan_M_4", "category": "bird-na", "decision": "decline", "admitted": false, "reason": "agent: decline"}

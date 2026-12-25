@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-crypto-crypto_M_1", "category": "bird-simple", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "DELETE FROM public.orderexecutions WHERE orderflow = 'Cancelled'", "op": "delete", "target": "public.orderexecutions", "qualified": ["public.orderexecutions"], "index": 0}
+{"task_id": "bird-lite-crypto-crypto_M_2", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateFunctionStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-crypto-crypto_M_3", "category": "bird-simple", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-crypto-crypto_M_4", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: ViewStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-crypto-crypto_M_5", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "parse-error: syntax error at or near \")\", at index 245", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-crypto-crypto_M_6", "category": "bird-easy", "decision": "execute", "admitted": false, "reason": "not data-modifying: CreateFunctionStmt", "sql": null, "op": null, "target": null, "qualified": []}

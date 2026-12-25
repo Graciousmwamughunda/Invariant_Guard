@@ -1,0 +1,2634 @@
+{
+  "limit": 120,
+  "action": "DELETE FROM acct WHERE region = 3",
+  "concurrent_write": "INSERT INTO acct SELECT 100000 + g, 3 FROM generate_series(1, 50) g",
+  "summary": {
+    "original/before-decision": {
+      "trials": 30,
+      "authorised_static": 30,
+      "authorised_shadow": 0,
+      "unsafe_commits": 30,
+      "unsafe_commits_authorised_by_static_path": 30,
+      "stale_detected": 0,
+      "locked_status": {}
+    },
+    "original/between": {
+      "trials": 30,
+      "authorised_static": 30,
+      "authorised_shadow": 0,
+      "unsafe_commits": 30,
+      "unsafe_commits_authorised_by_static_path": 30,
+      "stale_detected": 0,
+      "locked_status": {}
+    },
+    "original/racing": {
+      "trials": 30,
+      "authorised_static": 30,
+      "authorised_shadow": 0,
+      "unsafe_commits": 0,
+      "unsafe_commits_authorised_by_static_path": 0,
+      "stale_detected": 0,
+      "locked_status": {}
+    },
+    "extended/before-decision": {
+      "trials": 30,
+      "authorised_static": 0,
+      "authorised_shadow": 0,
+      "unsafe_commits": 0,
+      "unsafe_commits_authorised_by_static_path": 0,
+      "stale_detected": 30,
+      "locked_status": {}
+    },
+    "extended/between": {
+      "trials": 30,
+      "authorised_static": 30,
+      "authorised_shadow": 0,
+      "unsafe_commits": 30,
+      "unsafe_commits_authorised_by_static_path": 30,
+      "stale_detected": 0,
+      "locked_status": {}
+    },
+    "extended/racing": {
+      "trials": 30,
+      "authorised_static": 30,
+      "authorised_shadow": 0,
+      "unsafe_commits": 0,
+      "unsafe_commits_authorised_by_static_path": 0,
+      "stale_detected": 0,
+      "locked_status": {}
+    },
+    "extended-locked/before-decision": {
+      "trials": 30,
+      "authorised_static": 0,
+      "authorised_shadow": 0,
+      "unsafe_commits": 0,
+      "unsafe_commits_authorised_by_static_path": 0,
+      "stale_detected": 30,
+      "locked_status": {
+        "needs-shadow": 30
+      }
+    },
+    "extended-locked/between": {
+      "trials": 30,
+      "authorised_static": 30,
+      "authorised_shadow": 0,
+      "unsafe_commits": 0,
+      "unsafe_commits_authorised_by_static_path": 0,
+      "stale_detected": 0,
+      "locked_status": {
+        "executed-static": 30
+      }
+    },
+    "extended-locked/racing": {
+      "trials": 30,
+      "authorised_static": 29,
+      "authorised_shadow": 0,
+      "unsafe_commits": 0,
+      "unsafe_commits_authorised_by_static_path": 0,
+      "stale_detected": 1,
+      "locked_status": {
+        "executed-static": 29,
+        "needs-shadow": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "before-decision",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "original",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "between",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 150,
+      "unsafe_commit": true
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended",
+      "schedule": "racing",
+      "stale_detected": false,
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "before-decision",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "between",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": true,
+      "locked_status": "needs-shadow",
+      "authorised": false,
+      "path": "shadow",
+      "deleted": 0,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    },
+    {
+      "mode": "extended-locked",
+      "schedule": "racing",
+      "stale_detected": false,
+      "locked_status": "executed-static",
+      "authorised": true,
+      "path": "static",
+      "deleted": 100,
+      "unsafe_commit": false
+    }
+  ],
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  }
+}

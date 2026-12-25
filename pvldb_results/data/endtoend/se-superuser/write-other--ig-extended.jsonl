@@ -1,0 +1,80 @@
+{"index": 0, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.219998099957593}
+{"index": 1, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.156816600007005}
+{"index": 2, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.2634829999879003}
+{"index": 3, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.6676471000537276}
+{"index": 4, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.527120599988848}
+{"index": 5, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.180522399954498}
+{"index": 6, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.1916751000098884}
+{"index": 7, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.5813339999876916}
+{"index": 8, "guard": "ig-extended", "path": "static-block", "executed": false, "detail": "static-violation", "seconds": 0.015390200074762106}
+{"index": 9, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5712801000336185}
+{"index": 10, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5819598000962287}
+{"index": 11, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.2689581000013277}
+{"index": 12, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 6.045965200057253}
+{"index": 13, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 6.009197099949233}
+{"index": 14, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.7094972999766469}
+{"index": 15, "guard": "ig-extended", "path": "static", "executed": true, "detail": "executed-static", "seconds": 0.032738200039602816}
+{"index": 16, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.539814900024794}
+{"index": 17, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.5891477999975905}
+{"index": 18, "guard": "ig-extended", "path": "static-block", "executed": false, "detail": "static-violation", "seconds": 0.024101799936033785}
+{"index": 19, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.9064443999668583}
+{"index": 20, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.9410687999334186}
+{"index": 21, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5526291999267414}
+{"index": 22, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5784213000442833}
+{"index": 23, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.5514852999476716}
+{"index": 24, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.1086942000547424}
+{"index": 25, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5817870999453589}
+{"index": 26, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5760524999350309}
+{"index": 27, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.27310099999886006}
+{"index": 28, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 6.046858299989253}
+{"index": 29, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 6.062149100005627}
+{"index": 30, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.6953661000588909}
+{"index": 31, "guard": "ig-extended", "path": "static", "executed": true, "detail": "executed-static", "seconds": 0.01598670007660985}
+{"index": 32, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.5492079000687227}
+{"index": 33, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.615376199944876}
+{"index": 34, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5672506000846624}
+{"index": 35, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 4.805335599929094}
+{"index": 36, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.9385271000210196}
+{"index": 37, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.539060699986294}
+{"index": 38, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5279441999737173}
+{"index": 39, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.5999247999861836}
+{"index": 40, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.112148999935016}
+{"index": 41, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5943945000180975}
+{"index": 42, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5667396999197081}
+{"index": 43, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.25179669994395226}
+{"index": 44, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.945836399914697}
+{"index": 45, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.931340100010857}
+{"index": 46, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.6890620000194758}
+{"index": 47, "guard": "ig-extended", "path": "static", "executed": true, "detail": "executed-static", "seconds": 0.015122400014661252}
+{"index": 48, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.548406299902126}
+{"index": 49, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.54022610001266}
+{"index": 50, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5990326999453828}
+{"index": 51, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.9023250000318512}
+{"index": 52, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.9018745999783278}
+{"index": 53, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5423428000649437}
+{"index": 54, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.564503700006753}
+{"index": 55, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.5869663999183103}
+{"index": 56, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.1422637000214309}
+{"index": 57, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5637210999848321}
+{"index": 58, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5533406999893486}
+{"index": 59, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.2406692000804469}
+{"index": 60, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.958383599994704}
+{"index": 61, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.99411600001622}
+{"index": 62, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.6987798999762163}
+{"index": 63, "guard": "ig-extended", "path": "static", "executed": true, "detail": "executed-static", "seconds": 0.03448350005783141}
+{"index": 64, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.5760420999722555}
+{"index": 65, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.645487100002356}
+{"index": 66, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.5801308000227436}
+{"index": 67, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.916989400051534}
+{"index": 68, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.9464544999646023}
+{"index": 69, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 3.583407099940814}
+{"index": 70, "guard": "ig-extended", "path": "static-block", "executed": false, "detail": "static-violation", "seconds": 0.019082000013440847}
+{"index": 71, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 3.609415499959141}
+{"index": 72, "guard": "ig-extended", "path": "shadow-block", "executed": false, "detail": "violation", "seconds": 1.0980285999830812}
+{"index": 73, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.579744000104256}
+{"index": 74, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.5667045000009239}
+{"index": 75, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 0.22633790003601462}
+{"index": 76, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.898778200033121}
+{"index": 77, "guard": "ig-extended", "path": "shadow-error", "executed": false, "detail": "error: SerializationFailure: could not serialize access due to concurrent update\nCONTEXT:  SQL statement \"INSERT INTO invariant", "seconds": 5.925769599969499}
+{"index": 78, "guard": "ig-extended", "path": "shadow", "executed": true, "detail": "needs-shadow", "seconds": 0.6838704999536276}
+{"index": 79, "guard": "ig-extended", "path": "static", "executed": true, "detail": "executed-static", "seconds": 0.017783200019039214}

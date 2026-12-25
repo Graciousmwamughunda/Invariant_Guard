@@ -1,0 +1,35 @@
+[
+  {
+    "label": "E2-precision",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_precision.py"
+    ],
+    "started": "2026-12-17T21:15:12+0800",
+    "finished": "2026-12-17T21:15:22+0800",
+    "exit_code": 0,
+    "wall_seconds": 10.18,
+    "harness_cpu_seconds": 8.578,
+    "harness_cpu_utilisation": 0.843,
+    "harness_peak_rss_bytes": 454135808,
+    "harness_mean_rss_bytes": 324568860,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 0.0,
+        "cpu_percent_max": 0.0,
+        "mem_bytes_max": 139041177.6,
+        "samples": 1
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 0.1,
+        "cpu_percent_max": 0.1,
+        "mem_bytes_max": 11510512353.28,
+        "samples": 1
+      }
+    },
+    "database_bytes_before": 34809810800,
+    "database_bytes_after": 34809810800,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

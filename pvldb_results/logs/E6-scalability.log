@@ -1,0 +1,14 @@
+
+===== 2026-12-18T06:54:18+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_scalability.py --rows 100000 1000000 10000000 --statements 120
+synthetic schema with 100000 items built in 0.6s (23 MB)
+  scale-100000: 50/120 statements
+  scale-100000: 100/120 statements
+[E6] 100,000: snapshot 0.7s, median U/A {'original': 3.0, 'all': 1.1262135922330097}, E1 {'original': {'certified_underestimations': 12, 'incorrect_static_safe': 2, 'lower_bound_overestimations': 0}, 'all': {'certified_underestimations': 0, 'incorrect_static_safe': 0, 'lower_bound_overestimations': 0}}
+synthetic schema with 1000000 items built in 4.4s (154 MB)
+  scale-1000000: 50/120 statements
+  scale-1000000: 100/120 statements
+[E6] 1,000,000: snapshot 4.6s, median U/A {'original': 3.0, 'all': 1.1424850191651863}, E1 {'original': {'certified_underestimations': 12, 'incorrect_static_safe': 2, 'lower_bound_overestimations': 0}, 'all': {'certified_underestimations': 0, 'incorrect_static_safe': 0, 'lower_bound_overestimations': 0}}
+synthetic schema with 10000000 items built in 43.6s (1468 MB)
+  scale-10000000: 50/120 statements
+  scale-10000000: 100/120 statements
+[E6] 10,000,000: snapshot 40.9s, median U/A {'original': 3.0, 'all': 1.1424839749485254}, E1 {'original': {'certified_underestimations': 12, 'incorrect_static_safe': 2, 'lower_bound_overestimations': 0}, 'all': {'certified_underestimations': 0, 'incorrect_static_safe': 0, 'lower_bound_overestimations': 0}}

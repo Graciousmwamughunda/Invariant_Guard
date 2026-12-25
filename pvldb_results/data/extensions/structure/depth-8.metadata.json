@@ -1,0 +1,98 @@
+{
+  "workload": "depth-8",
+  "source": "synthetic-structure",
+  "seed": 20261209,
+  "statements": 20,
+  "ablations": [
+    "original",
+    "fixed",
+    "all",
+    "all-minus-r8"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "experiment": "E16",
+    "kind": "depth",
+    "size": 8,
+    "root": "st.t0",
+    "deepest": "st.t8",
+    "tables": [
+      "st.t0",
+      "st.t1",
+      "st.t2",
+      "st.t3",
+      "st.t4",
+      "st.t5",
+      "st.t6",
+      "st.t7",
+      "st.t8"
+    ]
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "5242888kB",
+      "maintenance_work_mem": "65536kB",
+      "max_parallel_workers": "8",
+      "max_wal_size": "1024MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "327688kB",
+      "work_mem": "4096kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-17T23:01:47Z",
+  "database_bytes": 10310115,
+  "extended_snapshot": {
+    "seconds": 0.1329,
+    "summary": {
+      "tables": 9,
+      "total_rows": 18000,
+      "frequency_summaries": 26,
+      "joint_summaries": 0,
+      "histograms": 26,
+      "unique_keys": 9,
+      "foreign_keys": 8,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 9,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-17T23:01:49.230952+00:00",
+      "build_seconds": {
+        "row_counts": 0.0052186999237164855,
+        "catalog": 0.015175900072790682,
+        "frequencies": 0.04872119997162372,
+        "histograms": 0.044220599927939475,
+        "joint_frequencies": 0.0016419000457972288,
+        "foreign_keys": 0.005804299958981574,
+        "residual_certificates": 1.2299977242946625e-05,
+        "self_closure_certificates": 1.400010660290718e-06,
+        "total": 0.12494050001259893
+      }
+    },
+    "pickled_bytes": 34529,
+    "python_rss_delta_bytes": 102400,
+    "postgres_container_memory_before": 167352729,
+    "postgres_container_memory_after": 167247872
+  },
+  "original_snapshot": {
+    "seconds": 0.0667,
+    "pickled_bytes": 3676
+  },
+  "python_rss_after_stacks_bytes": 56856576,
+  "finished_at": "2026-12-17T23:01:53Z",
+  "python_peak_rss_bytes": 57839616,
+  "raw_output": "results\\extensions\\structure\\depth-8.jsonl",
+  "relations": 9
+}

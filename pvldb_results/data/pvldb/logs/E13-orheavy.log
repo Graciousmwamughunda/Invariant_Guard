@@ -1,0 +1,18 @@
+
+===== 2026-12-18T07:09:04+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_orheavy.py
+[E13] se-dba: 150 statements x 5 configurations
+  se-dba: 50/150 statements
+  se-dba: 100/150 statements
+  se-dba: 150/150 statements
+[E13] se-dba: done in 162s
+[E13] se-unix: 150 statements x 5 configurations
+  se-unix: 50/150 statements
+  se-unix: 100/150 statements
+  se-unix: 150/150 statements
+[E13] se-unix: done in 349s
+[E13] synthetic: 150 statements x 5 configurations
+  synthetic: 50/150 statements
+  synthetic: 100/150 statements
+  synthetic: 150/150 statements
+[E13] synthetic: done in 24s
+D:\InvariantGuard-PVLDB\results\reports\ORHEAVY_REPORT.md

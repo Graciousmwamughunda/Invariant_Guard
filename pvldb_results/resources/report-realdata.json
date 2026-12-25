@@ -1,0 +1,218 @@
+[
+  {
+    "label": "report-realdata",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\build_realdata_report.py"
+    ],
+    "started": "2026-12-17T23:04:58+0800",
+    "finished": "2026-12-17T23:05:37+0800",
+    "exit_code": 0,
+    "wall_seconds": 38.523,
+    "harness_cpu_seconds": 35.594,
+    "harness_cpu_utilisation": 0.924,
+    "harness_peak_rss_bytes": 705048576,
+    "harness_mean_rss_bytes": 442410545,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.7275,
+        "cpu_percent_max": 3.55,
+        "mem_bytes_max": 150365798.4,
+        "samples": 4
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 2.58,
+        "cpu_percent_max": 3.63,
+        "mem_bytes_max": 11961483919.36,
+        "samples": 4
+      }
+    },
+    "database_bytes_before": 34697768816,
+    "database_bytes_after": 34697768816,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  },
+  {
+    "label": "report-realdata",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\build_realdata_report.py"
+    ],
+    "started": "2026-12-17T23:05:39+0800",
+    "finished": "2026-12-17T23:06:15+0800",
+    "exit_code": 0,
+    "wall_seconds": 36.024,
+    "harness_cpu_seconds": 32.969,
+    "harness_cpu_utilisation": 0.915,
+    "harness_peak_rss_bytes": 705044480,
+    "harness_mean_rss_bytes": 458102572,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 0.9049999999999999,
+        "cpu_percent_max": 3.61,
+        "mem_bytes_max": 150156083.2,
+        "samples": 4
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 0.8925,
+        "cpu_percent_max": 3.47,
+        "mem_bytes_max": 11961483919.36,
+        "samples": 4
+      }
+    },
+    "database_bytes_before": 34697768816,
+    "database_bytes_after": 34697768816,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  },
+  {
+    "label": "report-realdata",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\build_realdata_report.py"
+    ],
+    "started": "2026-12-18T04:56:53+0800",
+    "finished": "2026-12-18T04:57:31+0800",
+    "exit_code": 0,
+    "wall_seconds": 37.984,
+    "harness_cpu_seconds": 34.391,
+    "harness_cpu_utilisation": 0.905,
+    "harness_peak_rss_bytes": 703954944,
+    "harness_mean_rss_bytes": 446971494,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 0.8525,
+        "cpu_percent_max": 3.41,
+        "mem_bytes_max": 169659596.8,
+        "samples": 4
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 0.8875,
+        "cpu_percent_max": 3.44,
+        "mem_bytes_max": 12283606466.56,
+        "samples": 4
+      }
+    },
+    "database_bytes_before": 34221100912,
+    "database_bytes_after": 34221100912,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  },
+  {
+    "label": "report-realdata",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\build_realdata_report.py"
+    ],
+    "started": "2026-12-18T08:39:12+0800",
+    "finished": "2026-12-18T08:39:48+0800",
+    "exit_code": 0,
+    "wall_seconds": 36.658,
+    "harness_cpu_seconds": 33.094,
+    "harness_cpu_utilisation": 0.903,
+    "harness_peak_rss_bytes": 702869504,
+    "harness_mean_rss_bytes": 446612187,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 0.835,
+        "cpu_percent_max": 3.34,
+        "mem_bytes_max": 240857907.2,
+        "samples": 4
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 1.7425000000000002,
+        "cpu_percent_max": 3.56,
+        "mem_bytes_max": 75602329.6,
+        "samples": 4
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 1.49,
+        "cpu_percent_max": 3.6,
+        "mem_bytes_max": 10758893076.48,
+        "samples": 4
+      }
+    },
+    "database_bytes_before": 39142716653,
+    "database_bytes_after": 39142716653,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  },
+  {
+    "label": "report-realdata",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\build_realdata_report.py"
+    ],
+    "started": "2026-12-18T23:29:13+0800",
+    "finished": "2026-12-18T23:29:57+0800",
+    "exit_code": 0,
+    "wall_seconds": 43.666,
+    "harness_cpu_seconds": 38.438,
+    "harness_cpu_utilisation": 0.88,
+    "harness_peak_rss_bytes": 573038592,
+    "harness_mean_rss_bytes": 427056283,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 2.9859999999999998,
+        "cpu_percent_max": 3.92,
+        "mem_bytes_max": 241487052.8,
+        "samples": 5
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 3.55,
+        "cpu_percent_max": 3.74,
+        "mem_bytes_max": 75833016.32,
+        "samples": 5
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 1.018,
+        "cpu_percent_max": 4.46,
+        "mem_bytes_max": 11864847155.2,
+        "samples": 5
+      }
+    },
+    "database_bytes_before": 39083283693,
+    "database_bytes_after": 39083283693,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  },
+  {
+    "label": "report-realdata",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\build_realdata_report.py"
+    ],
+    "started": "2026-12-19T07:55:29+0800",
+    "finished": "2026-12-19T07:56:14+0800",
+    "exit_code": 0,
+    "wall_seconds": 44.754,
+    "harness_cpu_seconds": 40.703,
+    "harness_cpu_utilisation": 0.909,
+    "harness_peak_rss_bytes": 574337024,
+    "harness_mean_rss_bytes": 415217182,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.1099999999999999,
+        "cpu_percent_max": 5.18,
+        "mem_bytes_max": 239180185.6,
+        "samples": 5
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 3.026,
+        "cpu_percent_max": 5.41,
+        "mem_bytes_max": 73725378.56,
+        "samples": 5
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 2.3619999999999997,
+        "cpu_percent_max": 5.48,
+        "mem_bytes_max": 4507568177.152,
+        "samples": 5
+      }
+    },
+    "database_bytes_before": 39555961065,
+    "database_bytes_after": 39556440165,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

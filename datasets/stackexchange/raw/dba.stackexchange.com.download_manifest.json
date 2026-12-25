@@ -1,0 +1,14 @@
+{
+  "source": "https://archive.org/download/stackexchange/",
+  "license": "CC BY-SA (Stack Exchange Data Dump terms)",
+  "site": "dba.stackexchange.com",
+  "files": [
+    {
+      "name": "dba.stackexchange.com.7z",
+      "size": 319345462,
+      "md5": "d0f417b3c3c9210ed32623a071651411",
+      "sha1": "1534244d87f57f22e2d2a38a03de907a7c86e217"
+    }
+  ],
+  "verified_at": "2026-12-05T06:47:06Z"
+}

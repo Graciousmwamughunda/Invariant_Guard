@@ -1,0 +1,41 @@
+[
+  {
+    "label": "E13-orheavy",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_orheavy.py"
+    ],
+    "started": "2026-12-18T07:09:04+0800",
+    "finished": "2026-12-18T07:18:06+0800",
+    "exit_code": 0,
+    "wall_seconds": 541.998,
+    "harness_cpu_seconds": 76.781,
+    "harness_cpu_utilisation": 0.142,
+    "harness_peak_rss_bytes": 127516672,
+    "harness_mean_rss_bytes": 104128742,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.9707547169811317,
+        "cpu_percent_max": 4.08,
+        "mem_bytes_max": 241591910.4,
+        "samples": 53
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 1.3467924528301887,
+        "cpu_percent_max": 3.84,
+        "mem_bytes_max": 79524003.84,
+        "samples": 53
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 128.1232075471698,
+        "cpu_percent_max": 281.47,
+        "mem_bytes_max": 11950746501.12,
+        "samples": 53
+      }
+    },
+    "database_bytes_before": 36875747667,
+    "database_bytes_after": 37226086739,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

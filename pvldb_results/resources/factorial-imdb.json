@@ -1,0 +1,42 @@
+[
+  {
+    "label": "factorial-imdb",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_realdata_suite.py",
+      "--datasets",
+      "imdb",
+      "--steps",
+      "factorial",
+      "--seeds",
+      "20261205",
+      "20261206"
+    ],
+    "started": "2026-12-18T02:08:48+0800",
+    "finished": "2026-12-18T04:55:52+0800",
+    "exit_code": 0,
+    "wall_seconds": 10023.984,
+    "harness_cpu_seconds": 237.328,
+    "harness_cpu_utilisation": 0.024,
+    "harness_peak_rss_bytes": 678248448,
+    "harness_mean_rss_bytes": 234382301,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.6388355464759936,
+        "cpu_percent_max": 4.49,
+        "mem_bytes_max": 175531622.4,
+        "samples": 979
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 163.29271705822265,
+        "cpu_percent_max": 292.12,
+        "mem_bytes_max": 12680890941.44,
+        "samples": 979
+      }
+    },
+    "database_bytes_before": 34207797104,
+    "database_bytes_after": 34221100912,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

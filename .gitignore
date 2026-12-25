@@ -1,0 +1,25 @@
+.env
+.venv/
+.tmp/
+.pip-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.hypothesis/
+.ipynb_checkpoints/
+# downloaded data and models (never published)
+datasets/stackexchange/raw/*.7z
+datasets/stackexchange/work/
+datasets/imdb/raw/*.tsv.gz
+datasets/bird_interact/raw/lite/
+datasets/bird_interact/raw/full/
+datasets/tpce/flat_files/
+datasets/tpce/egen/
+datasets/llm_workload/
+models/*.gguf
+*.pkl
+*.pkl.gz
+# the working results tree; the published results are in pvldb_results/
+results/
+pvldb_results.previous-*/

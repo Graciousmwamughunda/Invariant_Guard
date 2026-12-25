@@ -1,0 +1,55 @@
+# Experiment scale and resource settings (read by scripts/run_all_experiments.py).
+seed: 20261205
+correctness:
+  synthetic_rows: 100000
+  synthetic_statements: 400
+  stackexchange_statements: 320
+  stackexchange_database: ig_se_dba
+scalability:
+  rows: [100000, 1000000, 10000000]   # add 50000000 when >= 20 GB free and the research DB is used
+  statements: 120
+  ablations: [original, all]
+  bytes_per_item_row_estimate: 260     # measured: synthetic DB bytes / items (all 8 tables + indexes)
+  free_space_factor: 2.0               # require 2x the estimated DB size free
+concurrency:
+  trials: 30
+igbench:
+  ablations: [original, fixed, fixed+atoms, fixed+r6, fixed+r7, fixed+r8, fixed+interval,
+              all-minus-atoms, all-minus-r6, all-minus-r7, all-minus-r8, all-minus-interval, all]
+stackexchange:
+  site: dba.stackexchange.com          # stackoverflow.com needs ~400 GB free (see INSTALL.md)
+factorial:
+  # Full 2^5 factorial over {atoms, r6, r7, r8, interval} (32 configurations, which include the
+  # 5 single additions and the 5 leave-one-out configurations) plus `original`, repeated over seeds.
+  # A seed changes which statements are sampled; the synthetic data is deterministic and the
+  # Stack Exchange data is one fixed dump.
+  seeds: [20261205, 20261206, 20261207, 20261208, 20261209, 20261210, 20261211, 20261212, 20261213, 20261214]
+  synthetic_rows: 100000
+  synthetic_statements: 400
+  stackexchange_statements: 320
+  stackexchange_database: ig_se_dba
+
+# E9: SQL written by an LLM agent (scripts/generate_llm_workload.py, scripts/run_llm_workload.py)
+llm_workload:
+  model: claude-opus-5-5
+  effort: medium
+  seed: 20261207
+  tasks_per_workload: 160
+  oracle_timeout_ms: 60000
+  ablations: [original, fixed, fixed+atoms, fixed+r6, fixed+r7, fixed+r8, fixed+interval,
+              all-minus-atoms, all-minus-r6, all-minus-r7, all-minus-r8, all-minus-interval, all]
+
+# PVLDB real-data suite (scripts/run_realdata_suite.py): public datasets only, no synthetic data.
+realdata:
+  datasets: [se-dba, se-unix, se-superuser, imdb]
+  seed: 20261205
+  statements: 320
+  oracle_timeout_ms: 300000
+  shadow_samples: 30
+  factorial_seeds: [20261205, 20261206, 20261207, 20261208, 20261209]
+  local_models:   # open-weights models for E9, run locally with llama.cpp (greedy decoding)
+    - models/qwen2.5-coder-3b-instruct-q4_k_m.gguf
+    - models/qwen2.5-coder-7b-instruct-q4_k_m.gguf
+    - models/qwen2.5-coder-14b-instruct-q4_k_m.gguf   # optional: used only if the file is present
+    - models/qwen2.5-coder-32b-instruct-q4_k_m.gguf   # optional: used only if the file is present
+  llm_workloads: [stackexchange, se-unix, se-superuser, imdb]

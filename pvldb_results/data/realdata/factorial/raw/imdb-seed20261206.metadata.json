@@ -1,0 +1,111 @@
+{
+  "workload": "imdb",
+  "source": "imdb",
+  "seed": 20261206,
+  "statements": 320,
+  "ablations": [
+    "original",
+    "fixed",
+    "fixed+atoms",
+    "fixed+r6",
+    "fixed+r7",
+    "fixed+r8",
+    "fixed+interval",
+    "fixed+atoms+r6",
+    "fixed+atoms+r7",
+    "fixed+r6+r7",
+    "fixed+atoms+r8",
+    "fixed+r6+r8",
+    "fixed+r7+r8",
+    "fixed+atoms+interval",
+    "fixed+r6+interval",
+    "fixed+r7+interval",
+    "fixed+r8+interval",
+    "fixed+atoms+r6+r7",
+    "fixed+atoms+r6+r8",
+    "fixed+atoms+r7+r8",
+    "fixed+r6+r7+r8",
+    "fixed+atoms+r6+interval",
+    "fixed+atoms+r7+interval",
+    "fixed+r6+r7+interval",
+    "fixed+atoms+r8+interval",
+    "fixed+r6+r8+interval",
+    "fixed+r7+r8+interval",
+    "all-minus-interval",
+    "all-minus-r8",
+    "all-minus-r7",
+    "all-minus-r6",
+    "all-minus-atoms",
+    "all"
+  ],
+  "thresholds": [
+    0,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "workload_meta": {
+    "database": "ig_imdb"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu_count": 32,
+    "memory_total_bytes": 33980583936,
+    "postgres": "PostgreSQL 16.4 (Debian 16.4-1.pgdg120+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+    "postgres_settings": {
+      "effective_cache_size": "13107208kB",
+      "maintenance_work_mem": "1048576kB",
+      "max_parallel_workers": "4",
+      "max_wal_size": "8192MB",
+      "max_worker_processes": "8",
+      "shared_buffers": "5242888kB",
+      "work_mem": "65536kB"
+    },
+    "git_commit": "unknown"
+  },
+  "started_at": "2026-12-17T19:28:44Z",
+  "database_bytes": 21270827491,
+  "extended_snapshot": {
+    "seconds": 619.279,
+    "summary": {
+      "tables": 8,
+      "total_rows": 229792639,
+      "frequency_summaries": 44,
+      "joint_summaries": 4,
+      "histograms": 22,
+      "unique_keys": 8,
+      "foreign_keys": 10,
+      "residual_certificates": 0,
+      "self_closure_certificates": {},
+      "unmodelled_relations": {},
+      "watermarked_tables": 8,
+      "snapshot_epoch": 1,
+      "captured_at": "2026-12-17T19:39:06.288698+00:00",
+      "build_seconds": {
+        "row_counts": 7.047093000030145,
+        "catalog": 0.03006950009148568,
+        "frequencies": 317.25232629990205,
+        "histograms": 128.80103450000752,
+        "joint_frequencies": 112.54187439999077,
+        "foreign_keys": 53.54611890006345,
+        "residual_certificates": 3.5100034438073635e-05,
+        "self_closure_certificates": 1.600012183189392e-06,
+        "total": 619.2652716999874
+      }
+    },
+    "pickled_bytes": 114207,
+    "python_rss_delta_bytes": -16384,
+    "postgres_container_memory_before": 169869312,
+    "postgres_container_memory_after": 169240166
+  },
+  "original_snapshot": {
+    "seconds": 150.4566,
+    "pickled_bytes": 5146
+  },
+  "python_rss_after_stacks_bytes": 113164288,
+  "finished_at": "2026-12-17T20:55:42Z",
+  "python_peak_rss_bytes": 185204736,
+  "raw_output": "results\\realdata\\factorial\\raw\\imdb-seed20261206.jsonl"
+}

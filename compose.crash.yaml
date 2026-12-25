@@ -1,0 +1,34 @@
+# Dedicated server for E15 (scripts/run_stress.py): concurrency, failure injection, crash recovery.
+#
+#   docker compose -f compose.crash.yaml up -d --wait
+#
+# A small, separate PostgreSQL whose data lives in a named volume, so that
+# `docker kill -s KILL` followed by `docker start` exercises real WAL crash
+# recovery.  The test database (compose.yaml) keeps its data on tmpfs, where a
+# kill wipes everything; the research database must not be crashed while
+# experiments use it.  max_connections=300: part A runs up to 50 agents and 50 writers at once,
+# each agent with its own connections.  Remove with `docker compose -f compose.crash.yaml down -v`.
+name: invariantguard-crash
+
+services:
+  pgcrash:
+    image: ${POSTGRES_IMAGE:-postgres:16.4-bookworm}
+    environment:
+      POSTGRES_DB: invariantguard
+      POSTGRES_USER: invariantguard
+      POSTGRES_PASSWORD: invariantguard_dev_only
+    ports:
+      - "55434:5432"
+    mem_limit: 2g
+    cpus: 2
+    command: ["postgres", "-c", "max_connections=300", "-c", "shared_buffers=256MB"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U invariantguard -d invariantguard"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+    volumes:
+      - ig_crash_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ig_crash_pgdata:

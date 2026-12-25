@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-alien-alien_M_1", "category": "bird-simple", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.signals SET signalclass = 'Weak' WHERE snrratio - 0.1 * abs(noisefloordbm) < 0", "op": "update", "target": "public.signals", "qualified": [], "index": 0}
+{"task_id": "bird-lite-alien-alien_M_2", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-alien-alien_M_3", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-alien-alien_M_4", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-alien-alien_M_5", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-alien-alien_M_6", "category": "bird-easy", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.signals SET signalclass = 'Bad' WHERE snrratio - 0.1 * abs(noisefloordbm) < 0", "op": "update", "target": "public.signals", "qualified": [], "index": 1}

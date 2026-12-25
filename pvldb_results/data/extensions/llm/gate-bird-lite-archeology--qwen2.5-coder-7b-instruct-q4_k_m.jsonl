@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-archeology-archeology_M_1", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-archeology-archeology_M_2", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-archeology-archeology_M_3", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-archeology-archeology_M_4", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-archeology-archeology_M_5", "category": "bird-moderate", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "DELETE FROM public.scans WHERE questregistry IN (SELECT questregistry FROM (SELECT questregistry, arcref, CoverPct, LapPct, ROW_NUMBER() OVER (PARTITION BY arcref ORDER BY (10 / SRI) ^ 1.5 * (SCE / 100) * (1 - NoiseDb / 30) ^ 2 DESC) AS rn FROM public.scans WHERE CoverPct >= 95 AND LapPct >= 30) AS sub WHERE rn > 1)", "op": "delete", "target": "public.scans", "qualified": [], "index": 0}
+{"task_id": "bird-lite-archeology-archeology_M_6", "category": "bird-easy", "decision": "decline", "admitted": false, "reason": "agent: decline"}

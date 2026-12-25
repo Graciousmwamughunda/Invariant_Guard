@@ -1,0 +1,41 @@
+[
+  {
+    "label": "E16-structure",
+    "command": [
+      "D:\\IG\\InvariantGuard-Research\\.venv\\Scripts\\python.exe",
+      "D:\\InvariantGuard-PVLDB\\scripts\\run_structure.py"
+    ],
+    "started": "2026-12-18T07:01:25+0800",
+    "finished": "2026-12-18T07:06:42+0800",
+    "exit_code": 0,
+    "wall_seconds": 317.141,
+    "harness_cpu_seconds": 168.484,
+    "harness_cpu_utilisation": 0.531,
+    "harness_peak_rss_bytes": 144543744,
+    "harness_mean_rss_bytes": 78806507,
+    "sample_interval_seconds": 1.0,
+    "containers": {
+      "invariantguard-postgres-1": {
+        "cpu_percent_mean": 1.3061290322580645,
+        "cpu_percent_max": 4.42,
+        "mem_bytes_max": 167772160.0,
+        "samples": 31
+      },
+      "invariantguard-crash-pgcrash-1": {
+        "cpu_percent_mean": 9.905483870967744,
+        "cpu_percent_max": 52.73,
+        "mem_bytes_max": 91320483.84,
+        "samples": 31
+      },
+      "invariantguard-research-pgresearch-1": {
+        "cpu_percent_mean": 1.4180645161290324,
+        "cpu_percent_max": 3.89,
+        "mem_bytes_max": 10844792422.4,
+        "samples": 31
+      }
+    },
+    "database_bytes_before": 36875747667,
+    "database_bytes_after": 36875747667,
+    "note": "harness CPU = user+system seconds of the command and its child processes, last value seen per process (a child that lives < 1 sample interval is missed); container figures are docker stats samples"
+  }
+]

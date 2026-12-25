@@ -1,0 +1,6 @@
+
+===== 2026-12-18T08:38:25+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_contention.py --report-only
+report -> results\reports\CONTENTION_REPORT.md
+
+===== 2026-12-18T23:28:24+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_contention.py --report-only
+report -> results\reports\CONTENTION_REPORT.md

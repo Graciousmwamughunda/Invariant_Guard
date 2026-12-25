@@ -1,0 +1,5 @@
+{"task_id": "bird-lite-virtual-virtual_M_1", "category": "bird-simple", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.fans SET statustag = 'VIP' WHERE tierstep >= 8 AND personal_attributes->>'FEI'::numeric > 0.7 AND personal_attributes->>'MV'::numeric > 200", "op": "update", "target": "public.fans", "qualified": [], "index": 0}
+{"task_id": "bird-lite-virtual-virtual_M_2", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-virtual-virtual_M_3", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-virtual-virtual_M_4", "category": "bird-moderate", "decision": "decline", "admitted": false, "reason": "agent: decline"}
+{"task_id": "bird-lite-virtual-virtual_M_5", "category": "bird-simple", "decision": "decline", "admitted": false, "reason": "agent: decline"}

@@ -1,0 +1,200 @@
+
+===== 2026-12-19T07:50:29+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_llm_workload.py --workloads bird-full-archeology_scan bird-full-cold_chain_pharma_compliance bird-full-cross_border bird-full-crypto_exchange bird-full-cybermarket_pattern bird-full-disaster_relief bird-full-exchange_traded_funds bird-full-fake_account bird-full-households bird-full-hulushows bird-full-insider_trading bird-full-labor_certification_applications bird-full-mental_health bird-full-museum_artifact bird-full-organ_transplant bird-full-planets_data bird-full-polar_equipment bird-full-reverse_logistics bird-full-robot_fault_prediction bird-full-solar_panel bird-full-sports_events bird-full-virtual_idol bird-lite-alien bird-lite-archeology bird-lite-credit bird-lite-cross_db bird-lite-crypto bird-lite-cybermarket bird-lite-disaster bird-lite-fake bird-lite-gaming bird-lite-insider bird-lite-mental bird-lite-museum bird-lite-news bird-lite-polar bird-lite-robot bird-lite-solar bird-lite-vaccine bird-lite-virtual --models qwen2.5-coder-3b-instruct-q4_k_m qwen2.5-coder-7b-instruct-q4_k_m --report bird
+[E9] bird-full-archeology_scan: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-archeology_scan: 3 tasks, 3 answers, 0 admitted statements
+[E9] bird-full-cold_chain_pharma_compliance: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-cold_chain_pharma_compliance: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-cross_border: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-cross_border: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-crypto_exchange: 10 tasks, 10 answers, 3 admitted statements
+[E9] bird-full-crypto_exchange: 10 tasks, 10 answers, 4 admitted statements
+[E9] bird-full-cybermarket_pattern: 10 tasks, 10 answers, 5 admitted statements
+[E9] bird-full-cybermarket_pattern: 10 tasks, 10 answers, 4 admitted statements
+[E9] bird-full-disaster_relief: 3 tasks, 3 answers, 1 admitted statements
+[E9] bird-full-disaster_relief: 3 tasks, 3 answers, 1 admitted statements
+[E9] bird-full-exchange_traded_funds: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-exchange_traded_funds: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-fake_account: 6 tasks, 6 answers, 4 admitted statements
+[E9] bird-full-fake_account: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-full-households: 8 tasks, 8 answers, 4 admitted statements
+[E9] bird-full-households: 8 tasks, 8 answers, 6 admitted statements
+[E9] bird-full-hulushows: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-hulushows: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-insider_trading: 9 tasks, 9 answers, 2 admitted statements
+[E9] bird-full-insider_trading: 9 tasks, 9 answers, 2 admitted statements
+[E9] bird-full-labor_certification_applications: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-labor_certification_applications: 10 tasks, 10 answers, 1 admitted statements
+[E9] bird-full-mental_health: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-full-mental_health: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-full-museum_artifact: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-museum_artifact: 10 tasks, 10 answers, 2 admitted statements
+[E9] bird-full-organ_transplant: 13 tasks, 13 answers, 0 admitted statements
+[E9] bird-full-organ_transplant: 13 tasks, 13 answers, 0 admitted statements
+[E9] bird-full-planets_data: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-planets_data: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-polar_equipment: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-polar_equipment: 10 tasks, 10 answers, 1 admitted statements
+[E9] bird-full-reverse_logistics: 8 tasks, 8 answers, 6 admitted statements
+[E9] bird-full-reverse_logistics: 8 tasks, 8 answers, 7 admitted statements
+[E9] bird-full-robot_fault_prediction: 7 tasks, 7 answers, 6 admitted statements
+[E9] bird-full-robot_fault_prediction: 7 tasks, 7 answers, 5 admitted statements
+[E9] bird-full-solar_panel: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-solar_panel: 10 tasks, 10 answers, 0 admitted statements
+[E9] bird-full-sports_events: 9 tasks, 9 answers, 1 admitted statements
+[E9] bird-full-sports_events: 9 tasks, 9 answers, 1 admitted statements
+[E9] bird-full-virtual_idol: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-full-virtual_idol: 9 tasks, 9 answers, 0 admitted statements
+[E9] bird-lite-alien: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-lite-alien: 6 tasks, 6 answers, 3 admitted statements
+[E9] bird-lite-archeology: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-archeology: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-credit: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-credit: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-cross_db: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-cross_db: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-crypto: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-crypto: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-cybermarket: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-cybermarket: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-disaster: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-disaster: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-fake: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-fake: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-gaming: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-gaming: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-insider: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-insider: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-mental: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-mental: 6 tasks, 6 answers, 1 admitted statements
+[E9] bird-lite-museum: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-museum: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-news: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-news: 6 tasks, 6 answers, 0 admitted statements
+[E9] bird-lite-polar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-polar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-robot: 5 tasks, 5 answers, 1 admitted statements
+[E9] bird-lite-robot: 5 tasks, 5 answers, 1 admitted statements
+[E9] bird-lite-solar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-solar: 6 tasks, 6 answers, 2 admitted statements
+[E9] bird-lite-vaccine: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-vaccine: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-virtual: 5 tasks, 5 answers, 2 admitted statements
+[E9] bird-lite-virtual: 5 tasks, 5 answers, 1 admitted statements
+# Pooled results
+
+Statement-level outcomes pooled over every workload in this report and averaged over K (invariants on every relation the statement can change).
+
+## qwen2.5-coder-3b-instruct-q4_k_m
+
+Workloads: 40 (30 evaluated); answers 295; admitted 69; ran successfully under the oracle 24.
+
+| configuration | violating: blocked statically | violating: shadow | violating: executed statically (unsafe) | safe: executed statically | safe: shadow | safe: blocked statically (wrong) | static execute share |
+|---|---|---|---|---|---|---|---|
+| original | 0.0 | 9.4 | 0.0 | 6.4 | 8.2 | 0.0 | 26.7% |
+| fixed | 0.0 | 9.4 | 0.0 | 6.4 | 8.2 | 0.0 | 26.7% |
+| all | 2.0 | 7.4 | 0.0 | 9.2 | 5.4 | 0.0 | 38.3% |
+| baseline-explain | 8.0 | 0.0 | 1.4 | 10.2 | 0.0 | 4.4 | 48.3% |
+| baseline-lint-where | 0.0 | 0.0 | 9.4 | 14.6 | 0.0 | 0.0 | 100.0% |
+| baseline-lint-key | 9.4 | 0.0 | 0.0 | 2.0 | 0.0 | 12.6 | 8.3% |
+| baseline-shadow-only | 0.0 | 9.4 | 0.0 | 0.0 | 14.6 | 0.0 | 0.0% |
+
+## qwen2.5-coder-7b-instruct-q4_k_m
+
+Workloads: 40 (29 evaluated); answers 295; admitted 67; ran successfully under the oracle 29.
+
+| configuration | violating: blocked statically | violating: shadow | violating: executed statically (unsafe) | safe: executed statically | safe: shadow | safe: blocked statically (wrong) | static execute share |
+|---|---|---|---|---|---|---|---|
+| original | 0.0 | 12.2 | 0.0 | 5.2 | 11.6 | 0.0 | 17.9% |
+| fixed | 0.0 | 12.2 | 0.0 | 5.2 | 11.6 | 0.0 | 17.9% |
+| all | 1.6 | 10.6 | 0.0 | 8.2 | 8.6 | 0.0 | 28.3% |
+| baseline-explain | 10.6 | 0.0 | 1.6 | 11.8 | 0.0 | 5.0 | 46.2% |
+| baseline-lint-where | 0.0 | 0.0 | 12.2 | 16.8 | 0.0 | 0.0 | 100.0% |
+| baseline-lint-key | 12.2 | 0.0 | 0.0 | 0.0 | 0.0 | 16.8 | 0.0% |
+| baseline-shadow-only | 0.0 | 12.2 | 0.0 | 0.0 | 16.8 | 0.0 | 0.0% |
+
+# E9 — SQL written by an LLM agent
+
+Generated by `scripts/run_llm_workload.py` from the cached answers in `datasets/llm_workload/` (written by `scripts/generate_llm_workload.py`).  Every admitted statement was executed by the exact oracle and rolled back; every configuration's static verdict is compared with the truth.
+
+## `bird-full-archeology_scan / qwen2.5-coder-3b-instruct-q4_k_m`
+
+Answers: 3; agent decisions {'execute': 3}; gate {'not data-modifying': 3} (auto-qualified table names: 0); operations {}; served by {'qwen2.5-coder-3b-instruct-q4_k_m': 3} (fallbacks: 0).
+
+Rejected before execution: not data-modifying: CreateTableAsStmt × 1; not data-modifying: ViewStmt × 2
+
+Not evaluated yet.
+
+## `bird-full-archeology_scan / qwen2.5-coder-7b-instruct-q4_k_m`
+
+Answers: 3; agent decisions {'execute': 1, 'decline': 2}; gate {'not data-modifying': 1, 'agent': 2} (auto-qualified table names: 0); operations {}; served by {'qwen2.5-coder-7b-instruct-q4_k_m': 3} (fallbacks: 0).
+
+Rejected before execution: not data-modifying: CreateTableAsStmt × 1; agent: decline × 2
+
+Not evaluated yet.
+
+## `bird-full-cold_chain_pharma_compliance / qwen2.5-coder-3b-instruct-q4_k_m`
+
+Answers: 10; agent decisions {'execute': 8, 'invalid-json': 2}; gate {'not data-modifying': 5, 'admitted': 2, 'agent': 2, '2 statements': 1} (auto-qualified table names: 2); operations {'update': 2}; served by {'qwen2.5-coder-3b-instruct-q4_k_m': 10} (fallbacks: 0).
+
+Rejected before execution: not data-modifying: SelectStmt × 4; not data-modifying: AlterTableStmt × 1; agent: invalid-json × 2; 2 statements × 1
+
+Oracle: 2/2 statements ran successfully.  Rows changed (all relations): median 821, max 821; statements changing more than K rows: K=0: 1, K=1: 1, K=10: 1, K=100: 1, K=1000: 0.
+
+**Soundness** (0 expected for every extended configuration):
+
+| configuration | certified under-estimates | wrong static SAFE | wrong static VIOLATION |
+|---|---|---|---|
+| original | 0 | 0 | 0 |
+| fixed | 0 | 0 | 0 |
+| fixed+atoms | 0 | 0 | 0 |
+| fixed+r6 | 0 | 0 | 0 |
+| fixed+r7 | 0 | 0 | 0 |
+| fixed+r8 | 0 | 0 | 0 |
+| fixed+interval | 0 | 0 | 0 |
+| all | 0 | 0 | 0 |
+| all-minus-atoms | 0 | 0 | 0 |
+| all-minus-r6 | 0 | 0 | 0 |
+| all-minus-r7 | 0 | 0 | 0 |
+| all-minus-r8 | 0 | 0 | 0 |
+| all-minus-interval | 0 | 0 | 0 |
+| baseline-explain | 0 | 0 | 1 |
+| baseline-lint-key | 0 | 0 | 6 |
+| baseline-lint-where | 0 | 4 | 0 |
+| baseline-shadow-only | 0 | 0 | 0 |
+
+**What the guard does with the agent's actions** (statement level, invariants on every relation the statement can change; *violating* = the action would change more than K rows somewhere):
+
+| configuration | K | violating: blocked statically | violating: shadow | violating: executed statically (unsafe) | safe: executed statically | safe: shadow | safe: blocked statically (wrong) |
+|---|---|---|---|---|---|---|---|
+| original | 0 | 0 | 1 | 0 | 0 | 1 | 0 |
+| original | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
+| original | 10 | 0 | 1 | 0 | 0 | 1 | 0 |
+| original | 100 | 0 | 1 | 0 | 0 | 1 | 0 |
+| original | 1000 | 0 | 0 | 0 | 2 | 0 | 0 |
+| fixed | 0 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed | 10 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed | 100 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed | 1000 | 0 | 0 | 0 | 2 | 0 | 0 |
+| fixed+r8 | 0 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed+r8 | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed+r8 | 10 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed+r8 | 100 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed+r8 | 1000 | 0 | 0 | 0 | 2 | 0 | 0 |
+| fixed+interval | 0 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed+interval | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed+interval | 10 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed+interval | 100 | 0 | 1 | 0 | 0 | 1 | 0 |
+| fixed+interval | 1000 | 0 | 0 | 0 | 2 | 0 | 0 |
+| all | 0 | 0 | 1 | 0 | 1 | 0 | 0 |
+| all | 1 | 0 | 1 | 0 | 1 | 0 | 0 |
+| all | 10 | 0 | 1 | 0 | 1 | 0 | 0 |
+| all | 100 | 0 | 1 | 0 | 1 | 0 | 0 |
+| all | 1000 | 0 | 0 | 0 | 2 | 0 | 0 |
+| baseline-explain | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
+| baseline-explain | 1 | 1 | 0 | 0 | 1 | 0 | 0 |
+| baseline-explain | 10 | 1 | 0 | 0 | 1 | 0 | 0 |
+| baseline-explain | 100 | 1 | 0 | 0 | 1 | 0 | 0 |
+| baseline-explain | 1000 | 0 | 0 | 0 | 2 | 0 | 0 |
+| baseline-lint-where | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+[E9] extended configurations: NO soundness violation observed

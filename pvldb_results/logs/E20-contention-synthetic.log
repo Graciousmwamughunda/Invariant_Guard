@@ -1,0 +1,33 @@
+
+===== 2026-12-18T08:23:05+0800 $ D:\IG\InvariantGuard-Research\.venv\Scripts\python.exe D:\InvariantGuard-PVLDB\scripts\run_contention.py --parts synthetic
+[E20] synthetic locked-probe/read committed/N=2: 27s
+[E20] synthetic locked-probe/read committed/N=5: 14s
+[E20] synthetic locked-probe/read committed/N=10: 9s
+[E20] synthetic locked-probe/read committed/N=20: 7s
+[E20] synthetic locked-probe/read committed/N=50: 6s
+[E20] synthetic locked-probe/repeatable read/N=2: 28s
+[E20] synthetic locked-probe/repeatable read/N=5: 14s
+[E20] synthetic locked-probe/repeatable read/N=10: 10s
+[E20] synthetic locked-probe/repeatable read/N=20: 9s
+[E20] synthetic locked-probe/repeatable read/N=50: 10s
+[E20] synthetic locked-probe/serializable/N=2: 28s
+[E20] synthetic locked-probe/serializable/N=5: 15s
+[E20] synthetic locked-probe/serializable/N=10: 11s
+[E20] synthetic locked-probe/serializable/N=20: 9s
+[E20] synthetic locked-probe/serializable/N=50: 10s
+[E20] synthetic locked-trial/read committed/N=2: 29s
+[E20] synthetic locked-trial/read committed/N=5: 14s
+[E20] synthetic locked-trial/read committed/N=10: 9s
+[E20] synthetic locked-trial/read committed/N=20: 7s
+[E20] synthetic locked-trial/read committed/N=50: 6s
+[E20] synthetic locked-trial/repeatable read/N=2: 28s
+[E20] synthetic locked-trial/repeatable read/N=5: 15s
+[E20] synthetic locked-trial/repeatable read/N=10: 11s
+[E20] synthetic locked-trial/repeatable read/N=20: 9s
+[E20] synthetic locked-trial/repeatable read/N=50: 9s
+[E20] synthetic locked-trial/serializable/N=2: 28s
+[E20] synthetic locked-trial/serializable/N=5: 15s
+[E20] synthetic locked-trial/serializable/N=10: 10s
+[E20] synthetic locked-trial/serializable/N=20: 8s
+[E20] synthetic locked-trial/serializable/N=50: 9s
+report -> results\reports\CONTENTION_REPORT.md

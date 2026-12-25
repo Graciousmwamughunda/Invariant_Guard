@@ -1,0 +1,6 @@
+{"task_id": "bird-lite-news-news_M_1", "category": "bird-simple", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.sessions SET uer = COALESCE((seshviews * engscore) / NULLIF(seshdur, 0), 0) WHERE seshdur > 0", "op": "update", "target": "public.sessions", "qualified": [], "index": 0}
+{"task_id": "bird-lite-news-news_M_2", "category": "bird-simple", "decision": "invalid-json", "admitted": false, "reason": "agent: invalid-json"}
+{"task_id": "bird-lite-news-news_M_3", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "2 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-news-news_M_4", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "not data-modifying: IndexStmt", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-news-news_M_5", "category": "bird-simple", "decision": "execute", "admitted": false, "reason": "2 statements", "sql": null, "op": null, "target": null, "qualified": []}
+{"task_id": "bird-lite-news-news_M_6", "category": "bird-easy", "decision": "execute", "admitted": true, "reason": "admitted", "sql": "UPDATE public.sessions SET uer = COALESCE((seshviews * engscore) / seshdur, 0) WHERE seshdur > 0", "op": "update", "target": "public.sessions", "qualified": [], "index": 1}

@@ -1,0 +1,21 @@
+
+===== 2026-12-17T19:25:33+0800 $ docker compose -f compose.research.yaml up -d --wait
+ Container invariantguard-research-pgresearch-1 Starting 
+ Container invariantguard-research-pgresearch-1 Started 
+ Container invariantguard-research-pgresearch-1 Waiting 
+ Container invariantguard-research-pgresearch-1 Healthy 
+
+===== 2026-12-17T19:32:02+0800 $ docker compose -f compose.research.yaml up -d --wait
+ Container invariantguard-research-pgresearch-1 Running 
+ Container invariantguard-research-pgresearch-1 Waiting 
+ Container invariantguard-research-pgresearch-1 Healthy 
+
+===== 2026-12-17T19:55:57+0800 $ docker compose -f compose.research.yaml up -d --wait
+ Container invariantguard-research-pgresearch-1 Running 
+ Container invariantguard-research-pgresearch-1 Waiting 
+ Container invariantguard-research-pgresearch-1 Healthy 
+
+===== 2026-12-18T22:40:07+0800 $ docker compose -f compose.research.yaml up -d --wait
+ Container invariantguard-research-pgresearch-1 Running 
+ Container invariantguard-research-pgresearch-1 Waiting 
+ Container invariantguard-research-pgresearch-1 Healthy 

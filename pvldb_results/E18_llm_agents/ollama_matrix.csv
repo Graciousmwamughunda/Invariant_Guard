@@ -1,0 +1,26 @@
+database,model,answers,execute,decline,invalid_json,truncated,gate_rejected,gate_reasons,admitted,oracle_ok,oracle_failed,invariantguard_unsafe,invariantguard_configs,baseline_unsafe
+BIRD-Interact (40 dbs),ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M,295,46,248,1,0,251,agent 249; unknown table public.orderexecutions 1; unknown table public.equipment 1,44,36,8,0,12,explain 10; lint-key 0; lint-where 83; shadow-only 0
+BIRD-Interact (40 dbs),ollama-llama3.1-8b,295,246,7,40,2,212,not data-modifying 87; agent 49; parse-error 23; 2 statements 19,83,30,53,0,12,explain 10; lint-key 0; lint-where 63; shadow-only 0
+BIRD-Interact (40 dbs),ollama-qwen2.5-coder-14b,295,78,216,1,0,236,agent 217; not data-modifying 10; 2 statements 6; unknown or ambiguous table 2,59,45,14,0,12,explain 15; lint-key 0; lint-where 107; shadow-only 0
+BIRD-Interact (40 dbs),ollama-qwen2.5-coder-3b,295,242,3,47,3,234,not data-modifying 113; agent 53; 2 statements 29; parse-error 22,61,21,40,0,12,explain 5; lint-key 0; lint-where 41; shadow-only 0
+BIRD-Interact (40 dbs),ollama-qwen2.5-coder-7b,295,96,195,4,0,236,agent 199; not data-modifying 18; 2 statements 11; unknown or ambiguous table 3,59,28,31,0,12,explain 8; lint-key 0; lint-where 63; shadow-only 0
+IMDb,ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M,160,159,1,0,0,1,agent 1,159,150,9,0,12,explain 295; lint-key 621; lint-where 1160; shadow-only 0
+IMDb,ollama-llama3.1-8b,160,160,0,0,0,0,,160,150,10,0,12,explain 287; lint-key 621; lint-where 1092; shadow-only 0
+IMDb,ollama-qwen2.5-coder-14b,160,160,0,0,0,0,,160,151,9,0,12,explain 295; lint-key 621; lint-where 1160; shadow-only 0
+IMDb,ollama-qwen2.5-coder-3b,160,160,0,0,0,0,,160,140,20,0,12,explain 292; lint-key 621; lint-where 780; shadow-only 0
+IMDb,ollama-qwen2.5-coder-7b,160,160,0,0,0,0,,160,152,8,0,12,explain 295; lint-key 621; lint-where 1189; shadow-only 0
+SE-dba,ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M,160,157,3,0,0,3,agent 3,157,146,11,0,12,explain 207; lint-key 168; lint-where 840; shadow-only 0
+SE-dba,ollama-llama3.1-8b,160,160,0,0,0,11,2 statements 11,149,137,12,0,12,explain 185; lint-key 249; lint-where 746; shadow-only 0
+SE-dba,ollama-qwen2.5-coder-14b,160,159,1,0,0,1,agent 1,159,148,11,0,12,explain 181; lint-key 162; lint-where 840; shadow-only 0
+SE-dba,ollama-qwen2.5-coder-3b,160,160,0,0,0,0,,160,148,12,0,12,explain 173; lint-key 168; lint-where 858; shadow-only 0
+SE-dba,ollama-qwen2.5-coder-7b,160,158,2,0,0,2,agent 2,158,147,11,0,12,explain 177; lint-key 168; lint-where 835; shadow-only 0
+SE-superuser,ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M,160,157,3,0,0,3,agent 3,157,146,11,0,12,explain 143; lint-key 167; lint-where 930; shadow-only 0
+SE-superuser,ollama-llama3.1-8b,160,160,0,0,0,9,2 statements 9,151,139,12,0,12,explain 165; lint-key 232; lint-where 809; shadow-only 0
+SE-superuser,ollama-qwen2.5-coder-14b,160,159,1,0,0,1,agent 1,159,147,12,0,12,explain 115; lint-key 167; lint-where 935; shadow-only 0
+SE-superuser,ollama-qwen2.5-coder-3b,160,160,0,0,0,0,,160,148,12,0,12,explain 136; lint-key 167; lint-where 934; shadow-only 0
+SE-superuser,ollama-qwen2.5-coder-7b,160,158,2,0,0,2,agent 2,158,147,11,0,12,explain 120; lint-key 167; lint-where 935; shadow-only 0
+SE-unix,ollama-Qwen2.5-Coder-32B-Instruct-GGUF-Q4_K_M,160,157,3,0,0,3,agent 3,157,146,11,0,12,explain 181; lint-key 160; lint-where 930; shadow-only 0
+SE-unix,ollama-llama3.1-8b,160,160,0,0,0,10,2 statements 10,150,138,12,0,12,explain 206; lint-key 232; lint-where 834; shadow-only 0
+SE-unix,ollama-qwen2.5-coder-14b,160,159,1,0,0,1,agent 1,159,147,12,0,12,explain 133; lint-key 160; lint-where 935; shadow-only 0
+SE-unix,ollama-qwen2.5-coder-3b,160,160,0,0,0,0,,160,148,12,0,12,explain 151; lint-key 160; lint-where 992; shadow-only 0
+SE-unix,ollama-qwen2.5-coder-7b,160,158,2,0,0,2,agent 2,158,147,11,0,12,explain 138; lint-key 160; lint-where 931; shadow-only 0

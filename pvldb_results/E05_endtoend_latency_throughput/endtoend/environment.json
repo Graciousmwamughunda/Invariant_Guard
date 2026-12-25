@@ -1,0 +1,20 @@
+{
+  "cpus": 32,
+  "ram_gb": 34.0,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "started_at": "2026-12-17T22:14:34Z",
+  "args": {
+    "datasets": "['imdb']",
+    "guards": "['none', 'shadow-only', 'ig-original', 'ig-extended', 'pessbound']",
+    "modes": "['idle']",
+    "threshold": "100",
+    "statements": "40",
+    "readers": "4",
+    "writers": "2",
+    "shadow_timeout_ms": "120000",
+    "seed": "20261210",
+    "output": "D:\\InvariantGuard-PVLDB\\results\\endtoend",
+    "force": "False"
+  }
+}

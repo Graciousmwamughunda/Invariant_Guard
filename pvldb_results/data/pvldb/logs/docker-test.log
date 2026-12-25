@@ -1,0 +1,23 @@
+
+===== 2026-12-17T19:25:39+0800 $ docker compose -f compose.yaml up -d --wait postgres
+ Container invariantguard-postgres-1 Recreate 
+ Container invariantguard-postgres-1 Recreated 
+ Container invariantguard-postgres-1 Starting 
+ Container invariantguard-postgres-1 Started 
+ Container invariantguard-postgres-1 Waiting 
+ Container invariantguard-postgres-1 Healthy 
+
+===== 2026-12-17T19:32:04+0800 $ docker compose -f compose.yaml up -d --wait postgres
+ Container invariantguard-postgres-1 Running 
+ Container invariantguard-postgres-1 Waiting 
+ Container invariantguard-postgres-1 Healthy 
+
+===== 2026-12-17T19:55:58+0800 $ docker compose -f compose.yaml up -d --wait postgres
+ Container invariantguard-postgres-1 Running 
+ Container invariantguard-postgres-1 Waiting 
+ Container invariantguard-postgres-1 Healthy 
+
+===== 2026-12-18T22:40:09+0800 $ docker compose -f compose.yaml up -d --wait postgres
+ Container invariantguard-postgres-1 Running 
+ Container invariantguard-postgres-1 Waiting 
+ Container invariantguard-postgres-1 Healthy 
